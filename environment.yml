@@ -1,0 +1,27 @@
+name: recurrent-city-fires
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - affine=2.4
+  - cdsapi=0.7
+  - geopandas=1.1
+  - linearmodels=7.0
+  - matplotlib=3.10
+  - netcdf4=1.7
+  - numpy=1.26
+  - pandas=2.3
+  - pillow=12.0
+  - pymupdf=1.26
+  - pyogrio=0.11
+  - pyproj=3.7
+  - rasterio=1.4
+  - requests=2.32
+  - scikit-learn=1.7
+  - scipy=1.15
+  - shapely=2.1
+  - statsmodels=0.14
+  - xarray=2025.6
+  - pip
+  - pip:
+      - paramiko==3.5.1

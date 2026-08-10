@@ -1,0 +1,47 @@
+# Local environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.cdsapirc
+.netrc
+_netrc
+*.key
+*.pem
+
+# Research data and generated products are intentionally not versioned
+data/
+outputs/
+downloads/
+scratch/
+tmp/
+*.nc
+*.nc4
+*.grib
+*.grib2
+*.hdf
+*.hdf5
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.parquet
+*.feather
+
+# Documents and local application files
+*.docx
+*.pptx
+*.pdf
+~$*
+.DS_Store
+Thumbs.db
