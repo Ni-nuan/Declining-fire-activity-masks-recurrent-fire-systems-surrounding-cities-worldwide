@@ -1,3 +1,5 @@
+**This code-related work is currently in the submission stage and should not be used casually before it is officially accepted.**
+
 # Declining fire activity masks recurrent fires across landscapes around cities worldwide
 
 This repository contains the analysis and figure-reproduction code accompanying the manuscript **“Declining fire activity masks recurrent fires across landscapes around cities worldwide.”** It is a code-only release: no research data, manuscript files, credentials, or private policy/reference materials are distributed here.
