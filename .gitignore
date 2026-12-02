@@ -11,11 +11,17 @@ __pycache__/
 .env
 .env.*
 !.env.example
+.secrets/
+.codex/
+.agents/
 .cdsapirc
+.adsapirc
 .netrc
 _netrc
 *.key
 *.pem
+*token*.txt
+*credentials*.json
 
 # Research data and generated products are intentionally not versioned
 data/
@@ -23,6 +29,8 @@ outputs/
 downloads/
 scratch/
 tmp/
+inputs/
+fonts/
 *.nc
 *.nc4
 *.grib
@@ -40,6 +48,11 @@ tmp/
 
 # Documents and local application files
 *.docx
+*.doc
+*.xlsx
+*.enl
+*.enlx
+*.Data/
 *.pptx
 *.pdf
 ~$*

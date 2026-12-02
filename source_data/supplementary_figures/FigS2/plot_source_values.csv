@@ -1,0 +1,21 @@
+panel,source_key,outcome,scheme,family,region,n_cities,value,lower95,upper95,y
+aggregate,city5:annual:logistic:delta_auc,annual,city5,logistic,all,524,0.0273662192783685,0.0149052986887524,0.0407658442795526,1.13
+aggregate,region8:annual:logistic:delta_auc,annual,region8,logistic,all,524,0.002166988668999,,,0.87
+aggregate,city5:annual:shallow_hgb:delta_auc,annual,city5,shallow_hgb,all,524,0.0234769914589506,0.0115803255585678,0.0365790640450066,0.13
+aggregate,region8:annual:shallow_hgb:delta_auc,annual,region8,shallow_hgb,all,524,0.0215915617983395,,,-0.13
+regional,region8:0:annual:logistic,annual,region8,logistic,Australia and New Zealand,5,-0.0476190476190475,,,7.13
+regional,region8:0:annual:shallow_hgb,annual,region8,shallow_hgb,Australia and New Zealand,5,0.0476190476190475,,,6.87
+regional,region8:1:annual:logistic,annual,region8,logistic,Central and Southern Asia,113,-0.0057301459396543,,,6.13
+regional,region8:1:annual:shallow_hgb,annual,region8,shallow_hgb,Central and Southern Asia,113,0.0140119974930611,,,5.87
+regional,region8:2:annual:logistic,annual,region8,logistic,Eastern and South-Eastern Asia,141,0.0117143658810324,,,5.13
+regional,region8:2:annual:shallow_hgb,annual,region8,shallow_hgb,Eastern and South-Eastern Asia,141,0.0012275533108866,,,4.87
+regional,region8:3:annual:logistic,annual,region8,logistic,Europe,46,0.0037537537537537,,,4.13
+regional,region8:3:annual:shallow_hgb,annual,region8,shallow_hgb,Europe,46,0.003003003003003,,,3.87
+regional,region8:4:annual:logistic,annual,region8,logistic,Latin America and the Caribbean,61,-0.0075482247693597,,,3.13
+regional,region8:4:annual:shallow_hgb,annual,region8,shallow_hgb,Latin America and the Caribbean,61,0.0057310595471065,,,2.87
+regional,region8:5:annual:logistic,annual,region8,logistic,Northern Africa and Western Asia,58,-0.0004058441558442,,,2.13
+regional,region8:5:annual:shallow_hgb,annual,region8,shallow_hgb,Northern Africa and Western Asia,58,0.005275974025974,,,1.87
+regional,region8:6:annual:logistic,annual,region8,logistic,Northern America,30,-0.0014204545454544,,,1.13
+regional,region8:6:annual:shallow_hgb,annual,region8,shallow_hgb,Northern America,30,0.0,,,0.87
+regional,region8:7:annual:logistic,annual,region8,logistic,Sub-Saharan Africa,70,0.001046243984097,,,0.13
+regional,region8:7:annual:shallow_hgb,annual,region8,shallow_hgb,Sub-Saharan Africa,70,0.1285833856455325,,,-0.13

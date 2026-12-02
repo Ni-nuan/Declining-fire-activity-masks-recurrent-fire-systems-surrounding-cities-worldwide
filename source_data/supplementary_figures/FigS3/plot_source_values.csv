@@ -1,0 +1,13 @@
+component,id,period,kind,target,name,estimate,valid_bootstrap,ci_low,ci_high,y,scale
+elevation,2023:elevation_rate:annual:Recurrent,2023,elevation_rate,annual,Recurrent,0.7227414330218068,1999,0.6633333333333333,0.781254555393586,2.12,100
+elevation,2023:elevation_rate:annual:Other,2023,elevation_rate,annual,Other,0.1379310344827586,1999,0.1084472441585931,0.1669027124566074,1.88,100
+elevation,2024:elevation_rate:annual:Recurrent,2024,elevation_rate,annual,Recurrent,0.6822429906542056,1999,0.6197106552357624,0.7438381834215168,1.12,100
+elevation,2024:elevation_rate:annual:Other,2024,elevation_rate,annual,Other,0.1268965517241379,1999,0.0999859550561797,0.1543628745369861,0.88,100
+elevation,mean_2023_2024:elevation_rate:annual:Recurrent,mean_2023_2024,elevation_rate,annual,Recurrent,0.7024922118380061,1999,0.6513122775800713,0.7541310063209712,0.12,100
+elevation,mean_2023_2024:elevation_rate:annual:Other,mean_2023_2024,elevation_rate,annual,Other,0.1324137931034482,1999,0.1095721013622312,0.1543139624942008,-0.12,100
+added_information,2023:joint:logistic:M1-M0,2023,joint,logistic,M1-M0,0.0197133070095507,1999,0.00924878917664,0.0307252860113695,1.19,1
+added_information,2024:joint:logistic:M1-M0,2024,joint,logistic,M1-M0,0.0169214952862173,1999,0.006861471367718,0.0276179736819548,1.0,1
+added_information,mean_2023_2024:joint:logistic:M1-M0,mean_2023_2024,joint,logistic,M1-M0,0.018317401147884,1999,0.0096366062283535,0.0279506479413418,0.81,1
+added_information,2023:joint:shallow_hgb:M1-M0,2023,joint,shallow_hgb,M1-M0,0.0213458877526914,1999,0.0097876087975212,0.0338952553382747,0.19,1
+added_information,2024:joint:shallow_hgb:M1-M0,2024,joint,shallow_hgb,M1-M0,0.0134413894175032,1999,0.0021662838443979,0.0253062747764561,0.0,1
+added_information,mean_2023_2024:joint:shallow_hgb:M1-M0,mean_2023_2024,joint,shallow_hgb,M1-M0,0.0173936385850973,1999,0.0079099642613006,0.0279625467474295,-0.19,1
