@@ -1,0 +1,3 @@
+city_id,zone,n_years,reason
+1375,extended_25_50km,2,Existing incompatible calendar encoding; excluded from extended common-cohort comparison only
+1375,periurban_4p8_25km,2,Existing incompatible calendar encoding; excluded from extended common-cohort comparison only

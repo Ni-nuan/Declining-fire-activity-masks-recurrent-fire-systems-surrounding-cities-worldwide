@@ -1,5 +1,11 @@
 # Changelog
 
+## Checkpoint reproducibility audit
+
+- Add a file-level checkpoint registry and a separate, hash-bound manifest for released analysis inputs.
+- Replay development recurrence and MFAD, recent calendar eligibility, the stable-propensity baseline, and recent administrative portfolio coverage from those inputs.
+- Document the verified reproduction level for each module and the remaining prerequisites for raw-data reconstruction.
+
 ## 2026 manuscript revision
 
 - Pin Global Fire Atlas v20260408 and twenty discovery fire seasons (2003–2022), with a separate 2023–2024 evaluation where eligible.

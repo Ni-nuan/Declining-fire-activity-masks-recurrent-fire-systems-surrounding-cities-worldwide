@@ -13,6 +13,8 @@ The three annual attributes are mapped fire extent, cumulative event duration, a
 | [`scripts/rebuild_v20260408/`](scripts/rebuild_v20260408/) | Analysis and plotting code from the versioned rebuild, with original script names |
 | [`code/`](code/) | Selected existing `Pxx` inputs and public acquisition utilities |
 | [`source_data/manifest.csv`](source_data/manifest.csv) | Display-level source files, generator paths, units, fields, and SHA-256 hashes |
+| [`source_data/analysis_inputs/`](source_data/analysis_inputs/) | Frozen analytical inputs for selected statistical replays, with a separate manifest |
+| [`config/checkpoint_registry.csv`](config/checkpoint_registry.csv) | Audited checkpoint roles, released inputs and remaining dependencies |
 | [`config/`](config/) | Frozen study settings and input records used for access and validation |
 | [`CODE_MAP.md`](CODE_MAP.md) | Manuscript and supplement coverage by analysis stage |
 | [`DATA_SOURCES.md`](DATA_SOURCES.md) | Product versions, providers and retrieval requirements |
@@ -24,6 +26,8 @@ python scripts/verify_release.py
 ```
 
 With the analysis environment installed, `python scripts/replay_display_panels.py` redraws Fig. 1B and Fig. 2A–C using the bundled CSVs.
+
+`python scripts/reproduce_checkpoint_inputs.py` recomputes development recurrence and MFAD, later calendar eligibility, the stable-propensity baseline, and recent administrative coverage from the released inputs. See the [verified scope by module](REPRODUCIBILITY.md#verified-reproduction-levels).
 
 Python 3.12 was used for the rebuild. `environment.yml` describes the conda environment. `requirements.txt` is a version record for the Python packages. Geospatial builds with compatible GDAL, PROJ and GEOS libraries are needed for local raw-data workflows. [Reproducibility notes](REPRODUCIBILITY.md) describe the available execution paths and the additional inputs required by the original checkpointed workflow.
 

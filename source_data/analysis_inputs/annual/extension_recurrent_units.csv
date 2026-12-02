@@ -1,0 +1,322 @@
+city_id,zone,pathway
+40,extended_25_50km,Open vegetation
+47,extended_25_50km,Open vegetation
+70,extended_25_50km,Cropland-managed
+217,extended_25_50km,Open vegetation
+217,periurban_4p8_25km,Open vegetation
+299,extended_25_50km,Open vegetation
+299,periurban_4p8_25km,Open vegetation
+312,extended_25_50km,Open vegetation
+362,extended_25_50km,Cropland-managed
+362,periurban_4p8_25km,Cropland-managed
+367,extended_25_50km,Open vegetation
+367,periurban_4p8_25km,Cropland-managed
+391,extended_25_50km,Open vegetation
+391,periurban_4p8_25km,Open vegetation
+395,extended_25_50km,Open vegetation
+395,periurban_4p8_25km,Open vegetation
+424,extended_25_50km,Cropland-managed
+427,extended_25_50km,Open vegetation
+427,periurban_4p8_25km,Open vegetation
+498,extended_25_50km,Open vegetation
+498,periurban_4p8_25km,Open vegetation
+507,periurban_4p8_25km,Open vegetation
+511,extended_25_50km,Open vegetation
+511,periurban_4p8_25km,Cropland-managed
+564,periurban_4p8_25km,Open vegetation
+573,extended_25_50km,Cropland-managed
+573,periurban_4p8_25km,Cropland-managed
+582,extended_25_50km,Open vegetation
+582,periurban_4p8_25km,Open vegetation
+586,extended_25_50km,Open vegetation
+586,periurban_4p8_25km,Open vegetation
+658,extended_25_50km,Open vegetation
+673,extended_25_50km,Open vegetation
+673,periurban_4p8_25km,Open vegetation
+764,periurban_4p8_25km,Cropland-managed
+792,extended_25_50km,Open vegetation
+792,periurban_4p8_25km,Open vegetation
+820,extended_25_50km,Open vegetation
+820,periurban_4p8_25km,Open vegetation
+876,extended_25_50km,Cropland-managed
+876,periurban_4p8_25km,Cropland-managed
+916,extended_25_50km,Cropland-managed
+916,periurban_4p8_25km,Cropland-managed
+1058,extended_25_50km,Open vegetation
+1058,periurban_4p8_25km,Open vegetation
+1082,periurban_4p8_25km,Open vegetation
+1121,extended_25_50km,Open vegetation
+1158,periurban_4p8_25km,Open vegetation
+1365,extended_25_50km,Open vegetation
+1365,periurban_4p8_25km,Open vegetation
+1419,extended_25_50km,Open vegetation
+1419,periurban_4p8_25km,Open vegetation
+1517,extended_25_50km,Open vegetation
+1517,periurban_4p8_25km,Open vegetation
+1530,extended_25_50km,Cropland-managed
+1634,extended_25_50km,Open vegetation
+1634,periurban_4p8_25km,Open vegetation
+1667,extended_25_50km,Open vegetation
+1667,periurban_4p8_25km,Open vegetation
+1741,extended_25_50km,Cropland-managed
+1741,periurban_4p8_25km,Cropland-managed
+1799,extended_25_50km,Cropland-managed
+1822,extended_25_50km,Forest
+1876,extended_25_50km,Open vegetation
+1876,periurban_4p8_25km,Open vegetation
+1985,extended_25_50km,Open vegetation
+2005,extended_25_50km,Open vegetation
+2005,periurban_4p8_25km,Cropland-managed
+2007,extended_25_50km,Open vegetation
+2007,periurban_4p8_25km,Open vegetation
+2047,extended_25_50km,Open vegetation
+2089,extended_25_50km,Open vegetation
+2089,periurban_4p8_25km,Open vegetation
+2125,extended_25_50km,Cropland-managed
+2125,periurban_4p8_25km,Cropland-managed
+2306,extended_25_50km,Open vegetation
+2315,extended_25_50km,Cropland-managed
+2315,periurban_4p8_25km,Cropland-managed
+2323,extended_25_50km,Open vegetation
+2323,periurban_4p8_25km,Cropland-managed
+2324,extended_25_50km,Forest
+2324,periurban_4p8_25km,Forest
+2359,extended_25_50km,Cropland-managed
+2359,periurban_4p8_25km,Cropland-managed
+2448,extended_25_50km,Cropland-managed
+2448,periurban_4p8_25km,Cropland-managed
+2471,extended_25_50km,Open vegetation
+2471,periurban_4p8_25km,Open vegetation
+2576,extended_25_50km,Open vegetation
+2597,extended_25_50km,Forest
+2597,periurban_4p8_25km,Forest
+2734,periurban_4p8_25km,Forest
+2839,extended_25_50km,Cropland-managed
+2839,periurban_4p8_25km,Cropland-managed
+2847,extended_25_50km,Open vegetation
+2847,periurban_4p8_25km,Cropland-managed
+2880,extended_25_50km,Open vegetation
+2880,periurban_4p8_25km,Open vegetation
+2907,extended_25_50km,Open vegetation
+2907,periurban_4p8_25km,Cropland-managed
+3105,extended_25_50km,Open vegetation
+3105,periurban_4p8_25km,Open vegetation
+3109,extended_25_50km,Open vegetation
+3109,periurban_4p8_25km,Open vegetation
+3306,extended_25_50km,Open vegetation
+3306,periurban_4p8_25km,Open vegetation
+3307,extended_25_50km,Open vegetation
+3371,extended_25_50km,Cropland-managed
+3371,periurban_4p8_25km,Cropland-managed
+3397,extended_25_50km,Open vegetation
+3397,periurban_4p8_25km,Open vegetation
+3509,extended_25_50km,Open vegetation
+3509,periurban_4p8_25km,Open vegetation
+3512,extended_25_50km,Open vegetation
+3512,periurban_4p8_25km,Open vegetation
+3547,extended_25_50km,Open vegetation
+3547,periurban_4p8_25km,Open vegetation
+3562,extended_25_50km,Open vegetation
+3562,periurban_4p8_25km,Open vegetation
+3570,extended_25_50km,Open vegetation
+3570,periurban_4p8_25km,Open vegetation
+3586,extended_25_50km,Open vegetation
+3809,extended_25_50km,Open vegetation
+3809,periurban_4p8_25km,Open vegetation
+3811,extended_25_50km,Cropland-managed
+3811,periurban_4p8_25km,Cropland-managed
+3837,extended_25_50km,Open vegetation
+3860,extended_25_50km,Cropland-managed
+3943,extended_25_50km,Open vegetation
+3943,periurban_4p8_25km,Open vegetation
+4034,extended_25_50km,Cropland-managed
+4034,periurban_4p8_25km,Cropland-managed
+4092,extended_25_50km,Open vegetation
+4092,periurban_4p8_25km,Cropland-managed
+4230,extended_25_50km,Cropland-managed
+4230,periurban_4p8_25km,Cropland-managed
+4305,extended_25_50km,Cropland-managed
+4316,extended_25_50km,Cropland-managed
+4316,periurban_4p8_25km,Cropland-managed
+4443,extended_25_50km,Open vegetation
+4478,extended_25_50km,Cropland-managed
+4538,extended_25_50km,Cropland-managed
+4538,periurban_4p8_25km,Cropland-managed
+4593,extended_25_50km,Open vegetation
+4644,extended_25_50km,Open vegetation
+4699,extended_25_50km,Open vegetation
+4736,periurban_4p8_25km,Open vegetation
+4768,extended_25_50km,Cropland-managed
+4768,periurban_4p8_25km,Cropland-managed
+4945,extended_25_50km,Open vegetation
+4945,periurban_4p8_25km,Open vegetation
+4952,extended_25_50km,Open vegetation
+4968,extended_25_50km,Open vegetation
+4968,periurban_4p8_25km,Open vegetation
+4987,extended_25_50km,Cropland-managed
+4987,periurban_4p8_25km,Cropland-managed
+4992,extended_25_50km,Cropland-managed
+5029,extended_25_50km,Cropland-managed
+5029,periurban_4p8_25km,Cropland-managed
+5077,extended_25_50km,Cropland-managed
+5167,extended_25_50km,Cropland-managed
+5167,periurban_4p8_25km,Cropland-managed
+5174,periurban_4p8_25km,Cropland-managed
+5201,extended_25_50km,Other
+5201,periurban_4p8_25km,Other
+5239,extended_25_50km,Open vegetation
+5239,periurban_4p8_25km,Open vegetation
+5243,extended_25_50km,Open vegetation
+5243,periurban_4p8_25km,Open vegetation
+5294,extended_25_50km,Forest
+5402,extended_25_50km,Open vegetation
+5402,periurban_4p8_25km,Open vegetation
+5657,extended_25_50km,Cropland-managed
+5657,periurban_4p8_25km,Cropland-managed
+5678,extended_25_50km,Cropland-managed
+5678,periurban_4p8_25km,Cropland-managed
+5847,periurban_4p8_25km,Cropland-managed
+5853,extended_25_50km,Open vegetation
+5855,extended_25_50km,Open vegetation
+5855,periurban_4p8_25km,Open vegetation
+5918,extended_25_50km,Cropland-managed
+5918,periurban_4p8_25km,Cropland-managed
+5935,extended_25_50km,Open vegetation
+5935,periurban_4p8_25km,Open vegetation
+6009,extended_25_50km,Open vegetation
+6143,extended_25_50km,Cropland-managed
+6143,periurban_4p8_25km,Cropland-managed
+6167,extended_25_50km,Open vegetation
+6173,extended_25_50km,Cropland-managed
+6181,extended_25_50km,Open vegetation
+6229,extended_25_50km,Cropland-managed
+6229,periurban_4p8_25km,Cropland-managed
+6321,extended_25_50km,Open vegetation
+6321,periurban_4p8_25km,Open vegetation
+6474,extended_25_50km,Open vegetation
+6474,periurban_4p8_25km,Open vegetation
+6766,periurban_4p8_25km,Open vegetation
+6912,extended_25_50km,Cropland-managed
+7057,extended_25_50km,Open vegetation
+7078,extended_25_50km,Cropland-managed
+7078,periurban_4p8_25km,Cropland-managed
+7092,extended_25_50km,Open vegetation
+7092,periurban_4p8_25km,Open vegetation
+7131,extended_25_50km,Open vegetation
+7151,extended_25_50km,Cropland-managed
+7151,periurban_4p8_25km,Cropland-managed
+7168,extended_25_50km,Open vegetation
+7168,periurban_4p8_25km,Open vegetation
+7243,extended_25_50km,Open vegetation
+7243,periurban_4p8_25km,Open vegetation
+7358,extended_25_50km,Open vegetation
+7358,periurban_4p8_25km,Open vegetation
+7428,extended_25_50km,Cropland-managed
+7439,extended_25_50km,Open vegetation
+7468,periurban_4p8_25km,Forest
+7471,extended_25_50km,Cropland-managed
+7471,periurban_4p8_25km,Cropland-managed
+7516,extended_25_50km,Open vegetation
+7516,periurban_4p8_25km,Open vegetation
+7563,extended_25_50km,Open vegetation
+7599,periurban_4p8_25km,Open vegetation
+7676,extended_25_50km,Open vegetation
+7716,extended_25_50km,Open vegetation
+7716,periurban_4p8_25km,Open vegetation
+7738,extended_25_50km,Cropland-managed
+7738,periurban_4p8_25km,Cropland-managed
+7739,periurban_4p8_25km,Cropland-managed
+7794,extended_25_50km,Cropland-managed
+7794,periurban_4p8_25km,Cropland-managed
+7829,extended_25_50km,Cropland-managed
+7829,periurban_4p8_25km,Cropland-managed
+7867,extended_25_50km,Open vegetation
+7963,extended_25_50km,Cropland-managed
+7963,periurban_4p8_25km,Cropland-managed
+7991,extended_25_50km,Cropland-managed
+8120,extended_25_50km,Open vegetation
+8120,periurban_4p8_25km,Open vegetation
+8234,extended_25_50km,Cropland-managed
+8234,periurban_4p8_25km,Cropland-managed
+8305,extended_25_50km,Cropland-managed
+8305,periurban_4p8_25km,Cropland-managed
+8326,extended_25_50km,Cropland-managed
+8353,extended_25_50km,Cropland-managed
+8353,periurban_4p8_25km,Cropland-managed
+8363,extended_25_50km,Open vegetation
+8363,periurban_4p8_25km,Open vegetation
+8388,extended_25_50km,Cropland-managed
+8388,periurban_4p8_25km,Open vegetation
+8403,extended_25_50km,Cropland-managed
+8403,periurban_4p8_25km,Open vegetation
+8564,extended_25_50km,Cropland-managed
+8565,extended_25_50km,Cropland-managed
+8565,periurban_4p8_25km,Cropland-managed
+8626,extended_25_50km,Cropland-managed
+8666,extended_25_50km,Cropland-managed
+8806,extended_25_50km,Cropland-managed
+8806,periurban_4p8_25km,Cropland-managed
+8860,extended_25_50km,Cropland-managed
+8886,extended_25_50km,Cropland-managed
+8886,periurban_4p8_25km,Cropland-managed
+9025,extended_25_50km,Cropland-managed
+9107,extended_25_50km,Cropland-managed
+9107,periurban_4p8_25km,Cropland-managed
+9127,extended_25_50km,Cropland-managed
+9191,extended_25_50km,Cropland-managed
+9191,periurban_4p8_25km,Cropland-managed
+9229,extended_25_50km,Cropland-managed
+9229,periurban_4p8_25km,Cropland-managed
+9251,periurban_4p8_25km,Open vegetation
+9277,extended_25_50km,Cropland-managed
+9329,periurban_4p8_25km,Cropland-managed
+9410,extended_25_50km,Forest
+9410,periurban_4p8_25km,Cropland-managed
+9429,extended_25_50km,Cropland-managed
+9429,periurban_4p8_25km,Cropland-managed
+9431,extended_25_50km,Cropland-managed
+9431,periurban_4p8_25km,Cropland-managed
+9445,extended_25_50km,Cropland-managed
+9445,periurban_4p8_25km,Cropland-managed
+9466,extended_25_50km,Cropland-managed
+9466,periurban_4p8_25km,Cropland-managed
+9571,extended_25_50km,Cropland-managed
+9571,periurban_4p8_25km,Cropland-managed
+9603,extended_25_50km,Cropland-managed
+9779,periurban_4p8_25km,Cropland-managed
+9801,extended_25_50km,Cropland-managed
+9801,periurban_4p8_25km,Cropland-managed
+9843,extended_25_50km,Open vegetation
+9843,periurban_4p8_25km,Open vegetation
+9939,extended_25_50km,Open vegetation
+9939,periurban_4p8_25km,Open vegetation
+9968,extended_25_50km,Cropland-managed
+9968,periurban_4p8_25km,Cropland-managed
+9981,extended_25_50km,Cropland-managed
+9981,periurban_4p8_25km,Cropland-managed
+10099,extended_25_50km,Cropland-managed
+10099,periurban_4p8_25km,Cropland-managed
+10143,extended_25_50km,Cropland-managed
+10143,periurban_4p8_25km,Cropland-managed
+10199,extended_25_50km,Cropland-managed
+10403,extended_25_50km,Cropland-managed
+10403,periurban_4p8_25km,Cropland-managed
+10663,extended_25_50km,Open vegetation
+10715,extended_25_50km,Cropland-managed
+10715,periurban_4p8_25km,Cropland-managed
+10816,extended_25_50km,Forest
+10816,periurban_4p8_25km,Cropland-managed
+10933,extended_25_50km,Open vegetation
+11003,extended_25_50km,Open vegetation
+11003,periurban_4p8_25km,Open vegetation
+11079,extended_25_50km,Open vegetation
+11173,extended_25_50km,Open vegetation
+11173,periurban_4p8_25km,Open vegetation
+11184,extended_25_50km,Open vegetation
+11185,periurban_4p8_25km,Open vegetation
+11407,extended_25_50km,Open vegetation
+11407,periurban_4p8_25km,Open vegetation
+11500,extended_25_50km,Open vegetation
+11500,periurban_4p8_25km,Open vegetation
+11621,extended_25_50km,Open vegetation
+11653,extended_25_50km,Open vegetation
