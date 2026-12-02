@@ -1,20 +1,29 @@
-affine==2.4.0
+# Python packages observed in the Windows analysis environment (Python 3.12.13).
+# Use environment.yml for compiled geospatial and GRIB libraries. This list is
+# a version record for import dependencies, not a platform-specific lockfile.
+affine==3.0.0
 cdsapi==0.7.7
-geopandas==1.1.1
+GDAL==3.6.2
+geopandas==1.1.4
+joblib==1.5.3
 linearmodels==7.0
-matplotlib==3.10.7
-netCDF4==1.7.3
-numpy==1.26.4
-pandas==2.3.3
+matplotlib==3.11.1
+netCDF4==1.7.4
+numcodecs==0.16.5
+numpy==2.5.2
+pandas==3.0.5
 paramiko==3.5.1
-pillow==12.0.0
-PyMuPDF==1.26.4
-pyogrio==0.11.1
-pyproj==3.7.1
-rasterio==1.4.3
-requests==2.32.5
-scikit-learn==1.7.2
-scipy==1.15.3
+pillow==11.3.0
+pyarrow==23.0.1
+pymupdf==2.1
+pyogrio==0.13.0
+pyproj==3.7.2
+rasterio==1.5.1
+requests==2.34.2
+scikit-learn==1.9.0
+scipy==1.18.0
 shapely==2.1.2
 statsmodels==0.14.6
-xarray==2025.6.1
+threadpoolctl==3.6.0
+xarray==2026.7.0
+zarr==3.3.0

@@ -1,0 +1,109 @@
+{
+  "main_7": {
+    "estimate": 0.11402783805740431,
+    "cluster_se": 0.1638243438177321,
+    "p_bootstrap_two_sided": 0.6987,
+    "valid_null_draws": 9999,
+    "ci95_components": [
+      [
+        -0.1586101922310138,
+        0.6164469740691887
+      ]
+    ],
+    "inversion_closed": true,
+    "inversion_search_radius": 1.3105947505418567,
+    "inversion_grid_points": 321,
+    "clusters": 12,
+    "valid_simultaneous_draws": 9999,
+    "max_t_critical": 2.8114911244469196,
+    "rows": 52596,
+    "clustering": "city_id",
+    "pre_mean": 0.1853046408341979,
+    "post_mean": 0.2993324788916022,
+    "fixed_effect_rank": 1728
+  },
+  "main_7_year_clusters": {
+    "estimate": 0.11402783805740431,
+    "cluster_se": 0.12794229701874552,
+    "p_bootstrap_two_sided": 0.3616,
+    "valid_null_draws": 9999,
+    "ci95_components": [
+      [
+        -0.107347488126317,
+        0.5083136759371214
+      ]
+    ],
+    "inversion_closed": true,
+    "inversion_search_radius": 1.0235383761499641,
+    "inversion_grid_points": 321,
+    "clusters": 12,
+    "rows": 52596,
+    "clustering": "year",
+    "pre_mean": 0.1853046408341979,
+    "post_mean": 0.2993324788916022,
+    "fixed_effect_rank": 1728
+  },
+  "short_3": {
+    "estimate": 0.154578428678394,
+    "cluster_se": 0.25010886430862583,
+    "p_bootstrap_two_sided": 0.646,
+    "valid_null_draws": 9999,
+    "ci95_components": [
+      [
+        -0.33536956726570666,
+        0.9424840183654969
+      ]
+    ],
+    "inversion_closed": true,
+    "inversion_search_radius": 2.0008709144690067,
+    "inversion_grid_points": 321,
+    "clusters": 12,
+    "rows": 52596,
+    "clustering": "city_id",
+    "pre_mean": 0.2185938586633438,
+    "post_mean": 0.3731722873417378,
+    "fixed_effect_rank": 1728
+  },
+  "main_7_common_interior": {
+    "estimate": 0.07041084535396312,
+    "cluster_se": 0.12222429502692538,
+    "p_bootstrap_two_sided": 0.6979,
+    "valid_null_draws": 9999,
+    "ci95_components": [
+      [
+        -0.17029224442398289,
+        0.4360697541287607
+      ]
+    ],
+    "inversion_closed": true,
+    "inversion_search_radius": 0.977794360215403,
+    "inversion_grid_points": 321,
+    "clusters": 12,
+    "rows": 52428,
+    "clustering": "city_id",
+    "pre_mean": 0.1484121502966297,
+    "post_mean": 0.21882299565059282,
+    "fixed_effect_rank": 1728
+  },
+  "long_14_common_interior": {
+    "estimate": 0.06925775908204597,
+    "cluster_se": 0.1198406629481478,
+    "p_bootstrap_two_sided": 0.7384,
+    "valid_null_draws": 9999,
+    "ci95_components": [
+      [
+        -0.15849932715523907,
+        0.43543846641973827
+      ]
+    ],
+    "inversion_closed": true,
+    "inversion_search_radius": 0.9587253035851824,
+    "inversion_grid_points": 321,
+    "clusters": 12,
+    "rows": 52428,
+    "clustering": "city_id",
+    "pre_mean": 0.19680977413309686,
+    "post_mean": 0.2660675332151428,
+    "fixed_effect_rank": 1728
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "atlas": {"version": "v20260408", "record": 17669692, "doi": "10.5281/zenodo.17669692", "local_input": "data/raw/gfa_v20260408_full"},
+  "discovery": {"fire_seasons": [2003, 2022], "cities": 524, "units": 1048, "annual_minimum_elevated_attributes": 2, "recurrence_minimum_elevated_seasons": 10, "reference": "leave-one-out same-season fire-active peers", "distance_bands_km": [[4.8, 25], [25, 50]], "activity_bin_km": 5, "activity_bin_days": 7},
+  "wui": {"map_record": 7941460, "distance_bands_km": [[0, 2.4], [0, 4.8], [0, 10]]},
+  "later_period": {"fire_seasons": [2023, 2024], "eligible_units": 1046},
+  "viirs": {"platform": "Suomi-NPP", "product": "VNP14IMGML", "collection": 2, "version": 4, "independent_window_utc": ["2014-01", "2024-12"]},
+  "weather": {"product": "CEMS fire danger indices historical data", "system": "4.1", "grid_degrees": 0.25, "calendar_scenarios": 500},
+  "administrative": {"cities": 166, "units": 274, "boundary_type": "gbOpen", "levels": ["ADM0", "ADM1", "ADM2"], "areal_precision_m": 0.001},
+  "pm25": {"cities": 12, "utc_years": [2013, 2024], "cams_product": "EAC4", "primary_contrast": "post-minus-pre 1–7 day mean aligned FRP slope", "units": "micrograms per cubic meter per 100 MW"},
+  "root_layout": {"raw": "data/raw", "interim": "data/interim", "checkpoints": "outputs/rebuild_v20260408", "local_method_contracts": "inputs/checkpoints", "display_data": "source_data"}
+}

@@ -1,9 +1,0 @@
-{
-  "name": "recurrent-city-fires-figure-rendering",
-  "private": true,
-  "version": "1.0.0",
-  "description": "Local SVG rendering dependency for the manuscript figure workflow.",
-  "dependencies": {
-    "sharp": "^0.34.3"
-  }
-}

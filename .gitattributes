@@ -1,0 +1,3 @@
+source_data/** -text whitespace=cr-at-eol
+config/** text eol=lf
+*.py text eol=lf
