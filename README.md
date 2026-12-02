@@ -1,3 +1,5 @@
+This code-related work is currently in the submission stage and can not be used before it is officially accepted
+
 # Declining fire activity masks recurrent fire systems surrounding cities worldwide
 
 This repository supports the revised study of recurrent fire activity around major cities. The analysis uses Global Fire Atlas v20260408 and 524 urban centers with a reported 2025 population of at least one million. The 4.8–25 km and 25–50 km bands form 1,048 city–zone units. The 0–4.8 km band is a geometric near-edge comparator for the wildland–urban interface analysis.
