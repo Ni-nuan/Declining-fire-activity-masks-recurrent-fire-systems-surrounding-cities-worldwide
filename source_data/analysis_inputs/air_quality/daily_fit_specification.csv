@@ -1,0 +1,11 @@
+setting,value_json
+response_column,"""cams_pm25_ug_m3"""
+source_increment_mw,100
+ordered_main_columns,"[""total_pre_far"", ""total_pre_near"", ""total_day0"", ""total_post_near"", ""total_post_far"", ""aligned_pre_far"", ""aligned_pre_near"", ""aligned_day0"", ""aligned_post_near"", ""aligned_post_far"", ""era5_t2m_K"", ""era5_d2m_K"", ""era5_tp_mm"", ""era5_blh_m"", ""era5_source_cloud_fraction"", ""weekday_1"", ""weekday_2"", ""weekday_3"", ""weekday_4"", ""weekday_5"", ""weekday_6""]"
+outcome_day_minus_source_day,"{""pre_outer"": [-14, -13, -12, -11, -10, -9, -8], ""pre_far"": [-7, -6, -5, -4], ""pre_near"": [-3, -2, -1], ""day0"": [0], ""post_near"": [1, 2, 3], ""post_far"": [4, 5, 6, 7], ""post_outer"": [8, 9, 10, 11, 12, 13, 14]}"
+main_contrast,"{""aligned_pre_far"": -0.5714285714285714, ""aligned_pre_near"": -0.42857142857142855, ""aligned_post_near"": 0.42857142857142855, ""aligned_post_far"": 0.5714285714285714}"
+short_contrast,"{""aligned_pre_near"": -1, ""aligned_post_near"": 1}"
+bootstrap_draws,9999
+seed,20261126
+restricted_wild_weight_distribution,"""Webb six-point"""
+calendar_comparison_cluster,"""UTC calendar year"""

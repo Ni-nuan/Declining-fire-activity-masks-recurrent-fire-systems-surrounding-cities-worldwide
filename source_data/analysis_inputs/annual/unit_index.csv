@@ -1,0 +1,1049 @@
+city_id,zone,city_name,country,region,pathway,years_multi,cumulative_mfad,extent_years,persistence_years,activity_years,recurrent_multi
+39,extended_25_50km,Dakar,Senegal,Sub-Saharan Africa,Cropland-managed,0,0.0,0,0,0,False
+39,periurban_4p8_25km,Dakar,Senegal,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+40,extended_25_50km,Serrekunda,Gambia,Sub-Saharan Africa,Open vegetation,14,9.605806316274544,20,14,12,True
+40,periurban_4p8_25km,Serrekunda,Gambia,Sub-Saharan Africa,Open vegetation,5,3.22825901618701,16,5,5,False
+47,extended_25_50km,Freetown,Sierra Leone,Sub-Saharan Africa,Open vegetation,14,7.674382230765537,9,14,16,True
+47,periurban_4p8_25km,Freetown,Sierra Leone,Sub-Saharan Africa,Open vegetation,9,5.4489267378937845,7,9,12,False
+50,extended_25_50km,Monrovia,Liberia,Sub-Saharan Africa,Open vegetation,2,0.917946003210454,1,2,2,False
+50,periurban_4p8_25km,Monrovia,Liberia,Sub-Saharan Africa,Open vegetation,3,1.3994998107938512,3,4,2,False
+70,extended_25_50km,Turin,Italy,Europe,Cropland-managed,10,8.590604784591532,12,10,6,True
+70,periurban_4p8_25km,Turin,Italy,Europe,Open vegetation,1,0.5820611747084228,1,3,0,False
+109,extended_25_50km,Sofia,Bulgaria,Europe,Open vegetation,8,3.2514960449688006,6,6,8,False
+109,periurban_4p8_25km,Sofia,Bulgaria,Europe,Open vegetation,2,1.319164783554929,3,2,3,False
+152,extended_25_50km,Manama,Bahrain,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+152,periurban_4p8_25km,Manama,Bahrain,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+153,extended_25_50km,Doha,Qatar,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+153,periurban_4p8_25km,Doha,Qatar,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+178,extended_25_50km,Singapore,Singapore,Eastern and South-Eastern Asia,Open vegetation,3,3.68805133040206,3,6,4,False
+178,periurban_4p8_25km,Singapore,Singapore,Eastern and South-Eastern Asia,Open vegetation,1,0.049591999972116545,0,2,4,False
+212,extended_25_50km,La Paz,Bolivia,Latin America and the Caribbean,Open vegetation,8,5.28098200857844,6,8,9,False
+212,periurban_4p8_25km,La Paz,Bolivia,Latin America and the Caribbean,Open vegetation,0,0.0,0,1,0,False
+214,extended_25_50km,Mendoza,Argentina,Latin America and the Caribbean,Open vegetation,1,0.12958640999217486,1,1,1,False
+214,periurban_4p8_25km,Mendoza,Argentina,Latin America and the Caribbean,Open vegetation,2,0.7316135208332368,3,1,2,False
+217,extended_25_50km,Asuncion,Paraguay,Latin America and the Caribbean,Open vegetation,20,79.24344335357988,20,20,20,True
+217,periurban_4p8_25km,Asuncion,Paraguay,Latin America and the Caribbean,Open vegetation,20,67.92980972457661,20,20,20,True
+222,extended_25_50km,Nouakchott,Mauritania,Sub-Saharan Africa,Other,0,0.0,0,0,0,False
+222,periurban_4p8_25km,Nouakchott,Mauritania,Sub-Saharan Africa,Other,0,0.0,0,0,0,False
+231,extended_25_50km,Lisbon,Portugal,Europe,Open vegetation,5,2.9599520513085427,3,5,6,False
+231,periurban_4p8_25km,Lisbon,Portugal,Europe,Open vegetation,5,4.536308296646836,5,5,6,False
+244,extended_25_50km,Rotterdam [The Hague],Netherlands,Europe,Open vegetation,1,0.30941782157585224,1,1,0,False
+244,periurban_4p8_25km,Rotterdam [The Hague],Netherlands,Europe,Other,0,0.0,0,0,0,False
+258,extended_25_50km,Tripoli,Libya,Northern Africa and Western Asia,Open vegetation,0,0.0,1,0,0,False
+258,periurban_4p8_25km,Tripoli,Libya,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+291,extended_25_50km,Alexandria,Egypt,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,2,0,False
+291,periurban_4p8_25km,Alexandria,Egypt,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+295,extended_25_50km,Bujumbura,Burundi,Sub-Saharan Africa,Open vegetation,1,0.17451027996256543,0,3,1,False
+295,periurban_4p8_25km,Bujumbura,Burundi,Sub-Saharan Africa,Cropland-managed,0,0.0,1,0,0,False
+299,extended_25_50km,Maputo,Mozambique,Sub-Saharan Africa,Open vegetation,18,19.146331586921352,18,18,19,True
+299,periurban_4p8_25km,Maputo,Mozambique,Sub-Saharan Africa,Open vegetation,19,19.331752711666606,19,17,19,True
+312,extended_25_50km,Yerevan,Armenia,Northern Africa and Western Asia,Open vegetation,12,14.299014841806367,12,12,13,True
+312,periurban_4p8_25km,Yerevan,Armenia,Northern Africa and Western Asia,Cropland-managed,6,4.268218507529623,6,6,4,False
+337,extended_25_50km,Ulaanbaatar,Mongolia,Eastern and South-Eastern Asia,Open vegetation,4,5.013036034939987,4,4,3,False
+337,periurban_4p8_25km,Ulaanbaatar,Mongolia,Eastern and South-Eastern Asia,Open vegetation,0,0.0,1,0,0,False
+348,extended_25_50km,Seoul,South Korea,Eastern and South-Eastern Asia,Open vegetation,7,6.671408850242052,14,6,5,False
+348,periurban_4p8_25km,Seoul,South Korea,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,1,1,2,False
+351,extended_25_50km,Sapporo,Japan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+351,periurban_4p8_25km,Sapporo,Japan,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+358,extended_25_50km,Vancouver,Canada,Northern America,Forest,5,2.7122272649186927,3,5,9,False
+358,periurban_4p8_25km,Vancouver,Canada,Northern America,Forest,2,0.9233727254924585,1,2,6,False
+362,extended_25_50km,Managua,Nicaragua,Latin America and the Caribbean,Cropland-managed,20,36.48265455225803,20,20,20,True
+362,periurban_4p8_25km,Managua,Nicaragua,Latin America and the Caribbean,Cropland-managed,20,25.188840275833847,20,20,19,True
+363,extended_25_50km,San José,Costa Rica,Latin America and the Caribbean,Open vegetation,0,0.0,1,1,0,False
+363,periurban_4p8_25km,San José,Costa Rica,Latin America and the Caribbean,Open vegetation,0,0.0,1,0,0,False
+367,extended_25_50km,Havana,Cuba,Latin America and the Caribbean,Open vegetation,20,27.476169392697685,18,20,20,True
+367,periurban_4p8_25km,Havana,Cuba,Latin America and the Caribbean,Cropland-managed,14,11.976315230093444,12,14,14,True
+391,extended_25_50km,Bamako,Mali,Sub-Saharan Africa,Open vegetation,20,33.56686193492051,20,20,20,True
+391,periurban_4p8_25km,Bamako,Mali,Sub-Saharan Africa,Open vegetation,20,34.60259214166925,20,20,20,True
+394,extended_25_50km,Dublin,Ireland,Europe,Open vegetation,0,0.0,0,0,2,False
+394,periurban_4p8_25km,Dublin,Ireland,Europe,Open vegetation,3,2.0081573192095297,2,3,4,False
+395,extended_25_50km,Bobo-Dioulasso,Burkina Faso,Sub-Saharan Africa,Open vegetation,16,13.006674756350495,17,14,16,True
+395,periurban_4p8_25km,Bobo-Dioulasso,Burkina Faso,Sub-Saharan Africa,Open vegetation,13,9.994258080952878,13,12,14,True
+424,extended_25_50km,N'Djamena,Chad,Sub-Saharan Africa,Cropland-managed,15,9.557992691107408,20,15,13,True
+424,periurban_4p8_25km,N'Djamena,Chad,Sub-Saharan Africa,Cropland-managed,6,1.2390263553168694,13,6,4,False
+427,extended_25_50km,Brazzaville,Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,28.469250574260776,20,20,20,True
+427,periurban_4p8_25km,Brazzaville,Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,28.52554345300947,20,20,20,True
+431,extended_25_50km,Cape Town,South Africa,Sub-Saharan Africa,Open vegetation,1,0.4296169278646543,9,0,1,False
+431,periurban_4p8_25km,Cape Town,South Africa,Sub-Saharan Africa,Open vegetation,1,0.08496484703599462,5,1,0,False
+456,extended_25_50km,Gaza,Palestine,Northern Africa and Western Asia,Open vegetation,4,2.5836785433478124,6,4,4,False
+456,periurban_4p8_25km,Gaza,Palestine,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+457,extended_25_50km,Tel Aviv,Israel,Northern Africa and Western Asia,Open vegetation,1,0.13176925342305776,3,1,0,False
+457,periurban_4p8_25km,Tel Aviv,Israel,Northern Africa and Western Asia,Open vegetation,0,0.0,1,0,1,False
+458,extended_25_50km,Beirut,Lebanon,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+458,periurban_4p8_25km,Beirut,Lebanon,Northern Africa and Western Asia,Open vegetation,1,0.07383603214827984,2,1,1,False
+461,extended_25_50km,Lilongwe,Malawi,Sub-Saharan Africa,Open vegetation,1,0.08829696549987935,0,1,1,False
+461,periurban_4p8_25km,Lilongwe,Malawi,Sub-Saharan Africa,Cropland-managed,0,0.0,0,1,0,False
+475,extended_25_50km,Kuwait City,Kuwait,Northern Africa and Western Asia,Other,0,0.0,2,0,0,False
+475,periurban_4p8_25km,Kuwait City,Kuwait,Northern Africa and Western Asia,Other,0,0.0,0,0,1,False
+498,extended_25_50km,Perth,Australia,Australia and New Zealand,Open vegetation,16,11.978710123396596,20,15,11,True
+498,periurban_4p8_25km,Perth,Australia,Australia and New Zealand,Open vegetation,13,10.591035590621859,19,12,10,True
+507,extended_25_50km,Tijuana,México,Latin America and the Caribbean,Open vegetation,4,3.216146988202976,16,4,3,False
+507,periurban_4p8_25km,Tijuana,México,Latin America and the Caribbean,Open vegetation,10,9.331433926826872,13,9,6,True
+511,extended_25_50km,San Pedro Sula,Honduras,Latin America and the Caribbean,Open vegetation,15,18.77657671803591,14,16,16,True
+511,periurban_4p8_25km,San Pedro Sula,Honduras,Latin America and the Caribbean,Cropland-managed,20,38.81596174410864,20,20,20,True
+548,extended_25_50km,Niamey,Niger,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+548,periurban_4p8_25km,Niamey,Niger,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+560,extended_25_50km,Prague,Czechia,Europe,Cropland-managed,2,0.5504696732229135,0,2,2,False
+560,periurban_4p8_25km,Prague,Czechia,Europe,Open vegetation,0,0.0,0,1,0,False
+564,extended_25_50km,Cabinda,Angola,Sub-Saharan Africa,Open vegetation,4,1.861171151335914,5,6,3,False
+564,periurban_4p8_25km,Cabinda,Angola,Sub-Saharan Africa,Open vegetation,18,13.55429391064369,16,19,18,True
+572,extended_25_50km,Helsinki,Finland,Europe,Open vegetation,0,0.0,0,0,1,False
+572,periurban_4p8_25km,Helsinki,Finland,Europe,Open vegetation,0,0.0,0,0,1,False
+573,extended_25_50km,Belgrade,Serbia,Europe,Cropland-managed,15,18.914910979677362,14,15,18,True
+573,periurban_4p8_25km,Belgrade,Serbia,Europe,Cropland-managed,14,20.260200437953078,13,16,13,True
+582,extended_25_50km,Bangui,Central African Republic,Sub-Saharan Africa,Open vegetation,20,37.06258680099696,20,20,20,True
+582,periurban_4p8_25km,Bangui,Central African Republic,Sub-Saharan Africa,Open vegetation,20,36.255561485568926,20,20,20,True
+586,extended_25_50km,Saint Petersburg,Russia,Europe,Open vegetation,18,33.90928310675303,18,18,18,True
+586,periurban_4p8_25km,Saint Petersburg,Russia,Europe,Open vegetation,16,26.946507392503552,15,15,16,True
+597,extended_25_50km,Kigali,Rwanda,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+597,periurban_4p8_25km,Kigali,Rwanda,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+632,extended_25_50km,Colombo [Sri Jayawardenepura Kotte],Sri Lanka,Central and Southern Asia,Other,0,0.0,0,0,0,False
+632,periurban_4p8_25km,Colombo [Sri Jayawardenepura Kotte],Sri Lanka,Central and Southern Asia,Other,0,0.0,0,0,0,False
+658,extended_25_50km,Panama City,Panama,Latin America and the Caribbean,Open vegetation,11,14.932957329083715,11,11,10,True
+658,periurban_4p8_25km,Panama City,Panama,Latin America and the Caribbean,Open vegetation,8,6.566432723743524,7,9,7,False
+666,extended_25_50km,Cochabamba,Bolivia,Latin America and the Caribbean,Open vegetation,4,1.7587071411954998,10,4,2,False
+666,periurban_4p8_25km,Cochabamba,Bolivia,Latin America and the Caribbean,Open vegetation,3,2.684274216146883,5,4,3,False
+673,extended_25_50km,Coyah,Guinea,Sub-Saharan Africa,Open vegetation,20,14.729109575726136,18,20,20,True
+673,periurban_4p8_25km,Coyah,Guinea,Sub-Saharan Africa,Open vegetation,19,17.38393272053246,18,18,20,True
+693,extended_25_50km,Essen,Germany,Europe,Cropland-managed,0,0.0,0,0,0,False
+693,periurban_4p8_25km,Essen,Germany,Europe,Open vegetation,0,0.0,0,0,0,False
+698,extended_25_50km,Copenhagen,Denmark,Europe,Cropland-managed,0,0.0,0,0,0,False
+698,periurban_4p8_25km,Copenhagen,Denmark,Europe,Cropland-managed,1,0.12931297272608425,1,2,0,False
+724,extended_25_50km,Minsk,Belarus,Europe,Open vegetation,6,3.6465981370534553,4,6,8,False
+724,periurban_4p8_25km,Minsk,Belarus,Europe,Cropland-managed,2,0.6118842628244111,1,3,5,False
+749,extended_25_50km,Medina,Saudi Arabia,Northern Africa and Western Asia,Other,1,0.1479571940235883,0,1,1,False
+749,periurban_4p8_25km,Medina,Saudi Arabia,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+761,extended_25_50km,Herat,Afghanistan,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+761,periurban_4p8_25km,Herat,Afghanistan,Central and Southern Asia,Other,0,0.0,0,0,0,False
+764,extended_25_50km,Bishkek,Kyrgyzstan,Central and Southern Asia,Cropland-managed,9,8.135958110425621,11,8,8,False
+764,periurban_4p8_25km,Bishkek,Kyrgyzstan,Central and Southern Asia,Cropland-managed,11,9.277460038909787,12,9,13,True
+792,extended_25_50km,Guayaquil,Ecuador,Latin America and the Caribbean,Open vegetation,17,20.577092291522774,15,18,18,True
+792,periurban_4p8_25km,Guayaquil,Ecuador,Latin America and the Caribbean,Open vegetation,15,13.063238821993846,9,15,16,True
+804,extended_25_50km,Montevideo,Uruguay,Latin America and the Caribbean,Open vegetation,1,0.3327131564783034,0,1,2,False
+804,periurban_4p8_25km,Montevideo,Uruguay,Latin America and the Caribbean,Open vegetation,2,0.9568541427911115,2,2,2,False
+820,extended_25_50km,Lomé,Togo,Sub-Saharan Africa,Open vegetation,19,17.770388152280894,20,19,16,True
+820,periurban_4p8_25km,Lomé,Togo,Sub-Saharan Africa,Open vegetation,16,13.739011025800998,18,16,13,True
+832,extended_25_50km,Douala,Cameroon,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+832,periurban_4p8_25km,Douala,Cameroon,Sub-Saharan Africa,Open vegetation,0,0.0,0,2,0,False
+854,extended_25_50km,Athens,Greece,Europe,Open vegetation,9,7.752652756613386,10,7,11,False
+854,periurban_4p8_25km,Athens,Greece,Europe,Open vegetation,3,2.25411862908258,10,3,1,False
+876,extended_25_50km,Duhok,Iraq,Northern Africa and Western Asia,Cropland-managed,19,30.39780525898629,19,19,17,True
+876,periurban_4p8_25km,Duhok,Iraq,Northern Africa and Western Asia,Cropland-managed,13,19.62311110233152,15,12,13,True
+906,extended_25_50km,Taichung,Taiwan,Eastern and South-Eastern Asia,Open vegetation,1,0.11137655543878776,1,2,0,False
+906,periurban_4p8_25km,Taichung,Taiwan,Eastern and South-Eastern Asia,Cropland-managed,1,0.3690317785347193,2,1,0,False
+907,extended_25_50km,Fukuoka,Japan,Eastern and South-Eastern Asia,Open vegetation,3,0.8352114104944642,4,1,2,False
+907,periurban_4p8_25km,Fukuoka,Japan,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+916,extended_25_50km,San Salvador,El Salvador,Latin America and the Caribbean,Cropland-managed,11,10.79510749954923,8,13,12,True
+916,periurban_4p8_25km,San Salvador,El Salvador,Latin America and the Caribbean,Cropland-managed,10,10.206970231442176,10,11,9,True
+945,extended_25_50km,Oran,Algeria,Northern Africa and Western Asia,Cropland-managed,0,0.0,3,0,0,False
+945,periurban_4p8_25km,Oran,Algeria,Northern Africa and Western Asia,Open vegetation,4,1.5080931935100848,3,2,5,False
+964,extended_25_50km,Budapest,Hungary,Europe,Cropland-managed,2,0.7351862995031111,2,4,2,False
+964,periurban_4p8_25km,Budapest,Hungary,Europe,Cropland-managed,0,0.0,1,0,0,False
+992,extended_25_50km,Amman,Jordan,Northern Africa and Western Asia,Cropland-managed,0,0.0,1,0,0,False
+992,periurban_4p8_25km,Amman,Jordan,Northern Africa and Western Asia,Open vegetation,0,0.0,0,0,0,False
+1007,extended_25_50km,Dubai,United Arab Emirates,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+1007,periurban_4p8_25km,Dubai,United Arab Emirates,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+1027,extended_25_50km,Kitakyushu,Japan,Eastern and South-Eastern Asia,Forest,0,0.0,1,0,0,False
+1027,periurban_4p8_25km,Kitakyushu,Japan,Eastern and South-Eastern Asia,Open vegetation,0,0.0,5,0,0,False
+1058,extended_25_50km,Porto,Portugal,Europe,Open vegetation,18,37.93320003318257,16,19,18,True
+1058,periurban_4p8_25km,Porto,Portugal,Europe,Open vegetation,14,18.212066797729882,14,16,14,True
+1063,extended_25_50km,Takoradi,Ghana,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1063,periurban_4p8_25km,Takoradi,Ghana,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1081,extended_25_50km,Vienna,Austria,Europe,Cropland-managed,1,0.06158409068817695,0,1,1,False
+1081,periurban_4p8_25km,Vienna,Austria,Europe,Cropland-managed,1,0.16971041971920367,2,1,0,False
+1082,extended_25_50km,Luanda,Angola,Sub-Saharan Africa,Open vegetation,5,1.5188314133096352,4,4,8,False
+1082,periurban_4p8_25km,Luanda,Angola,Sub-Saharan Africa,Open vegetation,10,3.6478926386778854,10,11,7,True
+1094,extended_25_50km,Izmir,Turkey,Northern Africa and Western Asia,Cropland-managed,9,6.628924313928578,12,9,9,False
+1094,periurban_4p8_25km,Izmir,Turkey,Northern Africa and Western Asia,Cropland-managed,5,3.8890544789740074,5,7,6,False
+1112,extended_25_50km,Jeddah,Saudi Arabia,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+1112,periurban_4p8_25km,Jeddah,Saudi Arabia,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+1121,extended_25_50km,Ashgabat,Turkmenistan,Central and Southern Asia,Open vegetation,13,9.464970699941018,10,13,12,True
+1121,periurban_4p8_25km,Ashgabat,Turkmenistan,Central and Southern Asia,Open vegetation,8,6.23607723868825,6,7,11,False
+1142,extended_25_50km,Taipei,Taiwan,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+1142,periurban_4p8_25km,Taipei,Taiwan,Eastern and South-Eastern Asia,Forest,0,0.0,0,0,0,False
+1147,extended_25_50km,Auckland,New Zealand,Australia and New Zealand,Other,0,0.0,0,0,0,False
+1147,periurban_4p8_25km,Auckland,New Zealand,Australia and New Zealand,Other,0,0.0,0,0,0,False
+1158,extended_25_50km,Cali,Colombia,Latin America and the Caribbean,Open vegetation,8,2.7196394716781547,3,9,10,False
+1158,periurban_4p8_25km,Cali,Colombia,Latin America and the Caribbean,Open vegetation,14,12.315485721903162,10,14,14,True
+1186,extended_25_50km,Cologne,Germany,Europe,Other,0,0.0,1,0,0,False
+1186,periurban_4p8_25km,Cologne,Germany,Europe,Other,0,0.0,0,0,0,False
+1236,extended_25_50km,Dushanbe,Tajikistan,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+1236,periurban_4p8_25km,Dushanbe,Tajikistan,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+1262,extended_25_50km,Calgary,Canada,Northern America,Cropland-managed,1,1.0695049868254929,1,1,1,False
+1262,periurban_4p8_25km,Calgary,Canada,Northern America,Cropland-managed,0,0.0,0,0,1,False
+1268,extended_25_50km,Maracaibo,Venezuela,Latin America and the Caribbean,Open vegetation,6,1.6674744105325956,6,7,6,False
+1268,periurban_4p8_25km,Maracaibo,Venezuela,Latin America and the Caribbean,Open vegetation,0,0.0,2,0,0,False
+1269,extended_25_50km,Port-au-Prince,Haiti,Latin America and the Caribbean,Cropland-managed,1,0.19538190412095005,1,1,0,False
+1269,periurban_4p8_25km,Port-au-Prince,Haiti,Latin America and the Caribbean,Cropland-managed,0,0.0,0,0,0,False
+1284,extended_25_50km,Kumasi,Ghana,Sub-Saharan Africa,Open vegetation,7,3.933581892911283,14,7,6,False
+1284,periurban_4p8_25km,Kumasi,Ghana,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1289,extended_25_50km,Lagos,Nigeria,Sub-Saharan Africa,Open vegetation,7,2.6291045743369903,8,6,7,False
+1289,periurban_4p8_25km,Lagos,Nigeria,Sub-Saharan Africa,Open vegetation,6,1.9401135943211911,4,7,5,False
+1290,extended_25_50km,Brussels,Belgium,Europe,Open vegetation,1,0.8227512809925172,1,1,1,False
+1290,periurban_4p8_25km,Brussels,Belgium,Europe,Cropland-managed,0,0.0,0,0,0,False
+1301,extended_25_50km,Lubango,Angola,Sub-Saharan Africa,Open vegetation,0,0.0,1,0,0,False
+1301,periurban_4p8_25km,Lubango,Angola,Sub-Saharan Africa,Open vegetation,1,0.6587596985769534,3,1,1,False
+1365,extended_25_50km,Tegucigalpa,Honduras,Latin America and the Caribbean,Open vegetation,19,35.265813347635344,18,20,18,True
+1365,periurban_4p8_25km,Tegucigalpa,Honduras,Latin America and the Caribbean,Open vegetation,19,38.086276566264914,19,19,20,True
+1375,extended_25_50km,Santa Cruz de la Sierra,Bolivia,Latin America and the Caribbean,Open vegetation,20,41.628413009428236,20,20,20,True
+1375,periurban_4p8_25km,Santa Cruz de la Sierra,Bolivia,Latin America and the Caribbean,Open vegetation,20,33.4404900900263,20,19,20,True
+1377,extended_25_50km,Manaus,Brazil,Latin America and the Caribbean,Forest,2,2.563147609354112,3,3,2,False
+1377,periurban_4p8_25km,Manaus,Brazil,Latin America and the Caribbean,Open vegetation,1,0.2566737074225532,0,1,1,False
+1399,extended_25_50km,Tunis,Tunisia,Northern Africa and Western Asia,Cropland-managed,3,0.5664953267262816,2,3,2,False
+1399,periurban_4p8_25km,Tunis,Tunisia,Northern Africa and Western Asia,Cropland-managed,1,0.2567296325793253,2,1,0,False
+1419,extended_25_50km,Harare,Zimbabwe,Sub-Saharan Africa,Open vegetation,20,30.449797471820343,20,20,20,True
+1419,periurban_4p8_25km,Harare,Zimbabwe,Sub-Saharan Africa,Open vegetation,20,35.22289571686237,20,20,20,True
+1432,extended_25_50km,Tabriz,Iran,Central and Southern Asia,Other,9,5.427174062031617,5,10,9,False
+1432,periurban_4p8_25km,Tabriz,Iran,Central and Southern Asia,Open vegetation,1,0.5189690737396805,1,1,1,False
+1461,extended_25_50km,San Francisco,United States,Northern America,Open vegetation,3,3.0155687899706614,6,3,1,False
+1461,periurban_4p8_25km,San Francisco,United States,Northern America,Open vegetation,2,1.9173168209660305,6,1,2,False
+1487,extended_25_50km,Ouagadougou,Burkina Faso,Sub-Saharan Africa,Open vegetation,0,0.0,6,0,0,False
+1487,periurban_4p8_25km,Ouagadougou,Burkina Faso,Sub-Saharan Africa,Open vegetation,4,1.6837843869393527,12,3,4,False
+1498,extended_25_50km,Milan,Italy,Europe,Cropland-managed,6,5.54879042793469,7,6,7,False
+1498,periurban_4p8_25km,Milan,Italy,Europe,Cropland-managed,2,1.6499677679068734,2,2,3,False
+1517,extended_25_50km,Lusaka,Zambia,Sub-Saharan Africa,Open vegetation,20,36.73357784605666,20,20,20,True
+1517,periurban_4p8_25km,Lusaka,Zambia,Sub-Saharan Africa,Open vegetation,20,38.17915656336287,20,20,20,True
+1521,extended_25_50km,Ramallah,Palestine,Northern Africa and Western Asia,Open vegetation,3,1.4029738785073822,6,3,4,False
+1521,periurban_4p8_25km,Ramallah,Palestine,Northern Africa and Western Asia,Open vegetation,2,0.6907045588709277,3,2,2,False
+1530,extended_25_50km,Mosul,Iraq,Northern Africa and Western Asia,Cropland-managed,11,19.654909867459605,11,11,12,True
+1530,periurban_4p8_25km,Mosul,Iraq,Northern Africa and Western Asia,Cropland-managed,9,16.461495420032957,10,8,10,False
+1531,extended_25_50km,Mecca,Saudi Arabia,Northern Africa and Western Asia,Open vegetation,1,0.5784482392727228,1,1,0,False
+1531,periurban_4p8_25km,Mecca,Saudi Arabia,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+1564,extended_25_50km,Edmonton,Canada,Northern America,Open vegetation,0,0.0,0,0,0,False
+1564,periurban_4p8_25km,Edmonton,Canada,Northern America,Cropland-managed,0,0.0,0,0,0,False
+1588,extended_25_50km,Cotonou,Benin,Sub-Saharan Africa,Open vegetation,8,2.0980132905688618,9,8,8,False
+1588,periurban_4p8_25km,Cotonou,Benin,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1590,extended_25_50km,Amsterdam,Netherlands,Europe,Other,0,0.0,0,0,0,False
+1590,periurban_4p8_25km,Amsterdam,Netherlands,Europe,Other,0,0.0,0,0,0,False
+1619,extended_25_50km,Damascus,Syria,Northern Africa and Western Asia,Cropland-managed,0,0.0,1,0,0,False
+1619,periurban_4p8_25km,Damascus,Syria,Northern Africa and Western Asia,Cropland-managed,0,0.0,1,0,0,False
+1634,extended_25_50km,Astana,Kazakhstan,Central and Southern Asia,Open vegetation,20,33.204143969943864,20,20,20,True
+1634,periurban_4p8_25km,Astana,Kazakhstan,Central and Southern Asia,Open vegetation,14,24.13873270699919,15,14,14,True
+1646,extended_25_50km,Medan,Indonesia,Eastern and South-Eastern Asia,Open vegetation,2,0.7418397261431244,2,3,1,False
+1646,periurban_4p8_25km,Medan,Indonesia,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+1648,extended_25_50km,Kuala Lumpur,Malaysia,Eastern and South-Eastern Asia,Cropland-managed,5,1.7568804795420312,5,5,3,False
+1648,periurban_4p8_25km,Kuala Lumpur,Malaysia,Eastern and South-Eastern Asia,Open vegetation,1,1.0010795069951912,2,1,1,False
+1667,extended_25_50km,Santo Domingo,Dominican Republic,Latin America and the Caribbean,Open vegetation,12,12.705532782321765,13,13,13,True
+1667,periurban_4p8_25km,Santo Domingo,Dominican Republic,Latin America and the Caribbean,Open vegetation,12,18.092371078422595,14,13,12,True
+1693,extended_25_50km,Stockholm,Sweden,Europe,Other,0,0.0,0,0,0,False
+1693,periurban_4p8_25km,Stockholm,Sweden,Europe,Other,0,0.0,0,0,0,False
+1711,extended_25_50km,Kampala,Uganda,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1711,periurban_4p8_25km,Kampala,Uganda,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,1,False
+1717,extended_25_50km,Nairobi,Kenya,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1717,periurban_4p8_25km,Nairobi,Kenya,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1741,extended_25_50km,Phnom Penh,Cambodia,Eastern and South-Eastern Asia,Cropland-managed,20,45.477018513300486,19,20,20,True
+1741,periurban_4p8_25km,Phnom Penh,Cambodia,Eastern and South-Eastern Asia,Cropland-managed,11,12.013952818033756,7,13,13,True
+1744,extended_25_50km,Tainan,Taiwan,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+1744,periurban_4p8_25km,Tainan,Taiwan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+1747,extended_25_50km,Melbourne,Australia,Australia and New Zealand,Forest,6,8.198319450277761,6,6,7,False
+1747,periurban_4p8_25km,Melbourne,Australia,Australia and New Zealand,Forest,1,1.8391801663177982,4,2,1,False
+1763,extended_25_50km,Touba,Senegal,Sub-Saharan Africa,Open vegetation,0,0.0,5,0,0,False
+1763,periurban_4p8_25km,Touba,Senegal,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+1799,extended_25_50km,Aleppo,Syria,Northern Africa and Western Asia,Cropland-managed,12,11.920458819895334,11,12,14,True
+1799,periurban_4p8_25km,Aleppo,Syria,Northern Africa and Western Asia,Cropland-managed,8,8.496484772414894,9,7,10,False
+1822,extended_25_50km,Kathmandu,Nepal,Central and Southern Asia,Forest,20,43.82591903932091,20,20,20,True
+1822,periurban_4p8_25km,Kathmandu,Nepal,Central and Southern Asia,Open vegetation,5,3.1325273865559935,3,5,5,False
+1853,extended_25_50km,Marrakesh,Morocco,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+1853,periurban_4p8_25km,Marrakesh,Morocco,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+1876,extended_25_50km,Kinshasa,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,30.286517695381825,20,20,20,True
+1876,periurban_4p8_25km,Kinshasa,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,16.32224955026373,17,20,20,True
+1900,extended_25_50km,Hargeisa,Somalia,Sub-Saharan Africa,Other,0,0.0,0,0,0,False
+1900,periurban_4p8_25km,Hargeisa,Somalia,Sub-Saharan Africa,Other,0,0.0,0,0,0,False
+1919,extended_25_50km,Kaohsiung,Taiwan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+1919,periurban_4p8_25km,Kaohsiung,Taiwan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+1985,extended_25_50km,Antananarivo,Madagascar,Sub-Saharan Africa,Open vegetation,12,4.92990105289889,12,12,13,True
+1985,periurban_4p8_25km,Antananarivo,Madagascar,Sub-Saharan Africa,Open vegetation,1,0.16412093062048103,1,2,1,False
+1991,extended_25_50km,Srinagar,India,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+1991,periurban_4p8_25km,Srinagar,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+1999,extended_25_50km,Hanoi,Vietnam,Eastern and South-Eastern Asia,Open vegetation,4,3.2556512768722703,3,5,5,False
+1999,periurban_4p8_25km,Hanoi,Vietnam,Eastern and South-Eastern Asia,Cropland-managed,1,0.15287695525040693,0,1,2,False
+2005,extended_25_50km,Angeles,Philippines,Eastern and South-Eastern Asia,Open vegetation,20,65.2957746443096,20,20,20,True
+2005,periurban_4p8_25km,Angeles,Philippines,Eastern and South-Eastern Asia,Cropland-managed,20,39.63996337527456,20,20,20,True
+2007,extended_25_50km,Los Angeles,United States,Northern America,Open vegetation,14,15.503350771423447,18,13,12,True
+2007,periurban_4p8_25km,Los Angeles,United States,Northern America,Open vegetation,13,19.33557327722533,18,13,13,True
+2047,extended_25_50km,Nyala,Sudan,Northern Africa and Western Asia,Open vegetation,13,21.142330264653218,14,13,13,True
+2047,periurban_4p8_25km,Nyala,Sudan,Northern Africa and Western Asia,Open vegetation,5,8.658278912988411,5,4,6,False
+2089,extended_25_50km,Guatemala City,Guatemala,Latin America and the Caribbean,Open vegetation,20,54.70489304123869,20,20,20,True
+2089,periurban_4p8_25km,Guatemala City,Guatemala,Latin America and the Caribbean,Open vegetation,20,21.860972548270176,20,20,20,True
+2102,extended_25_50km,Casablanca,Morocco,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+2102,periurban_4p8_25km,Casablanca,Morocco,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+2125,extended_25_50km,Kyiv,Ukraine,Europe,Cropland-managed,19,40.53765502875898,20,19,19,True
+2125,periurban_4p8_25km,Kyiv,Ukraine,Europe,Cropland-managed,17,27.87485922432021,18,17,18,True
+2171,extended_25_50km,Lima,Peru,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+2171,periurban_4p8_25km,Lima,Peru,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+2221,extended_25_50km,Baku,Azerbaijan,Northern Africa and Western Asia,Open vegetation,1,0.34272252755742466,1,1,1,False
+2221,periurban_4p8_25km,Baku,Azerbaijan,Northern Africa and Western Asia,Open vegetation,0,0.0,0,0,0,False
+2241,extended_25_50km,Daejeon,South Korea,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,1,0,0,False
+2241,periurban_4p8_25km,Daejeon,South Korea,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,1,0,0,False
+2264,extended_25_50km,Liverpool,United Kingdom,Europe,Open vegetation,2,0.48941990243156847,1,2,1,False
+2264,periurban_4p8_25km,Liverpool,United Kingdom,Europe,Open vegetation,0,0.0,2,0,0,False
+2276,extended_25_50km,Yaoundé,Cameroon,Sub-Saharan Africa,Open vegetation,4,1.10750741008472,2,4,3,False
+2276,periurban_4p8_25km,Yaoundé,Cameroon,Sub-Saharan Africa,Open vegetation,1,0.9764796030057026,1,2,1,False
+2289,extended_25_50km,Jerusalem,Israel,Northern Africa and Western Asia,Open vegetation,6,3.158131447382061,9,6,6,False
+2289,periurban_4p8_25km,Jerusalem,Israel,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+2306,extended_25_50km,Shymkent,Kazakhstan,Central and Southern Asia,Open vegetation,13,18.90918863144157,14,12,13,True
+2306,periurban_4p8_25km,Shymkent,Kazakhstan,Central and Southern Asia,Open vegetation,7,4.9767065472287335,8,6,5,False
+2315,extended_25_50km,Bangkok,Thailand,Eastern and South-Eastern Asia,Cropland-managed,20,53.10105899646075,20,20,20,True
+2315,periurban_4p8_25km,Bangkok,Thailand,Eastern and South-Eastern Asia,Cropland-managed,20,38.606404899223506,20,20,20,True
+2323,extended_25_50km,Manila,Philippines,Eastern and South-Eastern Asia,Open vegetation,20,48.17574366304627,20,20,20,True
+2323,periurban_4p8_25km,Manila,Philippines,Eastern and South-Eastern Asia,Cropland-managed,15,13.947569145481976,9,15,18,True
+2324,extended_25_50km,Sydney,Australia,Australia and New Zealand,Forest,12,13.455013560313999,12,12,10,True
+2324,periurban_4p8_25km,Sydney,Australia,Australia and New Zealand,Forest,13,11.900306091438424,11,14,11,True
+2334,extended_25_50km,Santiago,Chile,Latin America and the Caribbean,Open vegetation,2,2.2693294197909717,6,2,2,False
+2334,periurban_4p8_25km,Santiago,Chile,Latin America and the Caribbean,Open vegetation,1,0.21091602689445355,3,0,1,False
+2335,extended_25_50km,Cordoba,Argentina,Latin America and the Caribbean,Open vegetation,3,4.732215934185314,13,3,3,False
+2335,periurban_4p8_25km,Cordoba,Argentina,Latin America and the Caribbean,Open vegetation,7,7.060021006179958,10,7,6,False
+2359,extended_25_50km,Bucharest,Romania,Europe,Cropland-managed,20,42.020392468034586,20,20,20,True
+2359,periurban_4p8_25km,Bucharest,Romania,Europe,Cropland-managed,15,23.405835148644613,14,15,15,True
+2448,extended_25_50km,Erbil,Iraq,Northern Africa and Western Asia,Cropland-managed,11,19.113415957315816,15,10,11,True
+2448,periurban_4p8_25km,Erbil,Iraq,Northern Africa and Western Asia,Cropland-managed,11,16.490166142538314,11,11,12,True
+2457,extended_25_50km,Karachi,Pakistan,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+2457,periurban_4p8_25km,Karachi,Pakistan,Central and Southern Asia,Open vegetation,0,0.0,0,1,0,False
+2471,extended_25_50km,San Diego,United States,Northern America,Open vegetation,14,15.419563057642574,19,12,12,True
+2471,periurban_4p8_25km,San Diego,United States,Northern America,Open vegetation,11,17.974930356257037,14,11,11,True
+2544,extended_25_50km,Quito,Ecuador,Latin America and the Caribbean,Open vegetation,3,1.0374430719611405,3,3,1,False
+2544,periurban_4p8_25km,Quito,Ecuador,Latin America and the Caribbean,Open vegetation,2,1.8267251271028073,2,2,2,False
+2576,extended_25_50km,Moscow,Russia,Europe,Open vegetation,11,20.038310333190847,10,12,11,True
+2576,periurban_4p8_25km,Moscow,Russia,Europe,Open vegetation,8,10.404791998742985,10,7,7,False
+2597,extended_25_50km,Mandalay,Myanmar,Eastern and South-Eastern Asia,Forest,20,56.694991559925775,20,20,20,True
+2597,periurban_4p8_25km,Mandalay,Myanmar,Eastern and South-Eastern Asia,Forest,20,36.78803735127909,20,20,20,True
+2637,extended_25_50km,Istanbul,Turkey,Northern Africa and Western Asia,Forest,0,0.0,0,0,0,False
+2637,periurban_4p8_25km,Istanbul,Turkey,Northern Africa and Western Asia,Open vegetation,0,0.0,0,0,0,False
+2659,extended_25_50km,Ürümqi,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,1,False
+2659,periurban_4p8_25km,Ürümqi,China,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+2667,extended_25_50km,Gwangju,South Korea,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+2667,periurban_4p8_25km,Gwangju,South Korea,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+2676,extended_25_50km,Medellín,Colombia,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+2676,periurban_4p8_25km,Medellín,Colombia,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+2734,extended_25_50km,Brisbane,Australia,Australia and New Zealand,Open vegetation,7,5.211696150857225,7,9,6,False
+2734,periurban_4p8_25km,Brisbane,Australia,Australia and New Zealand,Forest,12,13.783319252364754,12,12,11,True
+2747,extended_25_50km,Rabat,Morocco,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+2747,periurban_4p8_25km,Rabat,Morocco,Northern Africa and Western Asia,Cropland-managed,1,0.4253863753854315,1,1,0,False
+2839,extended_25_50km,Kirkuk,Iraq,Northern Africa and Western Asia,Cropland-managed,12,17.824783020383634,13,12,13,True
+2839,periurban_4p8_25km,Kirkuk,Iraq,Northern Africa and Western Asia,Cropland-managed,16,24.785730548767393,14,15,16,True
+2847,extended_25_50km,Almaty,Kazakhstan,Central and Southern Asia,Open vegetation,14,15.555975633372737,16,12,14,True
+2847,periurban_4p8_25km,Almaty,Kazakhstan,Central and Southern Asia,Cropland-managed,10,9.145912009072777,10,9,10,True
+2869,extended_25_50km,Toronto,Canada,Northern America,Open vegetation,0,0.0,0,0,0,False
+2869,periurban_4p8_25km,Toronto,Canada,Northern America,Other,0,0.0,0,0,0,False
+2878,extended_25_50km,Paris,France,Europe,Cropland-managed,2,1.016194795672412,2,2,2,False
+2878,periurban_4p8_25km,Paris,France,Europe,Cropland-managed,3,1.8128583314759492,3,3,6,False
+2880,extended_25_50km,Ibadan,Nigeria,Sub-Saharan Africa,Open vegetation,10,3.8290345019605767,6,12,10,True
+2880,periurban_4p8_25km,Ibadan,Nigeria,Sub-Saharan Africa,Open vegetation,12,7.712953575726157,11,12,11,True
+2902,extended_25_50km,Mombasa,Kenya,Sub-Saharan Africa,Open vegetation,0,0.0,0,1,0,False
+2902,periurban_4p8_25km,Mombasa,Kenya,Sub-Saharan Africa,Cropland-managed,0,0.0,0,0,0,False
+2907,extended_25_50km,Tashkent,Uzbekistan,Central and Southern Asia,Open vegetation,13,14.379390368085765,12,12,14,True
+2907,periurban_4p8_25km,Tashkent,Uzbekistan,Central and Southern Asia,Cropland-managed,11,8.970298012145285,11,10,11,True
+2920,extended_25_50km,Daegu,South Korea,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+2920,periurban_4p8_25km,Daegu,South Korea,Eastern and South-Eastern Asia,Open vegetation,0,0.0,1,0,0,False
+2921,extended_25_50km,Hiroshima,Japan,Eastern and South-Eastern Asia,Forest,0,0.0,0,0,0,False
+2921,periurban_4p8_25km,Hiroshima,Japan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+2967,extended_25_50km,Mogadishu,Somalia,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+2967,periurban_4p8_25km,Mogadishu,Somalia,Sub-Saharan Africa,Open vegetation,1,0.07746357761258167,1,1,0,False
+2979,extended_25_50km,Johor Bahru,Malaysia,Eastern and South-Eastern Asia,Open vegetation,5,3.6654057288214807,5,5,6,False
+2979,periurban_4p8_25km,Johor Bahru,Malaysia,Eastern and South-Eastern Asia,Open vegetation,1,0.4851767814076067,0,1,3,False
+2996,extended_25_50km,Abidjan,Côte d'Ivoire,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+2996,periurban_4p8_25km,Abidjan,Côte d'Ivoire,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+3026,extended_25_50km,Riyadh,Saudi Arabia,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+3026,periurban_4p8_25km,Riyadh,Saudi Arabia,Northern Africa and Western Asia,Open vegetation,0,0.0,0,0,0,False
+3096,extended_25_50km,Padang,Indonesia,Eastern and South-Eastern Asia,Forest,0,0.0,0,0,0,False
+3096,periurban_4p8_25km,Padang,Indonesia,Eastern and South-Eastern Asia,Forest,0,0.0,0,0,0,False
+3105,extended_25_50km,Guadalajara,México,Latin America and the Caribbean,Open vegetation,20,30.439649214434528,20,19,20,True
+3105,periurban_4p8_25km,Guadalajara,México,Latin America and the Caribbean,Open vegetation,20,26.656190960791932,20,19,20,True
+3109,extended_25_50km,Valencia,Venezuela,Latin America and the Caribbean,Open vegetation,20,38.81899444116069,20,20,20,True
+3109,periurban_4p8_25km,Valencia,Venezuela,Latin America and the Caribbean,Open vegetation,17,30.247541658514,17,17,15,True
+3130,extended_25_50km,Bursa,Turkey,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+3130,periurban_4p8_25km,Bursa,Turkey,Northern Africa and Western Asia,Forest,0,0.0,0,0,0,False
+3175,extended_25_50km,Accra,Ghana,Sub-Saharan Africa,Open vegetation,0,0.0,2,0,0,False
+3175,periurban_4p8_25km,Accra,Ghana,Sub-Saharan Africa,Open vegetation,4,0.9657425694567816,9,4,2,False
+3306,extended_25_50km,Nampula,Mozambique,Sub-Saharan Africa,Open vegetation,20,38.72714782963041,20,20,20,True
+3306,periurban_4p8_25km,Nampula,Mozambique,Sub-Saharan Africa,Open vegetation,20,37.517407108314714,20,20,20,True
+3307,extended_25_50km,Baghdad,Iraq,Northern Africa and Western Asia,Open vegetation,14,13.73485076305335,11,14,15,True
+3307,periurban_4p8_25km,Baghdad,Iraq,Northern Africa and Western Asia,Cropland-managed,3,1.5436958165112125,3,4,5,False
+3338,extended_25_50km,Madrid,Spain,Europe,Open vegetation,5,3.7197132868269738,7,4,6,False
+3338,periurban_4p8_25km,Madrid,Spain,Europe,Open vegetation,4,1.3062098312452857,5,2,3,False
+3340,extended_25_50km,Manchester,United Kingdom,Europe,Open vegetation,0,0.0,0,0,0,False
+3340,periurban_4p8_25km,Manchester,United Kingdom,Europe,Open vegetation,1,0.2485025923683484,1,1,0,False
+3371,extended_25_50km,Jammu,India,Central and Southern Asia,Cropland-managed,18,23.56400653174593,18,18,20,True
+3371,periurban_4p8_25km,Jammu,India,Central and Southern Asia,Cropland-managed,18,22.16736639296616,18,16,19,True
+3397,extended_25_50km,Algiers,Algeria,Northern Africa and Western Asia,Open vegetation,15,19.072237687203824,14,15,16,True
+3397,periurban_4p8_25km,Algiers,Algeria,Northern Africa and Western Asia,Open vegetation,13,17.6295755679354,13,12,13,True
+3440,extended_25_50km,Arequipa,Peru,Latin America and the Caribbean,Open vegetation,0,0.0,1,0,0,False
+3440,periurban_4p8_25km,Arequipa,Peru,Latin America and the Caribbean,Open vegetation,0,0.0,2,0,0,False
+3468,extended_25_50km,Karbala,Iraq,Northern Africa and Western Asia,Open vegetation,5,4.811595602561247,2,5,8,False
+3468,periurban_4p8_25km,Karbala,Iraq,Northern Africa and Western Asia,Open vegetation,0,0.0,0,3,1,False
+3509,extended_25_50km,Malanje,Angola,Sub-Saharan Africa,Open vegetation,20,44.84822609387262,20,20,20,True
+3509,periurban_4p8_25km,Malanje,Angola,Sub-Saharan Africa,Open vegetation,20,47.52340654129904,20,20,20,True
+3512,extended_25_50km,Johannesburg,South Africa,Sub-Saharan Africa,Open vegetation,19,15.758897604891578,19,19,19,True
+3512,periurban_4p8_25km,Johannesburg,South Africa,Sub-Saharan Africa,Open vegetation,20,29.563250572427155,20,20,20,True
+3547,extended_25_50km,Rosario,Argentina,Latin America and the Caribbean,Open vegetation,10,19.465722109735328,10,10,10,True
+3547,periurban_4p8_25km,Rosario,Argentina,Latin America and the Caribbean,Open vegetation,10,19.623773008832035,10,10,11,True
+3562,extended_25_50km,Tshikapa,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,28.573546957128876,20,20,20,True
+3562,periurban_4p8_25km,Tshikapa,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,24.591142147588645,20,20,20,True
+3570,extended_25_50km,Dar es-Salaam,Tanzania,Sub-Saharan Africa,Open vegetation,11,4.8024976261881385,6,13,12,True
+3570,periurban_4p8_25km,Dar es-Salaam,Tanzania,Sub-Saharan Africa,Open vegetation,17,17.120653068580463,14,17,17,True
+3576,extended_25_50km,Dammam,Saudi Arabia,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+3576,periurban_4p8_25km,Dammam,Saudi Arabia,Northern Africa and Western Asia,Other,1,0.6392098058407268,3,1,1,False
+3586,extended_25_50km,Pekanbaru,Indonesia,Eastern and South-Eastern Asia,Open vegetation,18,23.37672202173294,16,17,18,True
+3586,periurban_4p8_25km,Pekanbaru,Indonesia,Eastern and South-Eastern Asia,Open vegetation,8,10.891089619857217,8,10,10,False
+3673,extended_25_50km,Zanzibar City,Tanzania,Sub-Saharan Africa,Open vegetation,1,0.1986867374991493,4,2,1,False
+3673,periurban_4p8_25km,Zanzibar City,Tanzania,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+3700,extended_25_50km,Montreal,Canada,Northern America,Forest,0,0.0,0,0,1,False
+3700,periurban_4p8_25km,Montreal,Canada,Northern America,Forest,0,0.0,0,1,0,False
+3712,extended_25_50km,Warsaw,Poland,Europe,Cropland-managed,0,0.0,0,0,0,False
+3712,periurban_4p8_25km,Warsaw,Poland,Europe,Open vegetation,1,0.26341696577068824,1,0,1,False
+3739,extended_25_50km,P'yŏngyang,North Korea,Eastern and South-Eastern Asia,Open vegetation,5,3.3817094457244314,7,6,5,False
+3739,periurban_4p8_25km,P'yŏngyang,North Korea,Eastern and South-Eastern Asia,Cropland-managed,1,0.4750297594225961,1,1,1,False
+3780,extended_25_50km,Xining,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+3780,periurban_4p8_25km,Xining,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+3809,extended_25_50km,Soshanguve,South Africa,Sub-Saharan Africa,Open vegetation,18,13.259040471656157,19,15,18,True
+3809,periurban_4p8_25km,Soshanguve,South Africa,Sub-Saharan Africa,Open vegetation,16,11.594654756246804,17,13,16,True
+3811,extended_25_50km,Kharkiv,Ukraine,Europe,Cropland-managed,20,46.309167324659676,19,20,20,True
+3811,periurban_4p8_25km,Kharkiv,Ukraine,Europe,Cropland-managed,17,33.677099803046524,15,17,17,True
+3823,extended_25_50km,Rajkot,India,Central and Southern Asia,Cropland-managed,1,0.8762011384224434,1,1,2,False
+3823,periurban_4p8_25km,Rajkot,India,Central and Southern Asia,Cropland-managed,3,1.9799757753648344,8,2,3,False
+3837,extended_25_50km,Caracas,Venezuela,Latin America and the Caribbean,Open vegetation,16,18.045673492264754,15,16,17,True
+3837,periurban_4p8_25km,Caracas,Venezuela,Latin America and the Caribbean,Open vegetation,7,6.548717895487152,5,7,8,False
+3860,extended_25_50km,Al Hillah,Iraq,Northern Africa and Western Asia,Cropland-managed,10,8.864762987296496,8,10,13,True
+3860,periurban_4p8_25km,Al Hillah,Iraq,Northern Africa and Western Asia,Cropland-managed,5,3.0494030683665505,8,4,7,False
+3881,extended_25_50km,Bogota,Colombia,Latin America and the Caribbean,Open vegetation,2,0.971275284845216,2,2,2,False
+3881,periurban_4p8_25km,Bogota,Colombia,Latin America and the Caribbean,Open vegetation,0,0.0,1,0,0,False
+3886,extended_25_50km,Tangier,Morocco,Northern Africa and Western Asia,Open vegetation,4,2.5293158507844726,4,4,2,False
+3886,periurban_4p8_25km,Tangier,Morocco,Northern Africa and Western Asia,Open vegetation,0,0.0,3,0,0,False
+3888,extended_25_50km,Birmingham,United Kingdom,Europe,Open vegetation,0,0.0,0,0,0,False
+3888,periurban_4p8_25km,Birmingham,United Kingdom,Europe,Other,0,0.0,0,0,0,False
+3920,extended_25_50km,Busan,South Korea,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+3920,periurban_4p8_25km,Busan,South Korea,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+3938,extended_25_50km,Rome,Italy,Europe,Open vegetation,0,0.0,0,0,0,False
+3938,periurban_4p8_25km,Rome,Italy,Europe,Open vegetation,0,0.0,1,0,3,False
+3943,extended_25_50km,Pretoria,South Africa,Sub-Saharan Africa,Open vegetation,19,17.050802810366672,20,18,19,True
+3943,periurban_4p8_25km,Pretoria,South Africa,Sub-Saharan Africa,Open vegetation,19,20.024080287018712,19,19,19,True
+3968,extended_25_50km,Barranquilla,Colombia,Latin America and the Caribbean,Open vegetation,1,0.5135161429985061,2,1,1,False
+3968,periurban_4p8_25km,Barranquilla,Colombia,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+3978,extended_25_50km,Lyon,France,Europe,Forest,0,0.0,0,0,0,False
+3978,periurban_4p8_25km,Lyon,France,Europe,Cropland-managed,0,0.0,0,0,0,False
+3993,extended_25_50km,Sana'a,Yemen,Northern Africa and Western Asia,Open vegetation,0,0.0,0,0,0,False
+3993,periurban_4p8_25km,Sana'a,Yemen,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+4034,extended_25_50km,Al-Najaf,Iraq,Northern Africa and Western Asia,Cropland-managed,15,16.010002782229947,15,14,16,True
+4034,periurban_4p8_25km,Al-Najaf,Iraq,Northern Africa and Western Asia,Cropland-managed,19,31.339036987872348,19,18,19,True
+4092,extended_25_50km,Sacramento,United States,Northern America,Open vegetation,18,22.897157514915893,17,18,18,True
+4092,periurban_4p8_25km,Sacramento,United States,Northern America,Cropland-managed,15,21.975885352292686,14,16,16,True
+4118,extended_25_50km,Ta'izz,Yemen,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+4118,periurban_4p8_25km,Ta'izz,Yemen,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+4155,extended_25_50km,Khartoum,Sudan,Northern Africa and Western Asia,Other,4,2.899218209276766,4,4,7,False
+4155,periurban_4p8_25km,Khartoum,Sudan,Northern Africa and Western Asia,Other,2,0.9582438259222092,3,2,2,False
+4183,extended_25_50km,Ilorin,Nigeria,Sub-Saharan Africa,Open vegetation,6,3.190168501950466,5,7,5,False
+4183,periurban_4p8_25km,Ilorin,Nigeria,Sub-Saharan Africa,Cropland-managed,3,2.35624836505689,3,3,5,False
+4184,extended_25_50km,Hamburg,Germany,Europe,Cropland-managed,0,0.0,0,0,0,False
+4184,periurban_4p8_25km,Hamburg,Germany,Europe,Cropland-managed,0,0.0,0,0,0,False
+4230,extended_25_50km,El Mahalla El Kubra,Egypt,Northern Africa and Western Asia,Cropland-managed,16,34.96831075380801,16,16,16,True
+4230,periurban_4p8_25km,El Mahalla El Kubra,Egypt,Northern Africa and Western Asia,Cropland-managed,18,42.64215784104345,18,18,17,True
+4277,extended_25_50km,Peshawar,Pakistan,Central and Southern Asia,Open vegetation,9,6.246951446470417,12,8,7,False
+4277,periurban_4p8_25km,Peshawar,Pakistan,Central and Southern Asia,Open vegetation,9,9.21277525589168,9,9,10,False
+4305,extended_25_50km,Banha,Egypt,Northern Africa and Western Asia,Cropland-managed,16,27.454268339451517,14,17,16,True
+4305,periurban_4p8_25km,Banha,Egypt,Northern Africa and Western Asia,Cropland-managed,3,1.0071814115546394,3,5,1,False
+4316,extended_25_50km,Amritsar,India,Central and Southern Asia,Cropland-managed,20,70.44746513458581,20,20,20,True
+4316,periurban_4p8_25km,Amritsar,India,Central and Southern Asia,Cropland-managed,20,70.4130521301044,20,20,20,True
+4332,extended_25_50km,Leeds,United Kingdom,Europe,Open vegetation,2,1.1238205535710726,2,3,0,False
+4332,periurban_4p8_25km,Leeds,United Kingdom,Europe,Open vegetation,0,0.0,0,2,1,False
+4356,extended_25_50km,Lanzhou,China,Eastern and South-Eastern Asia,Open vegetation,1,0.06892287757747419,1,0,1,False
+4356,periurban_4p8_25km,Lanzhou,China,Eastern and South-Eastern Asia,Open vegetation,2,1.5075132751375286,1,2,2,False
+4399,extended_25_50km,Osaka,Japan,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,1,False
+4399,periurban_4p8_25km,Osaka,Japan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+4407,extended_25_50km,Fez,Morocco,Northern Africa and Western Asia,Open vegetation,3,1.6235580950445554,4,4,2,False
+4407,periurban_4p8_25km,Fez,Morocco,Northern Africa and Western Asia,Cropland-managed,1,0.094308739030228,1,2,0,False
+4416,extended_25_50km,Kananga,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,5,1.1752457544524697,0,5,10,False
+4416,periurban_4p8_25km,Kananga,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,1,0.4033175831846365,0,1,2,False
+4443,extended_25_50km,Buenos Aires,Argentina,Latin America and the Caribbean,Open vegetation,12,8.16550217201217,11,11,12,True
+4443,periurban_4p8_25km,Buenos Aires,Argentina,Latin America and the Caribbean,Open vegetation,3,1.1451245600216828,4,2,4,False
+4478,extended_25_50km,León,México,Latin America and the Caribbean,Cropland-managed,13,9.871123132481896,13,11,10,True
+4478,periurban_4p8_25km,León,México,Latin America and the Caribbean,Cropland-managed,3,1.9037864495479748,7,3,3,False
+4490,extended_25_50km,Naples,Italy,Europe,Open vegetation,4,3.9281950870110176,4,4,6,False
+4490,periurban_4p8_25km,Naples,Italy,Europe,Open vegetation,4,2.2880777949126334,5,2,5,False
+4512,extended_25_50km,Naha,Japan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+4512,periurban_4p8_25km,Naha,Japan,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+4522,extended_25_50km,Valencia,Spain,Europe,Open vegetation,4,5.1074342179180725,11,4,0,False
+4522,periurban_4p8_25km,Valencia,Spain,Europe,Cropland-managed,4,2.432366377469274,5,4,1,False
+4529,extended_25_50km,Antalya,Turkey,Northern Africa and Western Asia,Open vegetation,1,1.4463072972515538,3,1,0,False
+4529,periurban_4p8_25km,Antalya,Turkey,Northern Africa and Western Asia,Open vegetation,1,0.30115560410474423,1,1,0,False
+4538,extended_25_50km,Ahwaz,Iran,Central and Southern Asia,Cropland-managed,20,55.30230413734117,20,20,20,True
+4538,periurban_4p8_25km,Ahwaz,Iran,Central and Southern Asia,Cropland-managed,20,52.50736087326499,20,20,20,True
+4593,extended_25_50km,Belém,Brazil,Latin America and the Caribbean,Open vegetation,19,25.741276733588045,19,19,19,True
+4593,periurban_4p8_25km,Belém,Brazil,Latin America and the Caribbean,Forest,0,0.0,0,0,0,False
+4605,extended_25_50km,Cairo,Egypt,Northern Africa and Western Asia,Cropland-managed,5,1.1837820928242682,5,6,1,False
+4605,periurban_4p8_25km,Cairo,Egypt,Northern Africa and Western Asia,Cropland-managed,0,0.0,0,0,0,False
+4625,extended_25_50km,Las Vegas,United States,Northern America,Open vegetation,1,0.35118684954954027,2,2,1,False
+4625,periurban_4p8_25km,Las Vegas,United States,Northern America,Open vegetation,2,1.848734609789579,3,2,3,False
+4644,extended_25_50km,Nizhny Novgorod,Russia,Europe,Open vegetation,11,13.190163876051072,10,11,10,True
+4644,periurban_4p8_25km,Nizhny Novgorod,Russia,Europe,Open vegetation,8,9.177619639919097,7,10,9,False
+4655,extended_25_50km,Yinchuan,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,1,0,False
+4655,periurban_4p8_25km,Yinchuan,China,Eastern and South-Eastern Asia,Cropland-managed,4,1.9321989823045902,5,4,4,False
+4694,extended_25_50km,Batam City,Indonesia,Eastern and South-Eastern Asia,Open vegetation,3,3.9941039772143987,3,3,5,False
+4694,periurban_4p8_25km,Batam City,Indonesia,Eastern and South-Eastern Asia,Open vegetation,3,3.699652075957497,3,4,3,False
+4699,extended_25_50km,Phoenix,United States,Northern America,Open vegetation,11,7.333236508058564,5,13,14,True
+4699,periurban_4p8_25km,Phoenix,United States,Northern America,Open vegetation,9,3.5305000696528874,5,7,14,False
+4736,extended_25_50km,Mesa,United States,Northern America,Open vegetation,7,6.157666424248877,6,7,8,False
+4736,periurban_4p8_25km,Mesa,United States,Northern America,Open vegetation,10,7.121234220783299,6,10,14,True
+4768,extended_25_50km,Cần Thơ,Vietnam,Eastern and South-Eastern Asia,Cropland-managed,20,63.764783662451286,20,20,20,True
+4768,periurban_4p8_25km,Cần Thơ,Vietnam,Eastern and South-Eastern Asia,Cropland-managed,20,57.88458242832263,20,20,20,True
+4773,extended_25_50km,Torreón,México,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+4773,periurban_4p8_25km,Torreón,México,Latin America and the Caribbean,Cropland-managed,1,0.2505388686061274,0,2,3,False
+4787,extended_25_50km,Durban,South Africa,Sub-Saharan Africa,Open vegetation,4,0.5585365968408977,0,4,5,False
+4787,periurban_4p8_25km,Durban,South Africa,Sub-Saharan Africa,Open vegetation,3,0.628422044861237,0,3,5,False
+4822,extended_25_50km,Sincan,Turkey,Northern Africa and Western Asia,Cropland-managed,4,3.821194197868876,5,4,5,False
+4822,periurban_4p8_25km,Sincan,Turkey,Northern Africa and Western Asia,Cropland-managed,2,0.9362420530822813,1,3,3,False
+4865,extended_25_50km,Kabul,Afghanistan,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+4865,periurban_4p8_25km,Kabul,Afghanistan,Central and Southern Asia,Other,0,0.0,0,0,0,False
+4921,extended_25_50km,Ankara,Turkey,Northern Africa and Western Asia,Cropland-managed,3,3.639706264918023,3,3,3,False
+4921,periurban_4p8_25km,Ankara,Turkey,Northern Africa and Western Asia,Cropland-managed,3,1.6015061729840327,1,3,4,False
+4941,extended_25_50km,Portland,United States,Northern America,Forest,7,5.636018390149655,6,7,9,False
+4941,periurban_4p8_25km,Portland,United States,Northern America,Forest,6,7.192031310317121,5,6,6,False
+4945,extended_25_50km,Goiânia,Brazil,Latin America and the Caribbean,Open vegetation,18,20.921477683850696,18,17,20,True
+4945,periurban_4p8_25km,Goiânia,Brazil,Latin America and the Caribbean,Open vegetation,15,8.577610205679921,15,14,14,True
+4952,extended_25_50km,Kasaï-Oriental,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,17,10.165337487993826,11,17,19,True
+4952,periurban_4p8_25km,Kasaï-Oriental,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,9,5.100075056421937,7,9,13,False
+4968,extended_25_50km,Palembang,Indonesia,Eastern and South-Eastern Asia,Open vegetation,14,42.19839163738344,14,13,14,True
+4968,periurban_4p8_25km,Palembang,Indonesia,Eastern and South-Eastern Asia,Open vegetation,16,44.66692318813823,16,15,16,True
+4987,extended_25_50km,Rostov-on-Don,Russia,Europe,Cropland-managed,20,58.552447276561594,20,20,20,True
+4987,periurban_4p8_25km,Rostov-on-Don,Russia,Europe,Cropland-managed,20,59.85577942781674,19,20,20,True
+4992,extended_25_50km,Karaj,Iran,Central and Southern Asia,Cropland-managed,10,4.137217980210372,7,10,10,True
+4992,periurban_4p8_25km,Karaj,Iran,Central and Southern Asia,Cropland-managed,1,1.400046736599844,1,3,4,False
+5029,extended_25_50km,Yangon,Myanmar,Eastern and South-Eastern Asia,Cropland-managed,20,45.57976942068446,19,20,20,True
+5029,periurban_4p8_25km,Yangon,Myanmar,Eastern and South-Eastern Asia,Cropland-managed,20,29.453828268790758,15,20,20,True
+5065,extended_25_50km,Cebu City,Philippines,Eastern and South-Eastern Asia,Open vegetation,1,0.781571328709743,1,1,1,False
+5065,periurban_4p8_25km,Cebu City,Philippines,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+5071,extended_25_50km,Barcelona,Spain,Europe,Open vegetation,0,0.0,5,0,0,False
+5071,periurban_4p8_25km,Barcelona,Spain,Europe,Forest,1,1.1235053728285114,2,1,1,False
+5077,extended_25_50km,Konya,Turkey,Northern Africa and Western Asia,Cropland-managed,10,15.927455132287385,12,10,10,True
+5077,periurban_4p8_25km,Konya,Turkey,Northern Africa and Western Asia,Cropland-managed,5,3.7841215380519606,5,7,3,False
+5098,extended_25_50km,Seattle,United States,Northern America,Forest,3,2.53084617164068,2,4,3,False
+5098,periurban_4p8_25km,Seattle,United States,Northern America,Forest,0,0.0,0,0,0,False
+5157,extended_25_50km,Ciudad Juárez,México,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+5157,periurban_4p8_25km,Ciudad Juárez,México,Latin America and the Caribbean,Cropland-managed,0,0.0,0,0,0,False
+5167,extended_25_50km,El Mansura,Egypt,Northern Africa and Western Asia,Cropland-managed,14,15.421061963311498,11,15,14,True
+5167,periurban_4p8_25km,El Mansura,Egypt,Northern Africa and Western Asia,Cropland-managed,16,43.94134875677111,16,16,17,True
+5174,extended_25_50km,Tehran,Iran,Central and Southern Asia,Open vegetation,2,1.558057558492894,1,2,5,False
+5174,periurban_4p8_25km,Tehran,Iran,Central and Southern Asia,Cropland-managed,12,7.838297108053158,11,12,12,True
+5181,extended_25_50km,Bandar Lampung,Indonesia,Eastern and South-Eastern Asia,Open vegetation,5,3.3577032525021187,6,5,4,False
+5181,periurban_4p8_25km,Bandar Lampung,Indonesia,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+5201,extended_25_50km,Basra,Iraq,Northern Africa and Western Asia,Other,20,49.111283187608535,20,20,20,True
+5201,periurban_4p8_25km,Basra,Iraq,Northern Africa and Western Asia,Other,19,32.82520138596398,19,19,20,True
+5213,extended_25_50km,Nagoya,Japan,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+5213,periurban_4p8_25km,Nagoya,Japan,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+5215,extended_25_50km,San Luis Potosí,México,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+5215,periurban_4p8_25km,San Luis Potosí,México,Latin America and the Caribbean,Open vegetation,1,1.0410861032318424,1,1,0,False
+5236,extended_25_50km,Baotou,China,Eastern and South-Eastern Asia,Cropland-managed,4,3.3359056061128003,3,4,11,False
+5236,periurban_4p8_25km,Baotou,China,Eastern and South-Eastern Asia,Cropland-managed,7,5.5167780492938805,3,7,10,False
+5239,extended_25_50km,Ho Chi Minh City,Vietnam,Eastern and South-Eastern Asia,Open vegetation,20,57.908586578065794,20,20,20,True
+5239,periurban_4p8_25km,Ho Chi Minh City,Vietnam,Eastern and South-Eastern Asia,Open vegetation,20,37.87333028921535,20,20,19,True
+5243,extended_25_50km,Toluca,México,Latin America and the Caribbean,Open vegetation,12,12.460074209610186,11,12,17,True
+5243,periurban_4p8_25km,Toluca,México,Latin America and the Caribbean,Open vegetation,11,8.47064858914808,9,11,13,True
+5249,extended_25_50km,Munich,Germany,Europe,Forest,0,0.0,0,0,0,False
+5249,periurban_4p8_25km,Munich,Germany,Europe,Forest,0,0.0,0,0,0,False
+5294,extended_25_50km,Đà Nẵng,Vietnam,Eastern and South-Eastern Asia,Forest,12,12.148038327065496,10,12,16,True
+5294,periurban_4p8_25km,Đà Nẵng,Vietnam,Eastern and South-Eastern Asia,Cropland-managed,8,6.92950631457389,6,8,14,False
+5314,extended_25_50km,Mardan,Pakistan,Central and Southern Asia,Open vegetation,6,7.108435186005609,8,9,7,False
+5314,periurban_4p8_25km,Mardan,Pakistan,Central and Southern Asia,Open vegetation,1,1.249789239509791,3,1,1,False
+5315,extended_25_50km,Jodhpur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+5315,periurban_4p8_25km,Jodhpur,India,Central and Southern Asia,Other,0,0.0,0,0,0,False
+5377,extended_25_50km,Salt Lake City,United States,Northern America,Open vegetation,6,4.928364037824288,8,5,5,False
+5377,periurban_4p8_25km,Salt Lake City,United States,Northern America,Open vegetation,5,5.1466393203063765,8,7,4,False
+5402,extended_25_50km,Mexico City,México,Latin America and the Caribbean,Open vegetation,18,12.991372080966157,13,18,18,True
+5402,periurban_4p8_25km,Mexico City,México,Latin America and the Caribbean,Open vegetation,12,11.452733869842122,10,12,13,True
+5472,extended_25_50km,Jakarta,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,1,0.49337845499900085,0,1,1,False
+5472,periurban_4p8_25km,Jakarta,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,1,False
+5483,extended_25_50km,Berlin,Germany,Europe,Cropland-managed,0,0.0,0,0,0,False
+5483,periurban_4p8_25km,Berlin,Germany,Europe,Cropland-managed,0,0.0,1,0,0,False
+5500,extended_25_50km,Sendai,Japan,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+5500,periurban_4p8_25km,Sendai,Japan,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+5657,extended_25_50km,Jalandhar,India,Central and Southern Asia,Cropland-managed,20,78.23734648505518,20,20,20,True
+5657,periurban_4p8_25km,Jalandhar,India,Central and Southern Asia,Cropland-managed,20,75.7687107117878,20,20,20,True
+5678,extended_25_50km,Hyderabad,Pakistan,Central and Southern Asia,Cropland-managed,16,10.727597734096726,9,16,18,True
+5678,periurban_4p8_25km,Hyderabad,Pakistan,Central and Southern Asia,Cropland-managed,14,9.745837079579744,9,15,16,True
+5720,extended_25_50km,Isfahan,Iran,Central and Southern Asia,Open vegetation,1,0.5086833092504773,1,1,1,False
+5720,periurban_4p8_25km,Isfahan,Iran,Central and Southern Asia,Other,3,0.8726561257539015,3,2,1,False
+5748,extended_25_50km,Bandung,Indonesia,Eastern and South-Eastern Asia,Open vegetation,9,7.033104578102865,9,9,9,False
+5748,periurban_4p8_25km,Bandung,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+5794,extended_25_50km,San Antonio,United States,Northern America,Open vegetation,2,0.637057961181112,2,3,4,False
+5794,periurban_4p8_25km,San Antonio,United States,Northern America,Open vegetation,3,2.3033064769271916,3,7,3,False
+5816,extended_25_50km,London,United Kingdom,Europe,Cropland-managed,0,0.0,0,0,0,False
+5816,periurban_4p8_25km,London,United Kingdom,Europe,Cropland-managed,0,0.0,0,0,1,False
+5830,extended_25_50km,Tarogong,Indonesia,Eastern and South-Eastern Asia,Open vegetation,1,0.27810589176254,0,1,1,False
+5830,periurban_4p8_25km,Tarogong,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,1,0.15329323819838928,0,2,1,False
+5847,extended_25_50km,Hohhot,China,Eastern and South-Eastern Asia,Cropland-managed,9,16.4524707030563,9,11,12,False
+5847,periurban_4p8_25km,Hohhot,China,Eastern and South-Eastern Asia,Cropland-managed,11,16.988204060155397,9,11,13,True
+5853,extended_25_50km,Puebla,México,Latin America and the Caribbean,Open vegetation,13,12.194064160370427,12,13,14,True
+5853,periurban_4p8_25km,Puebla,México,Latin America and the Caribbean,Open vegetation,8,4.727288728129089,8,10,8,False
+5855,extended_25_50km,Brasilia,Brazil,Latin America and the Caribbean,Open vegetation,20,40.77183482092598,20,20,20,True
+5855,periurban_4p8_25km,Brasilia,Brazil,Latin America and the Caribbean,Open vegetation,20,30.489038943128712,20,20,20,True
+5862,extended_25_50km,Addis Ababa,Ethiopia,Sub-Saharan Africa,Cropland-managed,0,0.0,0,0,0,False
+5862,periurban_4p8_25km,Addis Ababa,Ethiopia,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+5872,extended_25_50km,Davao City,Philippines,Eastern and South-Eastern Asia,Open vegetation,3,3.6141957288056528,3,5,3,False
+5872,periurban_4p8_25km,Davao City,Philippines,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+5901,extended_25_50km,Kazan,Russia,Europe,Cropland-managed,8,4.599822088489408,7,9,7,False
+5901,periurban_4p8_25km,Kazan,Russia,Europe,Cropland-managed,6,7.122243156552547,6,6,6,False
+5906,extended_25_50km,Khulna,Bangladesh,Central and Southern Asia,Cropland-managed,0,0.0,1,1,0,False
+5906,periurban_4p8_25km,Khulna,Bangladesh,Central and Southern Asia,Cropland-managed,3,0.5954692910498682,2,4,2,False
+5918,extended_25_50km,Al Zaqaziq,Egypt,Northern Africa and Western Asia,Cropland-managed,18,39.799530151423056,18,18,18,True
+5918,periurban_4p8_25km,Al Zaqaziq,Egypt,Northern Africa and Western Asia,Cropland-managed,12,20.82797807941661,13,13,12,True
+5929,extended_25_50km,Tokyo,Japan,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+5929,periurban_4p8_25km,Tokyo,Japan,Eastern and South-Eastern Asia,Cropland-managed,1,0.2767733362085832,5,0,1,False
+5932,extended_25_50km,Denver,United States,Northern America,Open vegetation,5,1.5070129946766877,2,5,7,False
+5932,periurban_4p8_25km,Denver,United States,Northern America,Open vegetation,0,0.0,3,1,1,False
+5935,extended_25_50km,Benin City,Nigeria,Sub-Saharan Africa,Open vegetation,11,6.118375618166943,10,10,11,True
+5935,periurban_4p8_25km,Benin City,Nigeria,Sub-Saharan Africa,Open vegetation,17,14.010317409990163,17,17,16,True
+5951,extended_25_50km,Austin,United States,Northern America,Open vegetation,6,3.9591733461385035,8,6,5,False
+5951,periurban_4p8_25km,Austin,United States,Northern America,Open vegetation,8,5.652905569681941,6,11,9,False
+5971,extended_25_50km,Porto Alegre,Brazil,Latin America and the Caribbean,Open vegetation,1,0.23642398753331906,1,2,4,False
+5971,periurban_4p8_25km,Porto Alegre,Brazil,Latin America and the Caribbean,Open vegetation,1,0.20910042959522787,1,2,1,False
+5985,extended_25_50km,Tasikmalaya,Indonesia,Eastern and South-Eastern Asia,Open vegetation,9,8.071870207624794,9,9,8,False
+5985,periurban_4p8_25km,Tasikmalaya,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+6000,extended_25_50km,Savar,Bangladesh,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+6000,periurban_4p8_25km,Savar,Bangladesh,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+6009,extended_25_50km,Warri,Nigeria,Sub-Saharan Africa,Open vegetation,13,6.7636533122092315,11,13,12,True
+6009,periurban_4p8_25km,Warri,Nigeria,Sub-Saharan Africa,Open vegetation,9,4.0894759473826365,6,10,8,False
+6090,extended_25_50km,Dhaka,Bangladesh,Central and Southern Asia,Open vegetation,9,12.428691665101557,9,9,11,False
+6090,periurban_4p8_25km,Dhaka,Bangladesh,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+6131,extended_25_50km,Monterrey,México,Latin America and the Caribbean,Open vegetation,4,2.9529632700383197,5,5,1,False
+6131,periurban_4p8_25km,Monterrey,México,Latin America and the Caribbean,Open vegetation,2,1.5936530302243281,2,2,3,False
+6143,extended_25_50km,Ahmedabad,India,Central and Southern Asia,Cropland-managed,11,8.581281357349303,11,13,10,True
+6143,periurban_4p8_25km,Ahmedabad,India,Central and Southern Asia,Cropland-managed,15,19.29076418698841,15,15,16,True
+6167,extended_25_50km,Houston,United States,Northern America,Open vegetation,17,16.265329570612202,12,17,18,True
+6167,periurban_4p8_25km,Houston,United States,Northern America,Open vegetation,4,3.6416256624314496,3,4,7,False
+6173,extended_25_50km,Gaziantep,Turkey,Northern Africa and Western Asia,Cropland-managed,19,17.593910686848627,17,19,18,True
+6173,periurban_4p8_25km,Gaziantep,Turkey,Northern Africa and Western Asia,Cropland-managed,5,2.730600510928983,3,4,8,False
+6181,extended_25_50km,Cirebon,Indonesia,Eastern and South-Eastern Asia,Open vegetation,10,8.439143632516581,10,12,9,True
+6181,periurban_4p8_25km,Cirebon,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,9,5.928815238190371,7,9,9,False
+6229,extended_25_50km,Ludhiana,India,Central and Southern Asia,Cropland-managed,20,85.05988005292494,20,20,20,True
+6229,periurban_4p8_25km,Ludhiana,India,Central and Southern Asia,Cropland-managed,20,88.85150859968086,20,20,20,True
+6297,extended_25_50km,Kishoreganj,Bangladesh,Central and Southern Asia,Cropland-managed,0,0.0,1,2,0,False
+6297,periurban_4p8_25km,Kishoreganj,Bangladesh,Central and Southern Asia,Open vegetation,0,0.0,1,0,0,False
+6321,extended_25_50km,Lubumbashi,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,42.21316474863699,20,20,20,True
+6321,periurban_4p8_25km,Lubumbashi,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,20,50.44161234992269,20,20,20,True
+6350,extended_25_50km,Curitiba,Brazil,Latin America and the Caribbean,Open vegetation,2,1.2930814715505357,2,3,2,False
+6350,periurban_4p8_25km,Curitiba,Brazil,Latin America and the Caribbean,Forest,0,0.0,0,0,0,False
+6378,extended_25_50km,Chengdu,China,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+6378,periurban_4p8_25km,Chengdu,China,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+6397,extended_25_50km,Dallas,United States,Northern America,Open vegetation,0,0.0,3,2,2,False
+6397,periurban_4p8_25km,Dallas,United States,Northern America,Open vegetation,3,2.1420921318926975,3,4,2,False
+6474,extended_25_50km,Okene,Nigeria,Sub-Saharan Africa,Open vegetation,18,10.433512018527951,16,18,18,True
+6474,periurban_4p8_25km,Okene,Nigeria,Sub-Saharan Africa,Open vegetation,16,9.930080300403715,10,16,16,True
+6485,extended_25_50km,Tegal,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,1,0,False
+6485,periurban_4p8_25km,Tegal,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,3,0.7631312689950189,1,4,3,False
+6515,extended_25_50km,Purwokerto,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,1,0.08904529221205881,0,1,2,False
+6515,periurban_4p8_25km,Purwokerto,Indonesia,Eastern and South-Eastern Asia,Forest,0,0.0,0,0,0,False
+6525,extended_25_50km,Sarvestan,Iran,Central and Southern Asia,Cropland-managed,7,7.444608952529315,8,6,7,False
+6525,periurban_4p8_25km,Sarvestan,Iran,Central and Southern Asia,Other,1,0.29231115806759905,3,0,1,False
+6635,extended_25_50km,Pekalongan,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+6635,periurban_4p8_25km,Pekalongan,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+6663,extended_25_50km,Brahmanbaria,Bangladesh,Central and Southern Asia,Open vegetation,2,0.7535666888115371,1,2,2,False
+6663,periurban_4p8_25km,Brahmanbaria,Bangladesh,Central and Southern Asia,Cropland-managed,5,3.4523158452133074,5,5,5,False
+6766,extended_25_50km,Islamabad,Pakistan,Central and Southern Asia,Open vegetation,9,7.506820048644093,9,9,7,False
+6766,periurban_4p8_25km,Islamabad,Pakistan,Central and Southern Asia,Open vegetation,12,15.67088640996452,13,12,9,True
+6776,extended_25_50km,Asyut,Egypt,Northern Africa and Western Asia,Open vegetation,0,0.0,0,0,0,False
+6776,periurban_4p8_25km,Asyut,Egypt,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+6785,extended_25_50km,Semarang,Indonesia,Eastern and South-Eastern Asia,Open vegetation,8,5.021480547367855,8,7,5,False
+6785,periurban_4p8_25km,Semarang,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,2,1.039172877366338,3,2,0,False
+6845,extended_25_50km,Yogyakarta,Indonesia,Eastern and South-Eastern Asia,Open vegetation,6,5.040032660906962,7,6,5,False
+6845,periurban_4p8_25km,Yogyakarta,Indonesia,Eastern and South-Eastern Asia,Open vegetation,2,2.8784045063224806,2,2,2,False
+6897,extended_25_50km,Mashhad,Iran,Central and Southern Asia,Open vegetation,0,0.0,1,0,0,False
+6897,periurban_4p8_25km,Mashhad,Iran,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+6912,extended_25_50km,Multan,Pakistan,Central and Southern Asia,Cropland-managed,20,25.387268210846674,19,20,20,True
+6912,periurban_4p8_25km,Multan,Pakistan,Central and Southern Asia,Cropland-managed,1,0.21020076389891998,2,0,1,False
+6913,extended_25_50km,Surat,India,Central and Southern Asia,Forest,7,7.395063434232785,7,7,10,False
+6913,periurban_4p8_25km,Surat,India,Central and Southern Asia,Open vegetation,2,0.7575233050186163,1,3,5,False
+6958,extended_25_50km,Surakarta,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,1,0.7930977605616397,1,2,3,False
+6958,periurban_4p8_25km,Surakarta,Indonesia,Eastern and South-Eastern Asia,Open vegetation,7,9.740978404557465,7,8,5,False
+7021,extended_25_50km,Vadodara,India,Central and Southern Asia,Cropland-managed,5,1.9618517468743384,5,5,4,False
+7021,periurban_4p8_25km,Vadodara,India,Central and Southern Asia,Cropland-managed,4,1.1281971959807442,5,3,3,False
+7054,extended_25_50km,Beni,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,1,0.10439514092043704,5,1,0,False
+7054,periurban_4p8_25km,Beni,Democratic Republic of the Congo,Sub-Saharan Africa,Open vegetation,4,2.114930178657329,6,4,4,False
+7057,extended_25_50km,Yekaterinburg,Russia,Europe,Open vegetation,13,9.971842815194062,10,15,12,True
+7057,periurban_4p8_25km,Yekaterinburg,Russia,Europe,Forest,8,7.636959815711398,8,8,9,False
+7078,extended_25_50km,Campinas,Brazil,Latin America and the Caribbean,Cropland-managed,20,35.54586979841069,20,20,20,True
+7078,periurban_4p8_25km,Campinas,Brazil,Latin America and the Caribbean,Cropland-managed,20,39.01180258069881,20,20,20,True
+7085,extended_25_50km,Sargodha,Pakistan,Central and Southern Asia,Cropland-managed,2,0.49247208593590935,2,2,2,False
+7085,periurban_4p8_25km,Sargodha,Pakistan,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+7092,extended_25_50km,Onitsha,Nigeria,Sub-Saharan Africa,Open vegetation,20,21.509347874709608,20,20,20,True
+7092,periurban_4p8_25km,Onitsha,Nigeria,Sub-Saharan Africa,Open vegetation,16,9.943127799994906,14,16,19,True
+7093,extended_25_50km,Suhaj,Egypt,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+7093,periurban_4p8_25km,Suhaj,Egypt,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+7131,extended_25_50km,Owerri,Nigeria,Sub-Saharan Africa,Open vegetation,14,5.73650103362312,13,14,14,True
+7131,periurban_4p8_25km,Owerri,Nigeria,Sub-Saharan Africa,Open vegetation,2,0.7249845731458611,1,2,4,False
+7151,extended_25_50km,Chandigarh,India,Central and Southern Asia,Cropland-managed,20,73.2346056417073,20,20,20,True
+7151,periurban_4p8_25km,Chandigarh,India,Central and Southern Asia,Cropland-managed,20,62.51416568091173,20,20,20,True
+7168,extended_25_50km,Miami,United States,Northern America,Open vegetation,20,73.18270004093336,20,20,20,True
+7168,periurban_4p8_25km,Miami,United States,Northern America,Open vegetation,20,54.185614947406066,20,20,20,True
+7178,extended_25_50km,Sylhet,Bangladesh,Central and Southern Asia,Forest,5,3.3967919672629696,2,5,6,False
+7178,periurban_4p8_25km,Sylhet,Bangladesh,Central and Southern Asia,Open vegetation,1,0.5217484512131724,1,1,0,False
+7181,extended_25_50km,Minneapolis [Saint Paul],United States,Northern America,Cropland-managed,1,0.3251561587648419,1,0,1,False
+7181,periurban_4p8_25km,Minneapolis [Saint Paul],United States,Northern America,Cropland-managed,0,0.0,0,0,0,False
+7209,extended_25_50km,Port Harcourt,Nigeria,Sub-Saharan Africa,Open vegetation,0,0.0,0,1,0,False
+7209,periurban_4p8_25km,Port Harcourt,Nigeria,Sub-Saharan Africa,Open vegetation,1,0.5143490074472655,1,1,1,False
+7222,extended_25_50km,Luxor,Egypt,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+7222,periurban_4p8_25km,Luxor,Egypt,Northern Africa and Western Asia,Other,0,0.0,0,0,0,False
+7243,extended_25_50km,Orlando,United States,Northern America,Open vegetation,20,44.54692348444601,19,20,20,True
+7243,periurban_4p8_25km,Orlando,United States,Northern America,Open vegetation,20,31.637774599978822,19,20,20,True
+7277,extended_25_50km,São Paulo,Brazil,Latin America and the Caribbean,Open vegetation,4,1.563706215961946,4,4,3,False
+7277,periurban_4p8_25km,São Paulo,Brazil,Latin America and the Caribbean,Open vegetation,2,2.4795029218512012,2,3,3,False
+7358,extended_25_50km,Novosibirsk,Russia,Europe,Open vegetation,20,59.500323511393304,20,20,20,True
+7358,periurban_4p8_25km,Novosibirsk,Russia,Europe,Open vegetation,19,38.855412883647105,18,19,19,True
+7365,extended_25_50km,São Luís,Brazil,Latin America and the Caribbean,Open vegetation,8,5.311249709948481,7,8,12,False
+7365,periurban_4p8_25km,São Luís,Brazil,Latin America and the Caribbean,Forest,0,0.0,0,0,0,False
+7425,extended_25_50km,Santos,Brazil,Latin America and the Caribbean,Forest,0,0.0,0,0,0,False
+7425,periurban_4p8_25km,Santos,Brazil,Latin America and the Caribbean,Forest,0,0.0,0,0,0,False
+7426,extended_25_50km,Aboh,Nigeria,Sub-Saharan Africa,Open vegetation,9,2.244282918458718,8,9,7,False
+7426,periurban_4p8_25km,Aboh,Nigeria,Sub-Saharan Africa,Open vegetation,1,0.7082767705521396,1,1,1,False
+7428,extended_25_50km,Faisalabad,Pakistan,Central and Southern Asia,Cropland-managed,10,11.5583288664367,11,9,11,True
+7428,periurban_4p8_25km,Faisalabad,Pakistan,Central and Southern Asia,Cropland-managed,1,0.08484917289381345,1,1,1,False
+7439,extended_25_50km,Chattogram,Bangladesh,Central and Southern Asia,Open vegetation,18,34.51070784485629,17,18,19,True
+7439,periurban_4p8_25km,Chattogram,Bangladesh,Central and Southern Asia,Open vegetation,3,2.681086408641834,3,3,5,False
+7440,extended_25_50km,Datong,China,Eastern and South-Eastern Asia,Cropland-managed,6,7.089643270569229,6,5,7,False
+7440,periurban_4p8_25km,Datong,China,Eastern and South-Eastern Asia,Cropland-managed,1,1.495886304705729,1,1,1,False
+7459,extended_25_50km,Surabaya,Indonesia,Eastern and South-Eastern Asia,Forest,7,4.670994222117126,6,10,8,False
+7459,periurban_4p8_25km,Surabaya,Indonesia,Eastern and South-Eastern Asia,Forest,6,2.812942579099165,6,5,5,False
+7468,extended_25_50km,Malang,Indonesia,Eastern and South-Eastern Asia,Forest,0,0.0,0,0,2,False
+7468,periurban_4p8_25km,Malang,Indonesia,Eastern and South-Eastern Asia,Forest,10,11.669870075291602,10,10,9,True
+7471,extended_25_50km,Abuja,Nigeria,Sub-Saharan Africa,Cropland-managed,14,7.557361194239208,16,13,14,True
+7471,periurban_4p8_25km,Abuja,Nigeria,Sub-Saharan Africa,Cropland-managed,15,14.071545898226134,14,15,17,True
+7516,extended_25_50km,Kaduna,Nigeria,Sub-Saharan Africa,Open vegetation,20,26.989536823751056,20,20,20,True
+7516,periurban_4p8_25km,Kaduna,Nigeria,Sub-Saharan Africa,Open vegetation,20,27.8661879932018,20,20,20,True
+7532,extended_25_50km,Chicago,United States,Northern America,Cropland-managed,1,0.2513260395998508,1,3,1,False
+7532,periurban_4p8_25km,Chicago,United States,Northern America,Other,1,1.1150717712280973,1,1,0,False
+7543,extended_25_50km,Aba,Nigeria,Sub-Saharan Africa,Open vegetation,1,0.2791812322162482,1,1,1,False
+7543,periurban_4p8_25km,Aba,Nigeria,Sub-Saharan Africa,Open vegetation,1,0.28065471776730305,1,2,2,False
+7563,extended_25_50km,Vasai-Virar,India,Central and Southern Asia,Open vegetation,13,10.75181843809812,11,12,13,True
+7563,periurban_4p8_25km,Vasai-Virar,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+7599,extended_25_50km,Mumbai,India,Central and Southern Asia,Cropland-managed,6,2.4325050851398102,5,5,9,False
+7599,periurban_4p8_25km,Mumbai,India,Central and Southern Asia,Open vegetation,10,6.757711518841873,9,10,11,True
+7676,extended_25_50km,Belo Horizonte,Brazil,Latin America and the Caribbean,Open vegetation,11,11.611294439043848,13,11,10,True
+7676,periurban_4p8_25km,Belo Horizonte,Brazil,Latin America and the Caribbean,Open vegetation,9,10.363103679931504,11,9,9,False
+7687,extended_25_50km,Jaipur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+7687,periurban_4p8_25km,Jaipur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+7716,extended_25_50km,Enugu,Nigeria,Sub-Saharan Africa,Open vegetation,20,26.11659032213007,20,20,20,True
+7716,periurban_4p8_25km,Enugu,Nigeria,Sub-Saharan Africa,Open vegetation,20,28.036491619456218,20,20,20,True
+7738,extended_25_50km,Gujranwala,Pakistan,Central and Southern Asia,Cropland-managed,20,48.35003606893252,20,20,20,True
+7738,periurban_4p8_25km,Gujranwala,Pakistan,Central and Southern Asia,Cropland-managed,20,60.853435074315975,20,20,20,True
+7739,extended_25_50km,Kalyan-Dombivli,India,Central and Southern Asia,Cropland-managed,8,2.6553954076164343,6,8,7,False
+7739,periurban_4p8_25km,Kalyan-Dombivli,India,Central and Southern Asia,Cropland-managed,12,10.3687295021536,11,12,14,True
+7783,extended_25_50km,Denpasar,Indonesia,Eastern and South-Eastern Asia,Open vegetation,1,0.4450803165250914,4,1,0,False
+7783,periurban_4p8_25km,Denpasar,Indonesia,Eastern and South-Eastern Asia,Forest,0,0.0,0,0,0,False
+7784,extended_25_50km,Detroit,United States,Northern America,Cropland-managed,1,0.18544246294981592,1,1,0,False
+7784,periurban_4p8_25km,Detroit,United States,Northern America,Other,0,0.0,0,0,0,False
+7794,extended_25_50km,Lahore,Pakistan,Central and Southern Asia,Cropland-managed,20,58.989474945788835,20,20,20,True
+7794,periurban_4p8_25km,Lahore,Pakistan,Central and Southern Asia,Cropland-managed,20,56.740301609870144,20,20,20,True
+7799,extended_25_50km,Rio de Janeiro,Brazil,Latin America and the Caribbean,Open vegetation,8,4.7212128716346164,6,8,7,False
+7799,periurban_4p8_25km,Rio de Janeiro,Brazil,Latin America and the Caribbean,Open vegetation,7,3.7970222505324887,6,8,8,False
+7829,extended_25_50km,Sialkot,Pakistan,Central and Southern Asia,Cropland-managed,20,43.157002907066584,20,20,20,True
+7829,periurban_4p8_25km,Sialkot,Pakistan,Central and Southern Asia,Cropland-managed,20,36.82921301005542,20,19,20,True
+7867,extended_25_50km,Mataram,Indonesia,Eastern and South-Eastern Asia,Open vegetation,11,9.722793388814521,11,11,8,True
+7867,periurban_4p8_25km,Mataram,Indonesia,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+7890,extended_25_50km,Niterói,Brazil,Latin America and the Caribbean,Open vegetation,1,0.4947968248291761,1,2,1,False
+7890,periurban_4p8_25km,Niterói,Brazil,Latin America and the Caribbean,Open vegetation,0,0.0,1,0,1,False
+7910,extended_25_50km,Washington,United States,Northern America,Forest,0,0.0,0,0,0,False
+7910,periurban_4p8_25km,Washington,United States,Northern America,Open vegetation,1,1.2971243373859356,1,1,1,False
+7943,extended_25_50km,Shunqing,China,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+7943,periurban_4p8_25km,Shunqing,China,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+7958,extended_25_50km,Samarinda,Indonesia,Eastern and South-Eastern Asia,Open vegetation,4,5.692430724300406,4,5,6,False
+7958,periurban_4p8_25km,Samarinda,Indonesia,Eastern and South-Eastern Asia,Open vegetation,2,3.050496049343839,2,3,3,False
+7959,extended_25_50km,Baltimore,United States,Northern America,Other,0,0.0,0,0,0,False
+7959,periurban_4p8_25km,Baltimore,United States,Northern America,Open vegetation,0,0.0,0,0,0,False
+7961,extended_25_50km,Uyo,Nigeria,Sub-Saharan Africa,Open vegetation,1,0.05054759530401637,2,2,0,False
+7961,periurban_4p8_25km,Uyo,Nigeria,Sub-Saharan Africa,Open vegetation,0,0.0,0,0,0,False
+7963,extended_25_50km,New Delhi,India,Central and Southern Asia,Cropland-managed,20,29.654278170111674,20,20,20,True
+7963,periurban_4p8_25km,New Delhi,India,Central and Southern Asia,Cropland-managed,20,25.90408543591899,20,20,20,True
+7991,extended_25_50km,Saharanpur,India,Central and Southern Asia,Cropland-managed,19,38.43297982515596,20,19,19,True
+7991,periurban_4p8_25km,Saharanpur,India,Central and Southern Asia,Cropland-managed,5,2.297982881167475,5,5,5,False
+8006,extended_25_50km,Xi'an,China,Eastern and South-Eastern Asia,Cropland-managed,6,9.643575639078021,6,7,6,False
+8006,periurban_4p8_25km,Xi'an,China,Eastern and South-Eastern Asia,Cropland-managed,6,15.643875457790157,6,6,6,False
+8012,extended_25_50km,Nashik,India,Central and Southern Asia,Cropland-managed,2,0.11126868374095983,1,1,2,False
+8012,periurban_4p8_25km,Nashik,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+8013,extended_25_50km,Kunming,China,Eastern and South-Eastern Asia,Forest,4,1.9432782582448436,7,5,2,False
+8013,periurban_4p8_25km,Kunming,China,Eastern and South-Eastern Asia,Forest,2,0.68474845496552,5,1,1,False
+8029,extended_25_50km,Philadelphia,United States,Northern America,Open vegetation,5,3.3934443463406607,5,6,3,False
+8029,periurban_4p8_25km,Philadelphia,United States,Northern America,Open vegetation,1,1.2460644505963383,1,1,1,False
+8035,extended_25_50km,Makassar,Indonesia,Eastern and South-Eastern Asia,Forest,1,0.23961778987033452,1,1,1,False
+8035,periurban_4p8_25km,Makassar,Indonesia,Eastern and South-Eastern Asia,Cropland-managed,2,1.4928897218997077,1,3,3,False
+8099,extended_25_50km,New York City,United States,Northern America,Other,0,0.0,0,0,0,False
+8099,periurban_4p8_25km,New York City,United States,Northern America,Other,0,0.0,0,0,0,False
+8100,extended_25_50km,Vitória,Brazil,Latin America and the Caribbean,Open vegetation,1,0.2893490585435507,1,1,0,False
+8100,periurban_4p8_25km,Vitória,Brazil,Latin America and the Caribbean,Open vegetation,1,1.0010136161353012,1,1,1,False
+8120,extended_25_50km,Dehradun,India,Central and Southern Asia,Open vegetation,15,30.26416077079826,16,15,15,True
+8120,periurban_4p8_25km,Dehradun,India,Central and Southern Asia,Open vegetation,16,33.72434601460792,16,17,16,True
+8125,extended_25_50km,Kano,Nigeria,Sub-Saharan Africa,Cropland-managed,0,0.0,0,0,0,False
+8125,periurban_4p8_25km,Kano,Nigeria,Sub-Saharan Africa,Cropland-managed,0,0.0,0,0,0,False
+8154,extended_25_50km,Fortaleza,Brazil,Latin America and the Caribbean,Open vegetation,7,3.307689093422826,4,8,8,False
+8154,periurban_4p8_25km,Fortaleza,Brazil,Latin America and the Caribbean,Open vegetation,6,4.334792160727632,7,6,7,False
+8234,extended_25_50km,Kota,India,Central and Southern Asia,Cropland-managed,17,32.237915872154915,17,17,18,True
+8234,periurban_4p8_25km,Kota,India,Central and Southern Asia,Cropland-managed,18,42.48702742071094,18,18,19,True
+8238,extended_25_50km,Salvador,Brazil,Latin America and the Caribbean,Open vegetation,3,1.1238163279284439,3,5,2,False
+8238,periurban_4p8_25km,Salvador,Brazil,Latin America and the Caribbean,Open vegetation,0,0.0,0,0,0,False
+8255,extended_25_50km,Boston,United States,Northern America,Open vegetation,0,0.0,0,0,0,False
+8255,periurban_4p8_25km,Boston,United States,Northern America,Other,0,0.0,0,0,0,False
+8258,extended_25_50km,Pune,India,Central and Southern Asia,Cropland-managed,6,0.8157078890637717,7,3,6,False
+8258,periurban_4p8_25km,Pune,India,Central and Southern Asia,Cropland-managed,8,5.919515950638071,9,7,8,False
+8305,extended_25_50km,Meerut,India,Central and Southern Asia,Cropland-managed,17,16.3672777923761,14,18,17,True
+8305,periurban_4p8_25km,Meerut,India,Central and Southern Asia,Cropland-managed,10,7.124996542582281,9,11,8,True
+8326,extended_25_50km,Taiyuan,China,Eastern and South-Eastern Asia,Cropland-managed,10,7.396051686144562,12,8,12,True
+8326,periurban_4p8_25km,Taiyuan,China,Eastern and South-Eastern Asia,Cropland-managed,3,1.277317512404499,4,3,3,False
+8353,extended_25_50km,Maceió,Brazil,Latin America and the Caribbean,Cropland-managed,20,51.87448492949456,20,20,20,True
+8353,periurban_4p8_25km,Maceió,Brazil,Latin America and the Caribbean,Cropland-managed,20,53.60179402252642,20,20,20,True
+8363,extended_25_50km,Natal,Brazil,Latin America and the Caribbean,Open vegetation,14,12.049125089919759,14,13,14,True
+8363,periurban_4p8_25km,Natal,Brazil,Latin America and the Caribbean,Open vegetation,15,9.862998063046494,12,16,16,True
+8388,extended_25_50km,Recife,Brazil,Latin America and the Caribbean,Cropland-managed,19,25.403666131721685,18,19,19,True
+8388,periurban_4p8_25km,Recife,Brazil,Latin America and the Caribbean,Open vegetation,20,31.297945350898683,20,20,19,True
+8403,extended_25_50km,João Pessoa,Brazil,Latin America and the Caribbean,Cropland-managed,20,35.89452850723775,20,20,20,True
+8403,periurban_4p8_25km,João Pessoa,Brazil,Latin America and the Caribbean,Open vegetation,20,41.027601225643416,20,20,20,True
+8557,extended_25_50km,Chongqing,China,Eastern and South-Eastern Asia,Open vegetation,2,1.7388245124700312,2,2,1,False
+8557,periurban_4p8_25km,Chongqing,China,Eastern and South-Eastern Asia,Open vegetation,2,2.6505233964747306,2,2,2,False
+8564,extended_25_50km,Maiduguri,Nigeria,Sub-Saharan Africa,Cropland-managed,19,19.543774135890537,19,19,18,True
+8564,periurban_4p8_25km,Maiduguri,Nigeria,Sub-Saharan Africa,Cropland-managed,8,15.145685631676674,11,8,8,False
+8565,extended_25_50km,Indore,India,Central and Southern Asia,Cropland-managed,18,36.52792846945169,19,18,18,True
+8565,periurban_4p8_25km,Indore,India,Central and Southern Asia,Cropland-managed,17,32.672694285254366,16,17,19,True
+8584,extended_25_50km,Linfen,China,Eastern and South-Eastern Asia,Open vegetation,4,2.7763113270160007,4,4,5,False
+8584,periurban_4p8_25km,Linfen,China,Eastern and South-Eastern Asia,Open vegetation,4,5.855156387675946,4,5,3,False
+8626,extended_25_50km,Aligarh,India,Central and Southern Asia,Cropland-managed,20,33.5167963767362,20,19,20,True
+8626,periurban_4p8_25km,Aligarh,India,Central and Southern Asia,Cropland-managed,2,0.5670264107520506,0,3,2,False
+8660,extended_25_50km,Agra,India,Central and Southern Asia,Cropland-managed,1,0.2866810144775057,0,3,1,False
+8660,periurban_4p8_25km,Agra,India,Central and Southern Asia,Cropland-managed,0,0.0,0,1,0,False
+8666,extended_25_50km,Moradabad,India,Central and Southern Asia,Cropland-managed,20,37.92086265894333,20,20,20,True
+8666,periurban_4p8_25km,Moradabad,India,Central and Southern Asia,Cropland-managed,5,1.805911812623445,4,6,2,False
+8672,extended_25_50km,Chhatrapati Sambhajinagar,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+8672,periurban_4p8_25km,Chhatrapati Sambhajinagar,India,Central and Southern Asia,Cropland-managed,0,0.0,0,1,0,False
+8745,extended_25_50km,Beijing,China,Eastern and South-Eastern Asia,Cropland-managed,4,3.627717016589797,4,3,4,False
+8745,periurban_4p8_25km,Beijing,China,Eastern and South-Eastern Asia,Cropland-managed,1,0.5814029410276951,1,1,1,False
+8789,extended_25_50km,Shijiazhuang,China,Eastern and South-Eastern Asia,Cropland-managed,7,6.190107346960999,7,8,8,False
+8789,periurban_4p8_25km,Shijiazhuang,China,Eastern and South-Eastern Asia,Cropland-managed,8,8.501162998483114,8,8,9,False
+8806,extended_25_50km,Gwalior,India,Central and Southern Asia,Cropland-managed,12,21.27087558785633,14,12,12,True
+8806,periurban_4p8_25km,Gwalior,India,Central and Southern Asia,Cropland-managed,10,11.038193889033696,11,11,10,True
+8860,extended_25_50km,Bareilly,India,Central and Southern Asia,Cropland-managed,20,40.05070875814153,20,20,20,True
+8860,periurban_4p8_25km,Bareilly,India,Central and Southern Asia,Cropland-managed,2,0.775476630961154,2,3,3,False
+8886,extended_25_50km,Bhopal,India,Central and Southern Asia,Cropland-managed,19,42.760374189255195,19,19,19,True
+8886,periurban_4p8_25km,Bhopal,India,Central and Southern Asia,Cropland-managed,18,37.43070454727946,18,17,18,True
+8945,extended_25_50km,Honghuagang,China,Eastern and South-Eastern Asia,Open vegetation,1,0.5871987010247661,1,1,0,False
+8945,periurban_4p8_25km,Honghuagang,China,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+8954,extended_25_50km,Solapur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+8954,periurban_4p8_25km,Solapur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9019,extended_25_50km,Guiyang,China,Eastern and South-Eastern Asia,Open vegetation,8,7.956094726969937,7,7,9,False
+9019,periurban_4p8_25km,Guiyang,China,Eastern and South-Eastern Asia,Open vegetation,4,5.045706980189247,2,4,4,False
+9025,extended_25_50km,Luoyang,China,Eastern and South-Eastern Asia,Cropland-managed,11,6.0492586222188764,13,11,9,True
+9025,periurban_4p8_25km,Luoyang,China,Eastern and South-Eastern Asia,Cropland-managed,6,6.919132076837268,6,6,6,False
+9029,extended_25_50km,Shiyan,China,Eastern and South-Eastern Asia,Open vegetation,1,1.2231733326044998,1,1,1,False
+9029,periurban_4p8_25km,Shiyan,China,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+9107,extended_25_50km,Handan,China,Eastern and South-Eastern Asia,Cropland-managed,17,15.760007974395513,18,17,14,True
+9107,periurban_4p8_25km,Handan,China,Eastern and South-Eastern Asia,Cropland-managed,10,8.831377250347387,11,9,9,True
+9127,extended_25_50km,Tianjin,China,Eastern and South-Eastern Asia,Cropland-managed,11,7.949662809230379,13,11,13,True
+9127,periurban_4p8_25km,Tianjin,China,Eastern and South-Eastern Asia,Cropland-managed,7,3.7757251098158484,6,7,9,False
+9191,extended_25_50km,Anyang,China,Eastern and South-Eastern Asia,Cropland-managed,15,12.922752957461197,15,14,14,True
+9191,periurban_4p8_25km,Anyang,China,Eastern and South-Eastern Asia,Cropland-managed,12,12.093970412564335,16,12,10,True
+9229,extended_25_50km,Tangshan,China,Eastern and South-Eastern Asia,Cropland-managed,10,3.9094574737199443,9,9,12,True
+9229,periurban_4p8_25km,Tangshan,China,Eastern and South-Eastern Asia,Cropland-managed,10,9.273126407247858,10,10,11,True
+9230,extended_25_50km,Kozhikode,India,Central and Southern Asia,Open vegetation,4,1.3749872091911528,3,5,4,False
+9230,periurban_4p8_25km,Kozhikode,India,Central and Southern Asia,Open vegetation,1,0.7199957730059835,1,3,1,False
+9244,extended_25_50km,Kanpur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9244,periurban_4p8_25km,Kanpur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,1,0,False
+9251,extended_25_50km,Binhai New Area,China,Eastern and South-Eastern Asia,Cropland-managed,8,4.752098488753975,7,8,9,False
+9251,periurban_4p8_25km,Binhai New Area,China,Eastern and South-Eastern Asia,Open vegetation,12,15.216894918392915,12,12,10,True
+9277,extended_25_50km,Zhengzhou,China,Eastern and South-Eastern Asia,Cropland-managed,12,12.758318738174191,16,12,11,True
+9277,periurban_4p8_25km,Zhengzhou,China,Eastern and South-Eastern Asia,Cropland-managed,9,6.082053701678005,11,9,5,False
+9298,extended_25_50km,Ponnani,India,Central and Southern Asia,Forest,3,1.7317239788121004,3,4,3,False
+9298,periurban_4p8_25km,Ponnani,India,Central and Southern Asia,Forest,0,0.0,0,0,0,False
+9329,extended_25_50km,Dengzhou,China,Eastern and South-Eastern Asia,Cropland-managed,8,8.800859743563741,10,8,8,False
+9329,periurban_4p8_25km,Dengzhou,China,Eastern and South-Eastern Asia,Cropland-managed,12,18.102880964392497,14,11,11,True
+9346,extended_25_50km,Lucknow,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9346,periurban_4p8_25km,Lucknow,India,Central and Southern Asia,Cropland-managed,1,0.922560051842115,1,3,1,False
+9352,extended_25_50km,Thrissur,India,Central and Southern Asia,Forest,3,2.1553450114854487,4,3,3,False
+9352,periurban_4p8_25km,Thrissur,India,Central and Southern Asia,Forest,3,1.081656851970223,3,3,2,False
+9386,extended_25_50km,Kochi,India,Central and Southern Asia,Forest,2,0.9417158776040682,3,2,2,False
+9386,periurban_4p8_25km,Kochi,India,Central and Southern Asia,Open vegetation,4,3.466168920573529,4,5,3,False
+9390,extended_25_50km,Mysuru,India,Central and Southern Asia,Cropland-managed,2,0.791707934971267,4,2,1,False
+9390,periurban_4p8_25km,Mysuru,India,Central and Southern Asia,Cropland-managed,0,0.0,0,1,0,False
+9410,extended_25_50km,Nagpur,India,Central and Southern Asia,Forest,12,22.067364102647403,14,12,12,True
+9410,periurban_4p8_25km,Nagpur,India,Central and Southern Asia,Cropland-managed,10,10.333742580785952,12,10,10,True
+9429,extended_25_50km,Xuchang,China,Eastern and South-Eastern Asia,Cropland-managed,17,23.007268759938235,17,17,15,True
+9429,periurban_4p8_25km,Xuchang,China,Eastern and South-Eastern Asia,Cropland-managed,10,14.013058942128135,13,10,10,True
+9431,extended_25_50km,Kaifeng,China,Eastern and South-Eastern Asia,Cropland-managed,12,10.219971593166402,13,11,12,True
+9431,periurban_4p8_25km,Kaifeng,China,Eastern and South-Eastern Asia,Cropland-managed,10,11.277135753520028,13,11,9,True
+9445,extended_25_50km,Harbin,China,Eastern and South-Eastern Asia,Cropland-managed,13,37.06178938465346,13,13,16,True
+9445,periurban_4p8_25km,Harbin,China,Eastern and South-Eastern Asia,Cropland-managed,15,30.958914453611644,13,15,15,True
+9464,extended_25_50km,Kollam,India,Central and Southern Asia,Forest,4,4.55173052204649,5,6,3,False
+9464,periurban_4p8_25km,Kollam,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+9466,extended_25_50km,Jabalpur,India,Central and Southern Asia,Cropland-managed,11,10.263128348011573,11,11,12,True
+9466,periurban_4p8_25km,Jabalpur,India,Central and Southern Asia,Cropland-managed,15,30.637241415971374,16,14,17,True
+9495,extended_25_50km,Yichang,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+9495,periurban_4p8_25km,Yichang,China,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+9510,extended_25_50km,Coimbatore,India,Central and Southern Asia,Open vegetation,6,2.7438998220331814,5,6,5,False
+9510,periurban_4p8_25km,Coimbatore,India,Central and Southern Asia,Open vegetation,1,0.2700236841713754,2,0,1,False
+9524,extended_25_50km,Hyderabad,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9524,periurban_4p8_25km,Hyderabad,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9558,extended_25_50km,Bengaluru,India,Central and Southern Asia,Cropland-managed,1,0.3732713307708422,0,1,1,False
+9558,periurban_4p8_25km,Bengaluru,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9571,extended_25_50km,Luohe,China,Eastern and South-Eastern Asia,Cropland-managed,17,29.75713598157198,17,17,16,True
+9571,periurban_4p8_25km,Luohe,China,Eastern and South-Eastern Asia,Cropland-managed,14,24.871189069359286,15,13,13,True
+9603,extended_25_50km,Jinan,China,Eastern and South-Eastern Asia,Cropland-managed,16,12.325905315553031,16,16,14,True
+9603,periurban_4p8_25km,Jinan,China,Eastern and South-Eastern Asia,Cropland-managed,9,8.260557294717684,10,9,7,False
+9612,extended_25_50km,Thiruvananthapuram,India,Central and Southern Asia,Open vegetation,2,0.33316712165497986,1,3,1,False
+9612,periurban_4p8_25km,Thiruvananthapuram,India,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+9620,extended_25_50km,Tiruppur,India,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+9620,periurban_4p8_25km,Tiruppur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9637,extended_25_50km,Changchun,China,Eastern and South-Eastern Asia,Cropland-managed,9,26.282609124292954,9,9,12,False
+9637,periurban_4p8_25km,Changchun,China,Eastern and South-Eastern Asia,Cropland-managed,9,19.719747048173474,9,9,9,False
+9676,extended_25_50km,Colachel,India,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+9676,periurban_4p8_25km,Colachel,India,Central and Southern Asia,Open vegetation,4,3.2789982904458617,5,4,5,False
+9714,extended_25_50km,Prayagraj,India,Central and Southern Asia,Cropland-managed,1,0.1858170877633835,2,2,0,False
+9714,periurban_4p8_25km,Prayagraj,India,Central and Southern Asia,Cropland-managed,0,0.0,0,1,0,False
+9779,extended_25_50km,Shenyang,China,Eastern and South-Eastern Asia,Cropland-managed,9,10.064564096650372,9,9,11,False
+9779,periurban_4p8_25km,Shenyang,China,Eastern and South-Eastern Asia,Cropland-managed,11,12.245428430927578,11,11,15,True
+9800,extended_25_50km,Salem,India,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+9800,periurban_4p8_25km,Salem,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,1,False
+9801,extended_25_50km,Zibo,China,Eastern and South-Eastern Asia,Cropland-managed,13,11.15225097140305,12,13,13,True
+9801,periurban_4p8_25km,Zibo,China,Eastern and South-Eastern Asia,Cropland-managed,14,22.331397943255247,15,15,13,True
+9843,extended_25_50km,Nanning,China,Eastern and South-Eastern Asia,Open vegetation,14,16.311803761354266,14,14,14,True
+9843,periurban_4p8_25km,Nanning,China,Eastern and South-Eastern Asia,Open vegetation,14,15.750562582020635,11,14,16,True
+9860,extended_25_50km,Gyanpur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9860,periurban_4p8_25km,Gyanpur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9880,extended_25_50km,Madurai,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9880,periurban_4p8_25km,Madurai,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+9881,extended_25_50km,Anshan,China,Eastern and South-Eastern Asia,Cropland-managed,8,6.494663303185059,6,8,10,False
+9881,periurban_4p8_25km,Anshan,China,Eastern and South-Eastern Asia,Cropland-managed,9,14.51465440875282,10,9,11,False
+9921,extended_25_50km,Jilin City,China,Eastern and South-Eastern Asia,Cropland-managed,5,13.009001780153453,5,5,6,False
+9921,periurban_4p8_25km,Jilin City,China,Eastern and South-Eastern Asia,Cropland-managed,5,7.504004589761697,5,5,6,False
+9939,extended_25_50km,Liuzhou,China,Eastern and South-Eastern Asia,Open vegetation,14,20.717728830322606,13,14,18,True
+9939,periurban_4p8_25km,Liuzhou,China,Eastern and South-Eastern Asia,Open vegetation,10,15.30268105456918,9,10,10,True
+9968,extended_25_50km,Gorakhpur,India,Central and Southern Asia,Cropland-managed,17,25.604418370643124,17,17,17,True
+9968,periurban_4p8_25km,Gorakhpur,India,Central and Southern Asia,Cropland-managed,20,36.672983520533485,20,19,20,True
+9978,extended_25_50km,Tiruchirappalli,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+9978,periurban_4p8_25km,Tiruchirappalli,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,1,False
+9981,extended_25_50km,Tengzhou,China,Eastern and South-Eastern Asia,Cropland-managed,11,16.788248718533538,11,12,10,True
+9981,periurban_4p8_25km,Tengzhou,China,Eastern and South-Eastern Asia,Cropland-managed,10,11.510501244608852,13,10,10,True
+9996,extended_25_50km,Durg,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+9996,periurban_4p8_25km,Durg,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+10008,extended_25_50km,Varanasi,India,Central and Southern Asia,Cropland-managed,6,4.022292515776847,7,6,6,False
+10008,periurban_4p8_25km,Varanasi,India,Central and Southern Asia,Cropland-managed,7,7.559335414854026,7,9,6,False
+10074,extended_25_50km,Raipur,India,Central and Southern Asia,Cropland-managed,6,4.695471654314076,6,6,8,False
+10074,periurban_4p8_25km,Raipur,India,Central and Southern Asia,Cropland-managed,1,0.2566622596887062,1,1,0,False
+10099,extended_25_50km,Fuyang,China,Eastern and South-Eastern Asia,Cropland-managed,12,24.52188780614846,13,12,11,True
+10099,periurban_4p8_25km,Fuyang,China,Eastern and South-Eastern Asia,Cropland-managed,11,17.777212367395347,11,11,10,True
+10113,extended_25_50km,Dalian,China,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,1,False
+10113,periurban_4p8_25km,Dalian,China,Eastern and South-Eastern Asia,Other,0,0.0,0,0,0,False
+10131,extended_25_50km,Wuhan,China,Eastern and South-Eastern Asia,Cropland-managed,6,2.208059411219333,2,7,8,False
+10131,periurban_4p8_25km,Wuhan,China,Eastern and South-Eastern Asia,Cropland-managed,1,0.5470406909112854,1,1,2,False
+10143,extended_25_50km,Xuzhou,China,Eastern and South-Eastern Asia,Cropland-managed,13,31.27300349453908,15,12,13,True
+10143,periurban_4p8_25km,Xuzhou,China,Eastern and South-Eastern Asia,Cropland-managed,12,25.174909382916567,12,12,12,True
+10199,extended_25_50km,Linyi,China,Eastern and South-Eastern Asia,Cropland-managed,11,15.213857798585455,11,11,11,True
+10199,periurban_4p8_25km,Linyi,China,Eastern and South-Eastern Asia,Cropland-managed,8,8.529760972122595,9,9,8,False
+10224,extended_25_50km,Vijayawada,India,Central and Southern Asia,Cropland-managed,7,6.129614058380368,7,7,5,False
+10224,periurban_4p8_25km,Vijayawada,India,Central and Southern Asia,Cropland-managed,9,12.246449349008628,10,9,11,False
+10229,extended_25_50km,Changsha,China,Eastern and South-Eastern Asia,Open vegetation,4,2.316280413273439,4,3,6,False
+10229,periurban_4p8_25km,Changsha,China,Eastern and South-Eastern Asia,Open vegetation,2,1.2044150980866346,2,2,2,False
+10290,extended_25_50km,Puducherry,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+10290,periurban_4p8_25km,Puducherry,India,Central and Southern Asia,Cropland-managed,1,0.45478923014207234,1,2,0,False
+10300,extended_25_50km,Chennai,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+10300,periurban_4p8_25km,Chennai,India,Central and Southern Asia,Cropland-managed,0,0.0,0,2,0,False
+10306,extended_25_50km,Maharajganj,India,Central and Southern Asia,Cropland-managed,5,2.5789163906310306,7,6,4,False
+10306,periurban_4p8_25km,Maharajganj,India,Central and Southern Asia,Cropland-managed,1,0.41939144573529513,1,2,1,False
+10323,extended_25_50km,Zhuzhou,China,Eastern and South-Eastern Asia,Open vegetation,5,4.461470057239579,6,5,4,False
+10323,periurban_4p8_25km,Zhuzhou,China,Eastern and South-Eastern Asia,Open vegetation,3,1.0668551893549991,1,3,4,False
+10403,extended_25_50km,Tianjia‘an,China,Eastern and South-Eastern Asia,Cropland-managed,12,25.261995593208464,12,13,12,True
+10403,periurban_4p8_25km,Tianjia‘an,China,Eastern and South-Eastern Asia,Cropland-managed,13,25.24060536584282,13,13,14,True
+10444,extended_25_50km,Marhaura,India,Central and Southern Asia,Cropland-managed,1,0.34257788200049116,1,1,0,False
+10444,periurban_4p8_25km,Marhaura,India,Central and Southern Asia,Cropland-managed,2,0.744908149913788,2,4,1,False
+10449,extended_25_50km,Qingdao,China,Eastern and South-Eastern Asia,Cropland-managed,1,0.056630812191375335,0,3,1,False
+10449,periurban_4p8_25km,Qingdao,China,Eastern and South-Eastern Asia,Cropland-managed,5,1.6560880991391729,3,4,5,False
+10512,extended_25_50km,Mehsi,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+10512,periurban_4p8_25km,Mehsi,India,Central and Southern Asia,Cropland-managed,0,0.0,0,2,0,False
+10576,extended_25_50km,Hajipur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+10576,periurban_4p8_25km,Hajipur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+10586,extended_25_50km,Patna,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+10586,periurban_4p8_25km,Patna,India,Central and Southern Asia,Cropland-managed,1,0.32950274190364415,2,2,1,False
+10629,extended_25_50km,Hefei,China,Eastern and South-Eastern Asia,Cropland-managed,5,2.5198722460524436,7,5,6,False
+10629,periurban_4p8_25km,Hefei,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+10663,extended_25_50km,Yichun,China,Eastern and South-Eastern Asia,Open vegetation,13,8.252484114139458,8,15,14,True
+10663,periurban_4p8_25km,Yichun,China,Eastern and South-Eastern Asia,Open vegetation,5,3.3821331113945314,7,3,3,False
+10695,extended_25_50km,Xiuying District,China,Eastern and South-Eastern Asia,Open vegetation,5,4.59457789956801,5,6,7,False
+10695,periurban_4p8_25km,Xiuying District,China,Eastern and South-Eastern Asia,Open vegetation,3,1.0958590629386988,3,2,6,False
+10715,extended_25_50km,Huaiyin District,China,Eastern and South-Eastern Asia,Cropland-managed,13,22.134033324369426,14,13,13,True
+10715,periurban_4p8_25km,Huaiyin District,China,Eastern and South-Eastern Asia,Cropland-managed,11,15.753498909699806,14,10,10,True
+10766,extended_25_50km,Bibhutpur,India,Central and Southern Asia,Cropland-managed,3,0.8999127556205743,5,1,3,False
+10766,periurban_4p8_25km,Bibhutpur,India,Central and Southern Asia,Cropland-managed,0,0.0,0,1,0,False
+10796,extended_25_50km,Visakhapatnam,India,Central and Southern Asia,Forest,2,2.6639493681172417,2,2,1,False
+10796,periurban_4p8_25km,Visakhapatnam,India,Central and Southern Asia,Other,0,0.0,0,0,0,False
+10816,extended_25_50km,Begusarai,India,Central and Southern Asia,Forest,12,18.43198858143212,13,12,12,True
+10816,periurban_4p8_25km,Begusarai,India,Central and Southern Asia,Cropland-managed,11,6.134743858445107,12,8,11,True
+10831,extended_25_50km,Nanchang,China,Eastern and South-Eastern Asia,Cropland-managed,8,4.321789446147175,7,9,8,False
+10831,periurban_4p8_25km,Nanchang,China,Eastern and South-Eastern Asia,Cropland-managed,7,7.073971613361829,8,7,7,False
+10832,extended_25_50km,Ranchi,India,Central and Southern Asia,Forest,3,2.5527658224309855,4,4,3,False
+10832,periurban_4p8_25km,Ranchi,India,Central and Southern Asia,Forest,0,0.0,1,0,0,False
+10887,extended_25_50km,Nanjing,China,Eastern and South-Eastern Asia,Cropland-managed,9,7.532464706914977,7,11,9,False
+10887,periurban_4p8_25km,Nanjing,China,Eastern and South-Eastern Asia,Cropland-managed,2,0.38319960724391244,3,3,0,False
+10915,extended_25_50km,Ma'anshan,China,Eastern and South-Eastern Asia,Open vegetation,8,11.331081851581617,11,8,7,False
+10915,periurban_4p8_25km,Ma'anshan,China,Eastern and South-Eastern Asia,Cropland-managed,9,12.457194619473816,9,9,9,False
+10927,extended_25_50km,Wuhu,China,Eastern and South-Eastern Asia,Cropland-managed,1,0.7581501840904564,2,1,1,False
+10927,periurban_4p8_25km,Wuhu,China,Eastern and South-Eastern Asia,Cropland-managed,9,11.543395974899953,9,8,10,False
+10933,extended_25_50km,Guangzhou,China,Eastern and South-Eastern Asia,Open vegetation,10,10.521424167731825,10,11,10,True
+10933,periurban_4p8_25km,Guangzhou,China,Eastern and South-Eastern Asia,Open vegetation,7,6.357012909100686,12,7,6,False
+10941,extended_25_50km,Yancheng,China,Eastern and South-Eastern Asia,Cropland-managed,9,12.145246641680366,10,10,9,False
+10941,periurban_4p8_25km,Yancheng,China,Eastern and South-Eastern Asia,Cropland-managed,5,7.122590373283215,6,6,6,False
+10998,extended_25_50km,Dhanbad,India,Central and Southern Asia,Forest,0,0.0,1,0,0,False
+10998,periurban_4p8_25km,Dhanbad,India,Central and Southern Asia,Forest,0,0.0,0,0,0,False
+11003,extended_25_50km,Ganzhou,China,Eastern and South-Eastern Asia,Open vegetation,11,12.749811662829313,11,11,10,True
+11003,periurban_4p8_25km,Ganzhou,China,Eastern and South-Eastern Asia,Open vegetation,13,14.833242262193007,14,12,12,True
+11032,extended_25_50km,Jamshedpur,India,Central and Southern Asia,Forest,5,3.4292485313577474,4,4,5,False
+11032,periurban_4p8_25km,Jamshedpur,India,Central and Southern Asia,Open vegetation,2,1.882083311573468,2,2,2,False
+11079,extended_25_50km,Zhuhai [Macau],China,Eastern and South-Eastern Asia,Open vegetation,12,9.162172676983385,13,11,9,True
+11079,periurban_4p8_25km,Zhuhai [Macau],China,Eastern and South-Eastern Asia,Open vegetation,2,1.793030724428655,2,2,2,False
+11080,extended_25_50km,Asansol,India,Central and Southern Asia,Cropland-managed,1,0.36483253869328663,2,3,0,False
+11080,periurban_4p8_25km,Asansol,India,Central and Southern Asia,Open vegetation,0,0.0,0,0,0,False
+11113,extended_25_50km,Changzhou,China,Eastern and South-Eastern Asia,Cropland-managed,5,2.0024334990662753,7,5,2,False
+11113,periurban_4p8_25km,Changzhou,China,Eastern and South-Eastern Asia,Cropland-managed,6,3.897251790372801,6,7,5,False
+11122,extended_25_50km,Bhubaneshwar,India,Central and Southern Asia,Forest,4,3.1798178739454195,4,4,5,False
+11122,periurban_4p8_25km,Bhubaneshwar,India,Central and Southern Asia,Forest,0,0.0,2,0,0,False
+11155,extended_25_50km,Tuen Mun,China,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+11155,periurban_4p8_25km,Tuen Mun,China,Eastern and South-Eastern Asia,Open vegetation,3,1.6418691036924178,3,3,3,False
+11173,extended_25_50km,Huizhou,China,Eastern and South-Eastern Asia,Open vegetation,11,16.449954284558384,11,11,11,True
+11173,periurban_4p8_25km,Huizhou,China,Eastern and South-Eastern Asia,Open vegetation,11,12.61682659341981,11,10,11,True
+11184,extended_25_50km,Dhulian,India,Central and Southern Asia,Open vegetation,13,11.083254754597554,13,14,10,True
+11184,periurban_4p8_25km,Dhulian,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+11185,extended_25_50km,Hong Kong,China,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,1,False
+11185,periurban_4p8_25km,Hong Kong,China,Eastern and South-Eastern Asia,Open vegetation,10,5.416877536696444,11,7,7,True
+11195,extended_25_50km,Zhangjiagang,China,Eastern and South-Eastern Asia,Cropland-managed,6,2.7521672021458277,6,7,3,False
+11195,periurban_4p8_25km,Zhangjiagang,China,Eastern and South-Eastern Asia,Cropland-managed,8,4.813392974570973,8,8,3,False
+11199,extended_25_50km,Suzhou,China,Eastern and South-Eastern Asia,Cropland-managed,6,2.6445473164747724,6,6,5,False
+11199,periurban_4p8_25km,Suzhou,China,Eastern and South-Eastern Asia,Cropland-managed,2,0.80288329656525,2,2,1,False
+11225,extended_25_50km,Nantong,China,Eastern and South-Eastern Asia,Cropland-managed,6,1.9838039495997477,6,6,3,False
+11225,periurban_4p8_25km,Nantong,China,Eastern and South-Eastern Asia,Cropland-managed,6,3.462898194961432,6,6,4,False
+11280,extended_25_50km,Berhampore,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+11280,periurban_4p8_25km,Berhampore,India,Central and Southern Asia,Cropland-managed,0,0.0,1,0,0,False
+11302,extended_25_50km,Tamluk,India,Central and Southern Asia,Cropland-managed,5,1.7202149889045915,5,6,2,False
+11302,periurban_4p8_25km,Tamluk,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+11311,extended_25_50km,Hangzhou,China,Eastern and South-Eastern Asia,Cropland-managed,1,0.15364543093974337,1,1,0,False
+11311,periurban_4p8_25km,Hangzhou,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+11345,extended_25_50km,Shanghai,China,Eastern and South-Eastern Asia,Cropland-managed,2,0.6158628308164789,2,2,2,False
+11345,periurban_4p8_25km,Shanghai,China,Eastern and South-Eastern Asia,Cropland-managed,4,1.4372278691238167,4,4,2,False
+11352,extended_25_50km,Kolkata,India,Central and Southern Asia,Cropland-managed,1,0.5079766539230105,1,1,1,False
+11352,periurban_4p8_25km,Kolkata,India,Central and Southern Asia,Cropland-managed,0,0.0,0,0,0,False
+11379,extended_25_50km,Jinhua,China,Eastern and South-Eastern Asia,Open vegetation,2,0.23467692282755803,1,2,3,False
+11379,periurban_4p8_25km,Jinhua,China,Eastern and South-Eastern Asia,Open vegetation,0,0.0,0,0,0,False
+11407,extended_25_50km,Shantou,China,Eastern and South-Eastern Asia,Open vegetation,14,22.73676722030317,15,14,14,True
+11407,periurban_4p8_25km,Shantou,China,Eastern and South-Eastern Asia,Open vegetation,16,17.078262040587624,15,16,14,True
+11489,extended_25_50km,Cixi,China,Eastern and South-Eastern Asia,Open vegetation,2,0.9592263890128154,2,1,2,False
+11489,periurban_4p8_25km,Cixi,China,Eastern and South-Eastern Asia,Cropland-managed,0,0.0,0,0,0,False
+11500,extended_25_50km,Guwahati,India,Central and Southern Asia,Open vegetation,20,51.02061187630142,20,20,20,True
+11500,periurban_4p8_25km,Guwahati,India,Central and Southern Asia,Open vegetation,20,33.70458509016528,19,20,20,True
+11537,extended_25_50km,Zhangzhou,China,Eastern and South-Eastern Asia,Open vegetation,5,2.8158573924165275,4,5,7,False
+11537,periurban_4p8_25km,Zhangzhou,China,Eastern and South-Eastern Asia,Open vegetation,6,5.963406818142779,5,7,7,False
+11563,extended_25_50km,Ningbo,China,Eastern and South-Eastern Asia,Open vegetation,1,0.14186401706750848,1,1,0,False
+11563,periurban_4p8_25km,Ningbo,China,Eastern and South-Eastern Asia,Open vegetation,1,1.0763891555892557,1,1,1,False
+11593,extended_25_50km,Xiamen City,China,Eastern and South-Eastern Asia,Open vegetation,5,2.615888641986525,5,5,6,False
+11593,periurban_4p8_25km,Xiamen City,China,Eastern and South-Eastern Asia,Open vegetation,5,4.005623896419781,5,5,5,False
+11621,extended_25_50km,Fuzhou,China,Eastern and South-Eastern Asia,Open vegetation,10,9.473415710958204,10,10,9,True
+11621,periurban_4p8_25km,Fuzhou,China,Eastern and South-Eastern Asia,Open vegetation,3,1.5771717850851112,2,5,4,False
+11623,extended_25_50km,Quanzhou,China,Eastern and South-Eastern Asia,Open vegetation,3,1.2115976638626529,3,2,5,False
+11623,periurban_4p8_25km,Quanzhou,China,Eastern and South-Eastern Asia,Open vegetation,0,0.0,1,0,1,False
+11630,extended_25_50km,Wenzhou,China,Eastern and South-Eastern Asia,Open vegetation,5,5.162522775152912,5,5,7,False
+11630,periurban_4p8_25km,Wenzhou,China,Eastern and South-Eastern Asia,Open vegetation,9,8.453229739378047,7,9,10,False
+11636,extended_25_50km,Putian,China,Eastern and South-Eastern Asia,Open vegetation,4,1.202370628166801,4,3,5,False
+11636,periurban_4p8_25km,Putian,China,Eastern and South-Eastern Asia,Open vegetation,5,2.161295112133874,6,3,3,False
+11653,extended_25_50km,Yueqing,China,Eastern and South-Eastern Asia,Open vegetation,12,6.847593295974169,9,12,11,True
+11653,periurban_4p8_25km,Yueqing,China,Eastern and South-Eastern Asia,Open vegetation,4,4.074101808307109,4,4,5,False
+11665,extended_25_50km,Taizhou,China,Eastern and South-Eastern Asia,Open vegetation,2,0.35270845917470006,1,1,2,False
+11665,periurban_4p8_25km,Taizhou,China,Eastern and South-Eastern Asia,Open vegetation,6,4.3366362132409115,6,8,5,False

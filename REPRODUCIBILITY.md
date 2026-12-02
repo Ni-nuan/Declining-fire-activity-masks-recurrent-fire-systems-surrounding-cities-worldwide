@@ -35,3 +35,35 @@ The environment file is a compatible package specification. The exact Python pac
 The `build_*`, `prepare_*` and `verify_*` files are source-level provenance for the frozen research workflow. Many stages enforce existing hash-bound checkpoints under `outputs/rebuild_v20260408/`. A few also hash historical baseline files and method notes. The public edition relocates references to the latter under `inputs/checkpoints/`. These input directories are ignored by Git. The complete checkpoint files, signed internal stage contracts, binaries and large geospatial caches are not distributed. Scripts that require them will stop until the matching inputs are present. This includes local fire-season eligibility, original matching scaffolding, per-event perimeter inputs, boundary adoption and PM timing. The checked-in `source_data/` tables are for result inspection and are not sufficient as replacement checkpoint inputs.
 
 Public packaging verified source hashes and table values, ran the 41 focused tests, and replayed the Fig. 1B and Fig. 2A–C panels. Original research verification produced the numerical checkpoints. End-to-end execution against the global archives, GRIB decoding in this environment, and exact assembly of the full figure plates remain untested in the public checkout. See the [display data manifest](source_data/manifest.csv) for the verified file-level scope.
+
+## Statistical replay from released inputs
+
+Run from the repository root with the analysis environment active:
+
+```sh
+python scripts/reproduce_checkpoint_inputs.py --output outputs/checkpoint_replay
+```
+
+The script verifies the SHA-256, size, row count and columns of the released inputs. It then recomputes the same-season leave-one-out peer medians, annual flags and MFAD from unit-level densities. It reruns the original calendar eligibility function from frozen tile candidates and overlaps and checks the 1,046 eligible units and the 321 eligible recurrent units. It also reruns the two-prior beta-binomial comparison in Table S3 from the original early and later counts, and the historical-versus-geometric portfolio evaluation in Table S9 from the released lists, budgets and later ADM2 extents. The absolute tolerance for floating-point values is `1e-10`, with exact agreement required for the classifications, counts and keys. This tolerance allows for CSV round trips and small floating-point differences in reductions. The replay writes tables and a JSON verification record to the requested directory.
+
+The frozen density panel, tile overlap areas and named administrative extents are intermediate scientific inputs. Event attribution, digitization and geometry processing occur upstream. The original stage readers, guards and hash checks retain their original contracts. The public entry point validates the released inputs and calls the relevant analysis functions without requiring internal approval receipts.
+
+## Verified reproduction levels
+
+| Level | Capability |
+| --- | --- |
+| 1 | Inspect the numerical data behind a figure or table. |
+| 2 | Redraw the figure from released display data. |
+| 3 | Recompute a scoped statistic from released analysis inputs and check it against frozen results. |
+| 4 | Rebuild analysis inputs and results from original public data. |
+
+| Module | Baseline | Verified now | Remaining dependency for wider replay |
+| --- | --- | --- | --- |
+| Fig. 1A–C and Fig. S1 | 1, with 2 for Fig. 1B | 3 for Fig. 1C classifications, MFAD and calendar eligibility. 2 for Fig. 1B | Atlas raw attribution, exact city-band geometries, WUI tiles and trend reconstruction |
+| Fig. 1D | 1 | 1, with independently checked pair and common-season indices | Historical full candidate pool, denominators, original paired event caches and C3S input |
+| Fig. 2, Figs. S2–S3 and Tables S2–S5 | 1, with 2 for Fig. 2A–C | 3 for Table S3, 2 for Fig. 2A–C, and 1 for the other displayed results | Full randomization, fold/design replay, held-out outcomes and raw VIIRS acquisition remain unverified |
+| Figs. 3 and S4–S5 and Tables S6–S7 | 1 | 1, with the 500 calendar scenarios, extended recurrent-unit index and grid thresholds available | FWI series and weights, crop record/weight joins, linked perimeters and spatial caches |
+| Fig. 4 and Tables S8–S9 | 1 | 3 for Table S9. 1 for Fig. 4 and Table S8 | Rebuild historical selections, point attribution and the precisely allocated perimeter comparison |
+| Fig. S6 and Tables S10–S11 | 1 | 1, with frozen daily-model design, receiver grids, monthly VIIRS identities and screened station dates available | Daily FRP and meteorology, CAMS and monitor concentrations, final common-day join, GRIB decoding and actual fitting |
+
+Level 4 remains unverified. See the [checkpoint registry](config/checkpoint_registry.csv) for each key dependency, its producing and consuming stages, the public projection where applicable, and the remaining retrieval or reconstruction step. Receipt files, private integrity targets and run approvals are held separately. Third-party data remain available through the provider routes in [DATA_SOURCES.md](DATA_SOURCES.md).

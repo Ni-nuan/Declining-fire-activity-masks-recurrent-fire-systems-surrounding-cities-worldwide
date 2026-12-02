@@ -1,0 +1,1049 @@
+city_id,zone,R,later_annual_years,group
+39,extended_25_50km,0,0,Other
+39,periurban_4p8_25km,0,0,Other
+40,extended_25_50km,9,4,Early recurrent
+40,periurban_4p8_25km,3,2,Other
+47,extended_25_50km,6,8,Early recurrent
+47,periurban_4p8_25km,4,6,Other
+50,extended_25_50km,1,0,Other
+50,periurban_4p8_25km,1,2,Other
+70,extended_25_50km,7,3,Early recurrent
+70,periurban_4p8_25km,0,1,Other
+109,extended_25_50km,5,1,Early recurrent
+109,periurban_4p8_25km,1,0,Other
+152,extended_25_50km,0,0,Other
+152,periurban_4p8_25km,0,0,Other
+153,extended_25_50km,0,0,Other
+153,periurban_4p8_25km,0,0,Other
+178,extended_25_50km,1,2,Other
+178,periurban_4p8_25km,1,0,Other
+212,extended_25_50km,3,4,Other
+212,periurban_4p8_25km,0,0,Other
+214,extended_25_50km,0,0,Other
+214,periurban_4p8_25km,1,1,Other
+217,extended_25_50km,10,10,Early recurrent
+217,periurban_4p8_25km,10,10,Early recurrent
+222,extended_25_50km,0,0,Other
+222,periurban_4p8_25km,0,0,Other
+231,extended_25_50km,2,3,Other
+231,periurban_4p8_25km,2,3,Other
+244,extended_25_50km,1,0,Other
+244,periurban_4p8_25km,0,0,Other
+258,extended_25_50km,0,0,Other
+258,periurban_4p8_25km,0,0,Other
+291,extended_25_50km,0,0,Other
+291,periurban_4p8_25km,0,0,Other
+295,extended_25_50km,1,0,Other
+295,periurban_4p8_25km,0,0,Other
+299,extended_25_50km,9,9,Early recurrent
+299,periurban_4p8_25km,10,9,Early recurrent
+312,extended_25_50km,3,9,Other
+312,periurban_4p8_25km,4,2,Other
+337,extended_25_50km,3,1,Other
+337,periurban_4p8_25km,0,0,Other
+348,extended_25_50km,4,3,Other
+348,periurban_4p8_25km,0,1,Other
+351,extended_25_50km,0,0,Other
+351,periurban_4p8_25km,0,0,Other
+358,extended_25_50km,3,2,Other
+358,periurban_4p8_25km,2,0,Other
+362,extended_25_50km,10,10,Early recurrent
+362,periurban_4p8_25km,10,9,Early recurrent
+363,extended_25_50km,0,0,Other
+363,periurban_4p8_25km,0,0,Other
+367,extended_25_50km,10,10,Early recurrent
+367,periurban_4p8_25km,6,6,Early recurrent
+391,extended_25_50km,10,10,Early recurrent
+391,periurban_4p8_25km,10,10,Early recurrent
+394,extended_25_50km,0,0,Other
+394,periurban_4p8_25km,1,2,Other
+395,extended_25_50km,10,4,Early recurrent
+395,periurban_4p8_25km,10,3,Early recurrent
+424,extended_25_50km,5,10,Early recurrent
+424,periurban_4p8_25km,2,4,Other
+427,extended_25_50km,10,10,Early recurrent
+427,periurban_4p8_25km,10,10,Early recurrent
+431,extended_25_50km,0,0,Other
+431,periurban_4p8_25km,0,0,Other
+456,extended_25_50km,2,1,Other
+456,periurban_4p8_25km,0,0,Other
+457,extended_25_50km,1,0,Other
+457,periurban_4p8_25km,0,0,Other
+458,extended_25_50km,0,0,Other
+458,periurban_4p8_25km,1,0,Other
+461,extended_25_50km,1,0,Other
+461,periurban_4p8_25km,0,0,Other
+475,extended_25_50km,0,0,Other
+475,periurban_4p8_25km,0,0,Other
+498,extended_25_50km,7,9,Early recurrent
+498,periurban_4p8_25km,5,7,Early recurrent
+507,extended_25_50km,3,1,Other
+507,periurban_4p8_25km,5,5,Early recurrent
+511,extended_25_50km,6,8,Early recurrent
+511,periurban_4p8_25km,10,10,Early recurrent
+548,extended_25_50km,0,0,Other
+548,periurban_4p8_25km,0,0,Other
+560,extended_25_50km,0,0,Other
+560,periurban_4p8_25km,0,0,Other
+564,extended_25_50km,2,2,Other
+564,periurban_4p8_25km,9,10,Early recurrent
+572,extended_25_50km,0,0,Other
+572,periurban_4p8_25km,0,0,Other
+573,extended_25_50km,8,8,Early recurrent
+573,periurban_4p8_25km,8,6,Early recurrent
+582,extended_25_50km,10,10,Early recurrent
+582,periurban_4p8_25km,10,10,Early recurrent
+586,extended_25_50km,10,8,Early recurrent
+586,periurban_4p8_25km,10,6,Early recurrent
+597,extended_25_50km,0,0,Other
+597,periurban_4p8_25km,0,0,Other
+632,extended_25_50km,0,0,Other
+632,periurban_4p8_25km,0,0,Other
+658,extended_25_50km,7,3,Early recurrent
+658,periurban_4p8_25km,4,4,Other
+666,extended_25_50km,1,2,Other
+666,periurban_4p8_25km,0,3,Other
+673,extended_25_50km,10,10,Early recurrent
+673,periurban_4p8_25km,9,10,Early recurrent
+693,extended_25_50km,0,0,Other
+693,periurban_4p8_25km,0,0,Other
+698,extended_25_50km,0,0,Other
+698,periurban_4p8_25km,1,1,Other
+724,extended_25_50km,3,3,Other
+724,periurban_4p8_25km,2,1,Other
+749,extended_25_50km,1,0,Other
+749,periurban_4p8_25km,0,0,Other
+761,extended_25_50km,0,0,Other
+761,periurban_4p8_25km,0,0,Other
+764,extended_25_50km,7,2,Early recurrent
+764,periurban_4p8_25km,8,4,Early recurrent
+792,extended_25_50km,7,9,Early recurrent
+792,periurban_4p8_25km,7,8,Early recurrent
+804,extended_25_50km,1,0,Other
+804,periurban_4p8_25km,1,1,Other
+820,extended_25_50km,10,9,Early recurrent
+820,periurban_4p8_25km,9,8,Early recurrent
+832,extended_25_50km,0,0,Other
+832,periurban_4p8_25km,0,0,Other
+854,extended_25_50km,5,4,Early recurrent
+854,periurban_4p8_25km,1,1,Other
+876,extended_25_50km,10,10,Early recurrent
+876,periurban_4p8_25km,6,8,Early recurrent
+906,extended_25_50km,0,1,Other
+906,periurban_4p8_25km,1,1,Other
+907,extended_25_50km,0,3,Other
+907,periurban_4p8_25km,0,0,Other
+916,extended_25_50km,2,9,Other
+916,periurban_4p8_25km,1,8,Other
+945,extended_25_50km,0,0,Other
+945,periurban_4p8_25km,0,1,Other
+964,extended_25_50km,1,0,Other
+964,periurban_4p8_25km,0,0,Other
+992,extended_25_50km,0,0,Other
+992,periurban_4p8_25km,0,0,Other
+1007,extended_25_50km,0,0,Other
+1007,periurban_4p8_25km,0,0,Other
+1027,extended_25_50km,0,1,Other
+1027,periurban_4p8_25km,0,0,Other
+1058,extended_25_50km,9,9,Early recurrent
+1058,periurban_4p8_25km,6,8,Early recurrent
+1063,extended_25_50km,0,0,Other
+1063,periurban_4p8_25km,0,0,Other
+1081,extended_25_50km,0,0,Other
+1081,periurban_4p8_25km,1,0,Other
+1082,extended_25_50km,3,1,Other
+1082,periurban_4p8_25km,5,5,Early recurrent
+1094,extended_25_50km,6,4,Early recurrent
+1094,periurban_4p8_25km,4,2,Other
+1112,extended_25_50km,0,0,Other
+1112,periurban_4p8_25km,0,0,Other
+1121,extended_25_50km,5,3,Early recurrent
+1121,periurban_4p8_25km,4,3,Other
+1142,extended_25_50km,0,0,Other
+1142,periurban_4p8_25km,0,0,Other
+1147,extended_25_50km,0,0,Other
+1147,periurban_4p8_25km,0,0,Other
+1158,extended_25_50km,2,6,Other
+1158,periurban_4p8_25km,8,6,Early recurrent
+1186,extended_25_50km,0,0,Other
+1186,periurban_4p8_25km,0,0,Other
+1236,extended_25_50km,0,0,Other
+1236,periurban_4p8_25km,0,0,Other
+1262,extended_25_50km,1,0,Other
+1262,periurban_4p8_25km,0,0,Other
+1268,extended_25_50km,1,3,Other
+1268,periurban_4p8_25km,0,0,Other
+1269,extended_25_50km,1,0,Other
+1269,periurban_4p8_25km,0,0,Other
+1284,extended_25_50km,3,4,Other
+1284,periurban_4p8_25km,0,0,Other
+1289,extended_25_50km,1,6,Other
+1289,periurban_4p8_25km,2,4,Other
+1290,extended_25_50km,0,1,Other
+1290,periurban_4p8_25km,0,0,Other
+1301,extended_25_50km,0,0,Other
+1301,periurban_4p8_25km,0,1,Other
+1365,extended_25_50km,8,10,Early recurrent
+1365,periurban_4p8_25km,10,10,Early recurrent
+1375,extended_25_50km,10,10,Early recurrent
+1375,periurban_4p8_25km,10,10,Early recurrent
+1377,extended_25_50km,1,1,Other
+1377,periurban_4p8_25km,1,0,Other
+1399,extended_25_50km,2,1,Other
+1399,periurban_4p8_25km,0,0,Other
+1419,extended_25_50km,10,10,Early recurrent
+1419,periurban_4p8_25km,10,10,Early recurrent
+1432,extended_25_50km,6,3,Early recurrent
+1432,periurban_4p8_25km,1,0,Other
+1461,extended_25_50km,2,2,Other
+1461,periurban_4p8_25km,0,2,Other
+1487,extended_25_50km,0,0,Other
+1487,periurban_4p8_25km,4,0,Other
+1498,extended_25_50km,3,1,Other
+1498,periurban_4p8_25km,1,1,Other
+1517,extended_25_50km,10,10,Early recurrent
+1517,periurban_4p8_25km,10,10,Early recurrent
+1521,extended_25_50km,3,2,Other
+1521,periurban_4p8_25km,1,1,Other
+1530,extended_25_50km,3,8,Other
+1530,periurban_4p8_25km,3,6,Other
+1531,extended_25_50km,0,0,Other
+1531,periurban_4p8_25km,0,0,Other
+1564,extended_25_50km,0,0,Other
+1564,periurban_4p8_25km,0,0,Other
+1588,extended_25_50km,3,4,Other
+1588,periurban_4p8_25km,0,0,Other
+1590,extended_25_50km,0,0,Other
+1590,periurban_4p8_25km,0,0,Other
+1619,extended_25_50km,0,0,Other
+1619,periurban_4p8_25km,0,1,Other
+1634,extended_25_50km,10,10,Early recurrent
+1634,periurban_4p8_25km,8,4,Early recurrent
+1646,extended_25_50km,0,1,Other
+1646,periurban_4p8_25km,0,0,Other
+1648,extended_25_50km,4,1,Other
+1648,periurban_4p8_25km,0,1,Other
+1667,extended_25_50km,8,4,Early recurrent
+1667,periurban_4p8_25km,8,4,Early recurrent
+1693,extended_25_50km,0,0,Other
+1693,periurban_4p8_25km,0,0,Other
+1711,extended_25_50km,0,0,Other
+1711,periurban_4p8_25km,0,0,Other
+1717,extended_25_50km,0,0,Other
+1717,periurban_4p8_25km,0,0,Other
+1741,extended_25_50km,10,10,Early recurrent
+1741,periurban_4p8_25km,1,8,Other
+1744,extended_25_50km,0,0,Other
+1744,periurban_4p8_25km,0,0,Other
+1747,extended_25_50km,4,3,Other
+1747,periurban_4p8_25km,1,1,Other
+1763,extended_25_50km,0,0,Other
+1763,periurban_4p8_25km,0,0,Other
+1799,extended_25_50km,7,5,Early recurrent
+1799,periurban_4p8_25km,2,6,Other
+1822,extended_25_50km,10,10,Early recurrent
+1822,periurban_4p8_25km,1,3,Other
+1853,extended_25_50km,0,0,Other
+1853,periurban_4p8_25km,0,0,Other
+1876,extended_25_50km,10,10,Early recurrent
+1876,periurban_4p8_25km,10,10,Early recurrent
+1900,extended_25_50km,0,0,Other
+1900,periurban_4p8_25km,0,0,Other
+1919,extended_25_50km,0,0,Other
+1919,periurban_4p8_25km,0,0,Other
+1985,extended_25_50km,5,7,Early recurrent
+1985,periurban_4p8_25km,1,0,Other
+1991,extended_25_50km,0,0,Other
+1991,periurban_4p8_25km,0,0,Other
+1999,extended_25_50km,2,2,Other
+1999,periurban_4p8_25km,1,0,Other
+2005,extended_25_50km,10,10,Early recurrent
+2005,periurban_4p8_25km,10,10,Early recurrent
+2007,extended_25_50km,8,8,Early recurrent
+2007,periurban_4p8_25km,9,5,Early recurrent
+2047,extended_25_50km,7,6,Early recurrent
+2047,periurban_4p8_25km,4,1,Other
+2089,extended_25_50km,10,10,Early recurrent
+2089,periurban_4p8_25km,10,10,Early recurrent
+2102,extended_25_50km,0,0,Other
+2102,periurban_4p8_25km,0,0,Other
+2125,extended_25_50km,10,9,Early recurrent
+2125,periurban_4p8_25km,8,9,Early recurrent
+2171,extended_25_50km,0,0,Other
+2171,periurban_4p8_25km,0,0,Other
+2221,extended_25_50km,0,0,Other
+2221,periurban_4p8_25km,0,0,Other
+2241,extended_25_50km,0,0,Other
+2241,periurban_4p8_25km,0,1,Other
+2264,extended_25_50km,1,0,Other
+2264,periurban_4p8_25km,0,0,Other
+2276,extended_25_50km,1,3,Other
+2276,periurban_4p8_25km,0,1,Other
+2289,extended_25_50km,4,3,Other
+2289,periurban_4p8_25km,0,0,Other
+2306,extended_25_50km,9,5,Early recurrent
+2306,periurban_4p8_25km,6,1,Early recurrent
+2315,extended_25_50km,10,10,Early recurrent
+2315,periurban_4p8_25km,10,10,Early recurrent
+2323,extended_25_50km,10,10,Early recurrent
+2323,periurban_4p8_25km,7,8,Early recurrent
+2324,extended_25_50km,7,4,Early recurrent
+2324,periurban_4p8_25km,8,7,Early recurrent
+2334,extended_25_50km,0,2,Other
+2334,periurban_4p8_25km,0,2,Other
+2335,extended_25_50km,2,1,Other
+2335,periurban_4p8_25km,4,3,Other
+2359,extended_25_50km,10,10,Early recurrent
+2359,periurban_4p8_25km,8,7,Early recurrent
+2448,extended_25_50km,3,8,Other
+2448,periurban_4p8_25km,2,9,Other
+2457,extended_25_50km,0,0,Other
+2457,periurban_4p8_25km,0,0,Other
+2471,extended_25_50km,10,7,Early recurrent
+2471,periurban_4p8_25km,6,5,Early recurrent
+2544,extended_25_50km,1,2,Other
+2544,periurban_4p8_25km,1,1,Other
+2576,extended_25_50km,5,5,Early recurrent
+2576,periurban_4p8_25km,5,3,Early recurrent
+2597,extended_25_50km,10,10,Early recurrent
+2597,periurban_4p8_25km,10,10,Early recurrent
+2637,extended_25_50km,0,0,Other
+2637,periurban_4p8_25km,0,0,Other
+2659,extended_25_50km,0,1,Other
+2659,periurban_4p8_25km,0,0,Other
+2667,extended_25_50km,0,1,Other
+2667,periurban_4p8_25km,0,0,Other
+2676,extended_25_50km,0,0,Other
+2676,periurban_4p8_25km,0,0,Other
+2734,extended_25_50km,5,2,Early recurrent
+2734,periurban_4p8_25km,8,4,Early recurrent
+2747,extended_25_50km,0,0,Other
+2747,periurban_4p8_25km,0,1,Other
+2839,extended_25_50km,7,9,Early recurrent
+2839,periurban_4p8_25km,6,10,Early recurrent
+2847,extended_25_50km,7,7,Early recurrent
+2847,periurban_4p8_25km,8,2,Early recurrent
+2869,extended_25_50km,0,0,Other
+2869,periurban_4p8_25km,0,0,Other
+2878,extended_25_50km,0,2,Other
+2878,periurban_4p8_25km,2,2,Other
+2880,extended_25_50km,7,3,Early recurrent
+2880,periurban_4p8_25km,5,7,Early recurrent
+2902,extended_25_50km,0,0,Other
+2902,periurban_4p8_25km,0,0,Other
+2907,extended_25_50km,7,5,Early recurrent
+2907,periurban_4p8_25km,5,6,Early recurrent
+2920,extended_25_50km,0,0,Other
+2920,periurban_4p8_25km,0,0,Other
+2921,extended_25_50km,0,0,Other
+2921,periurban_4p8_25km,0,0,Other
+2967,extended_25_50km,0,0,Other
+2967,periurban_4p8_25km,0,0,Other
+2979,extended_25_50km,2,3,Other
+2979,periurban_4p8_25km,0,1,Other
+2996,extended_25_50km,0,0,Other
+2996,periurban_4p8_25km,0,0,Other
+3026,extended_25_50km,0,0,Other
+3026,periurban_4p8_25km,0,0,Other
+3096,extended_25_50km,0,0,Other
+3096,periurban_4p8_25km,0,0,Other
+3105,extended_25_50km,10,10,Early recurrent
+3105,periurban_4p8_25km,10,10,Early recurrent
+3109,extended_25_50km,10,10,Early recurrent
+3109,periurban_4p8_25km,8,9,Early recurrent
+3130,extended_25_50km,0,0,Other
+3130,periurban_4p8_25km,0,0,Other
+3175,extended_25_50km,0,0,Other
+3175,periurban_4p8_25km,4,1,Other
+3306,extended_25_50km,10,10,Early recurrent
+3306,periurban_4p8_25km,10,10,Early recurrent
+3307,extended_25_50km,4,8,Other
+3307,periurban_4p8_25km,3,0,Other
+3338,extended_25_50km,5,2,Early recurrent
+3338,periurban_4p8_25km,0,3,Other
+3340,extended_25_50km,0,0,Other
+3340,periurban_4p8_25km,1,0,Other
+3371,extended_25_50km,9,9,Early recurrent
+3371,periurban_4p8_25km,8,10,Early recurrent
+3397,extended_25_50km,9,7,Early recurrent
+3397,periurban_4p8_25km,6,7,Early recurrent
+3440,extended_25_50km,0,0,Other
+3440,periurban_4p8_25km,0,0,Other
+3468,extended_25_50km,0,3,Other
+3468,periurban_4p8_25km,0,0,Other
+3509,extended_25_50km,10,10,Early recurrent
+3509,periurban_4p8_25km,10,10,Early recurrent
+3512,extended_25_50km,10,9,Early recurrent
+3512,periurban_4p8_25km,10,10,Early recurrent
+3547,extended_25_50km,7,3,Early recurrent
+3547,periurban_4p8_25km,7,3,Early recurrent
+3562,extended_25_50km,10,10,Early recurrent
+3562,periurban_4p8_25km,10,10,Early recurrent
+3570,extended_25_50km,6,3,Early recurrent
+3570,periurban_4p8_25km,10,7,Early recurrent
+3576,extended_25_50km,0,0,Other
+3576,periurban_4p8_25km,0,1,Other
+3586,extended_25_50km,10,8,Early recurrent
+3586,periurban_4p8_25km,5,3,Early recurrent
+3673,extended_25_50km,1,0,Other
+3673,periurban_4p8_25km,0,0,Other
+3700,extended_25_50km,0,0,Other
+3700,periurban_4p8_25km,0,0,Other
+3712,extended_25_50km,0,0,Other
+3712,periurban_4p8_25km,1,0,Other
+3739,extended_25_50km,1,3,Other
+3739,periurban_4p8_25km,0,1,Other
+3780,extended_25_50km,0,0,Other
+3780,periurban_4p8_25km,0,0,Other
+3809,extended_25_50km,9,9,Early recurrent
+3809,periurban_4p8_25km,8,8,Early recurrent
+3811,extended_25_50km,10,10,Early recurrent
+3811,periurban_4p8_25km,9,8,Early recurrent
+3823,extended_25_50km,1,0,Other
+3823,periurban_4p8_25km,3,1,Other
+3837,extended_25_50km,5,9,Early recurrent
+3837,periurban_4p8_25km,2,5,Other
+3860,extended_25_50km,5,6,Early recurrent
+3860,periurban_4p8_25km,6,1,Early recurrent
+3881,extended_25_50km,2,0,Other
+3881,periurban_4p8_25km,0,0,Other
+3886,extended_25_50km,1,3,Other
+3886,periurban_4p8_25km,0,0,Other
+3888,extended_25_50km,0,0,Other
+3888,periurban_4p8_25km,0,0,Other
+3920,extended_25_50km,0,0,Other
+3920,periurban_4p8_25km,0,0,Other
+3938,extended_25_50km,0,0,Other
+3938,periurban_4p8_25km,0,1,Other
+3943,extended_25_50km,10,9,Early recurrent
+3943,periurban_4p8_25km,10,9,Early recurrent
+3968,extended_25_50km,0,1,Other
+3968,periurban_4p8_25km,0,0,Other
+3978,extended_25_50km,0,0,Other
+3978,periurban_4p8_25km,0,0,Other
+3993,extended_25_50km,0,0,Other
+3993,periurban_4p8_25km,0,0,Other
+4034,extended_25_50km,7,8,Early recurrent
+4034,periurban_4p8_25km,10,9,Early recurrent
+4092,extended_25_50km,10,9,Early recurrent
+4092,periurban_4p8_25km,8,7,Early recurrent
+4118,extended_25_50km,0,0,Other
+4118,periurban_4p8_25km,0,0,Other
+4155,extended_25_50km,0,4,Other
+4155,periurban_4p8_25km,0,2,Other
+4183,extended_25_50km,5,1,Early recurrent
+4183,periurban_4p8_25km,3,0,Other
+4184,extended_25_50km,0,0,Other
+4184,periurban_4p8_25km,0,0,Other
+4230,extended_25_50km,10,6,Early recurrent
+4230,periurban_4p8_25km,10,8,Early recurrent
+4277,extended_25_50km,2,6,Other
+4277,periurban_4p8_25km,6,1,Early recurrent
+4305,extended_25_50km,10,7,Early recurrent
+4305,periurban_4p8_25km,0,3,Other
+4316,extended_25_50km,10,10,Early recurrent
+4316,periurban_4p8_25km,10,10,Early recurrent
+4332,extended_25_50km,0,2,Other
+4332,periurban_4p8_25km,0,0,Other
+4356,extended_25_50km,0,0,Other
+4356,periurban_4p8_25km,0,0,Other
+4399,extended_25_50km,0,0,Other
+4399,periurban_4p8_25km,0,0,Other
+4407,extended_25_50km,0,0,Other
+4407,periurban_4p8_25km,1,0,Other
+4416,extended_25_50km,4,1,Other
+4416,periurban_4p8_25km,1,0,Other
+4443,extended_25_50km,7,3,Early recurrent
+4443,periurban_4p8_25km,1,2,Other
+4478,extended_25_50km,9,4,Early recurrent
+4478,periurban_4p8_25km,2,0,Other
+4490,extended_25_50km,3,2,Other
+4490,periurban_4p8_25km,2,2,Other
+4512,extended_25_50km,0,0,Other
+4512,periurban_4p8_25km,0,0,Other
+4522,extended_25_50km,2,3,Other
+4522,periurban_4p8_25km,2,2,Other
+4529,extended_25_50km,0,1,Other
+4529,periurban_4p8_25km,0,0,Other
+4538,extended_25_50km,10,10,Early recurrent
+4538,periurban_4p8_25km,10,10,Early recurrent
+4593,extended_25_50km,10,9,Early recurrent
+4593,periurban_4p8_25km,0,0,Other
+4605,extended_25_50km,1,4,Other
+4605,periurban_4p8_25km,0,0,Other
+4625,extended_25_50km,2,0,Other
+4625,periurban_4p8_25km,1,1,Other
+4644,extended_25_50km,2,2,Other
+4644,periurban_4p8_25km,4,3,Other
+4655,extended_25_50km,0,1,Other
+4655,periurban_4p8_25km,0,4,Other
+4694,extended_25_50km,1,2,Other
+4694,periurban_4p8_25km,0,2,Other
+4699,extended_25_50km,8,6,Early recurrent
+4699,periurban_4p8_25km,4,5,Other
+4736,extended_25_50km,2,4,Other
+4736,periurban_4p8_25km,5,5,Early recurrent
+4768,extended_25_50km,10,10,Early recurrent
+4768,periurban_4p8_25km,10,10,Early recurrent
+4773,extended_25_50km,0,0,Other
+4773,periurban_4p8_25km,0,1,Other
+4787,extended_25_50km,3,1,Other
+4787,periurban_4p8_25km,3,0,Other
+4822,extended_25_50km,4,1,Other
+4822,periurban_4p8_25km,2,1,Other
+4865,extended_25_50km,0,0,Other
+4865,periurban_4p8_25km,0,0,Other
+4921,extended_25_50km,3,0,Other
+4921,periurban_4p8_25km,4,0,Other
+4941,extended_25_50km,3,4,Other
+4941,periurban_4p8_25km,1,5,Other
+4945,extended_25_50km,9,9,Early recurrent
+4945,periurban_4p8_25km,7,8,Early recurrent
+4952,extended_25_50km,9,8,Early recurrent
+4952,periurban_4p8_25km,7,3,Early recurrent
+4968,extended_25_50km,8,5,Early recurrent
+4968,periurban_4p8_25km,9,7,Early recurrent
+4987,extended_25_50km,10,10,Early recurrent
+4987,periurban_4p8_25km,10,10,Early recurrent
+4992,extended_25_50km,4,6,Other
+4992,periurban_4p8_25km,0,2,Other
+5029,extended_25_50km,10,10,Early recurrent
+5029,periurban_4p8_25km,9,10,Early recurrent
+5065,extended_25_50km,0,1,Other
+5065,periurban_4p8_25km,0,0,Other
+5071,extended_25_50km,1,0,Other
+5071,periurban_4p8_25km,0,1,Other
+5077,extended_25_50km,6,4,Early recurrent
+5077,periurban_4p8_25km,3,2,Other
+5098,extended_25_50km,1,2,Other
+5098,periurban_4p8_25km,0,0,Other
+5157,extended_25_50km,0,0,Other
+5157,periurban_4p8_25km,0,0,Other
+5167,extended_25_50km,9,6,Early recurrent
+5167,periurban_4p8_25km,10,6,Early recurrent
+5174,extended_25_50km,0,2,Other
+5174,periurban_4p8_25km,6,7,Early recurrent
+5181,extended_25_50km,4,2,Other
+5181,periurban_4p8_25km,0,0,Other
+5201,extended_25_50km,10,10,Early recurrent
+5201,periurban_4p8_25km,9,10,Early recurrent
+5213,extended_25_50km,0,0,Other
+5213,periurban_4p8_25km,0,0,Other
+5215,extended_25_50km,0,0,Other
+5215,periurban_4p8_25km,0,1,Other
+5236,extended_25_50km,0,4,Other
+5236,periurban_4p8_25km,3,10,Other
+5239,extended_25_50km,10,10,Early recurrent
+5239,periurban_4p8_25km,10,10,Early recurrent
+5243,extended_25_50km,5,7,Early recurrent
+5243,periurban_4p8_25km,5,6,Early recurrent
+5249,extended_25_50km,0,0,Other
+5249,periurban_4p8_25km,0,0,Other
+5294,extended_25_50km,3,9,Other
+5294,periurban_4p8_25km,2,6,Other
+5314,extended_25_50km,3,4,Other
+5314,periurban_4p8_25km,1,0,Other
+5315,extended_25_50km,0,0,Other
+5315,periurban_4p8_25km,0,0,Other
+5377,extended_25_50km,3,4,Other
+5377,periurban_4p8_25km,5,1,Early recurrent
+5402,extended_25_50km,7,9,Early recurrent
+5402,periurban_4p8_25km,5,7,Early recurrent
+5472,extended_25_50km,1,0,Other
+5472,periurban_4p8_25km,0,0,Other
+5483,extended_25_50km,0,0,Other
+5483,periurban_4p8_25km,0,0,Other
+5500,extended_25_50km,0,0,Other
+5500,periurban_4p8_25km,0,0,Other
+5657,extended_25_50km,10,10,Early recurrent
+5657,periurban_4p8_25km,10,10,Early recurrent
+5678,extended_25_50km,9,7,Early recurrent
+5678,periurban_4p8_25km,8,6,Early recurrent
+5720,extended_25_50km,0,1,Other
+5720,periurban_4p8_25km,2,1,Other
+5748,extended_25_50km,5,4,Early recurrent
+5748,periurban_4p8_25km,0,0,Other
+5794,extended_25_50km,0,2,Other
+5794,periurban_4p8_25km,2,1,Other
+5816,extended_25_50km,0,0,Other
+5816,periurban_4p8_25km,0,0,Other
+5830,extended_25_50km,1,0,Other
+5830,periurban_4p8_25km,1,1,Other
+5847,extended_25_50km,4,10,Other
+5847,periurban_4p8_25km,4,10,Other
+5853,extended_25_50km,6,6,Early recurrent
+5853,periurban_4p8_25km,3,4,Other
+5855,extended_25_50km,10,10,Early recurrent
+5855,periurban_4p8_25km,10,10,Early recurrent
+5862,extended_25_50km,0,0,Other
+5862,periurban_4p8_25km,0,0,Other
+5872,extended_25_50km,1,2,Other
+5872,periurban_4p8_25km,0,0,Other
+5901,extended_25_50km,4,1,Other
+5901,periurban_4p8_25km,5,1,Early recurrent
+5906,extended_25_50km,0,0,Other
+5906,periurban_4p8_25km,3,0,Other
+5918,extended_25_50km,10,8,Early recurrent
+5918,periurban_4p8_25km,7,6,Early recurrent
+5929,extended_25_50km,0,0,Other
+5929,periurban_4p8_25km,0,1,Other
+5932,extended_25_50km,3,4,Other
+5932,periurban_4p8_25km,0,0,Other
+5935,extended_25_50km,3,8,Other
+5935,periurban_4p8_25km,8,10,Early recurrent
+5951,extended_25_50km,3,5,Other
+5951,periurban_4p8_25km,4,3,Other
+5971,extended_25_50km,0,0,Other
+5971,periurban_4p8_25km,1,0,Other
+5985,extended_25_50km,4,6,Other
+5985,periurban_4p8_25km,0,0,Other
+6000,extended_25_50km,0,0,Other
+6000,periurban_4p8_25km,0,0,Other
+6009,extended_25_50km,5,8,Early recurrent
+6009,periurban_4p8_25km,4,4,Other
+6090,extended_25_50km,5,4,Early recurrent
+6090,periurban_4p8_25km,0,0,Other
+6131,extended_25_50km,2,2,Other
+6131,periurban_4p8_25km,1,1,Other
+6143,extended_25_50km,4,7,Other
+6143,periurban_4p8_25km,7,8,Early recurrent
+6167,extended_25_50km,9,8,Early recurrent
+6167,periurban_4p8_25km,2,2,Other
+6173,extended_25_50km,9,10,Early recurrent
+6173,periurban_4p8_25km,2,3,Other
+6181,extended_25_50km,3,0,Other
+6181,periurban_4p8_25km,6,2,Early recurrent
+6229,extended_25_50km,10,10,Early recurrent
+6229,periurban_4p8_25km,10,10,Early recurrent
+6297,extended_25_50km,0,0,Other
+6297,periurban_4p8_25km,0,0,Other
+6321,extended_25_50km,10,10,Early recurrent
+6321,periurban_4p8_25km,10,10,Early recurrent
+6350,extended_25_50km,2,0,Other
+6350,periurban_4p8_25km,0,0,Other
+6378,extended_25_50km,0,0,Other
+6378,periurban_4p8_25km,0,0,Other
+6397,extended_25_50km,1,1,Other
+6397,periurban_4p8_25km,1,2,Other
+6474,extended_25_50km,9,9,Early recurrent
+6474,periurban_4p8_25km,10,6,Early recurrent
+6485,extended_25_50km,0,0,Other
+6485,periurban_4p8_25km,2,0,Other
+6515,extended_25_50km,0,1,Other
+6515,periurban_4p8_25km,0,0,Other
+6525,extended_25_50km,5,2,Early recurrent
+6525,periurban_4p8_25km,0,0,Other
+6635,extended_25_50km,0,0,Other
+6635,periurban_4p8_25km,0,0,Other
+6663,extended_25_50km,1,0,Other
+6663,periurban_4p8_25km,5,0,Early recurrent
+6766,extended_25_50km,3,6,Other
+6766,periurban_4p8_25km,5,5,Early recurrent
+6776,extended_25_50km,0,0,Other
+6776,periurban_4p8_25km,0,0,Other
+6785,extended_25_50km,5,3,Early recurrent
+6785,periurban_4p8_25km,2,0,Other
+6845,extended_25_50km,3,3,Other
+6845,periurban_4p8_25km,1,1,Other
+6897,extended_25_50km,0,0,Other
+6897,periurban_4p8_25km,0,0,Other
+6912,extended_25_50km,10,10,Early recurrent
+6912,periurban_4p8_25km,0,1,Other
+6913,extended_25_50km,2,5,Other
+6913,periurban_4p8_25km,0,0,Other
+6958,extended_25_50km,1,0,Other
+6958,periurban_4p8_25km,4,3,Other
+7021,extended_25_50km,2,3,Other
+7021,periurban_4p8_25km,4,0,Other
+7054,extended_25_50km,0,0,Other
+7054,periurban_4p8_25km,2,2,Other
+7057,extended_25_50km,7,5,Early recurrent
+7057,periurban_4p8_25km,5,3,Early recurrent
+7078,extended_25_50km,10,10,Early recurrent
+7078,periurban_4p8_25km,10,10,Early recurrent
+7085,extended_25_50km,1,1,Other
+7085,periurban_4p8_25km,0,0,Other
+7092,extended_25_50km,10,10,Early recurrent
+7092,periurban_4p8_25km,7,9,Early recurrent
+7093,extended_25_50km,0,0,Other
+7093,periurban_4p8_25km,0,0,Other
+7131,extended_25_50km,5,9,Early recurrent
+7131,periurban_4p8_25km,0,2,Other
+7151,extended_25_50km,10,10,Early recurrent
+7151,periurban_4p8_25km,10,10,Early recurrent
+7168,extended_25_50km,10,10,Early recurrent
+7168,periurban_4p8_25km,10,10,Early recurrent
+7178,extended_25_50km,0,5,Other
+7178,periurban_4p8_25km,0,0,Other
+7181,extended_25_50km,0,0,Other
+7181,periurban_4p8_25km,0,0,Other
+7209,extended_25_50km,0,0,Other
+7209,periurban_4p8_25km,0,1,Other
+7222,extended_25_50km,0,0,Other
+7222,periurban_4p8_25km,0,0,Other
+7243,extended_25_50km,10,10,Early recurrent
+7243,periurban_4p8_25km,10,10,Early recurrent
+7277,extended_25_50km,3,1,Other
+7277,periurban_4p8_25km,0,2,Other
+7358,extended_25_50km,10,10,Early recurrent
+7358,periurban_4p8_25km,10,9,Early recurrent
+7365,extended_25_50km,5,3,Early recurrent
+7365,periurban_4p8_25km,0,0,Other
+7425,extended_25_50km,0,0,Other
+7425,periurban_4p8_25km,0,0,Other
+7426,extended_25_50km,2,6,Other
+7426,periurban_4p8_25km,0,1,Other
+7428,extended_25_50km,3,7,Other
+7428,periurban_4p8_25km,0,1,Other
+7439,extended_25_50km,10,8,Early recurrent
+7439,periurban_4p8_25km,2,0,Other
+7440,extended_25_50km,0,6,Other
+7440,periurban_4p8_25km,0,1,Other
+7459,extended_25_50km,8,5,Early recurrent
+7459,periurban_4p8_25km,2,4,Other
+7468,extended_25_50km,0,0,Other
+7468,periurban_4p8_25km,5,5,Early recurrent
+7471,extended_25_50km,8,6,Early recurrent
+7471,periurban_4p8_25km,8,7,Early recurrent
+7516,extended_25_50km,10,10,Early recurrent
+7516,periurban_4p8_25km,10,10,Early recurrent
+7532,extended_25_50km,0,1,Other
+7532,periurban_4p8_25km,0,1,Other
+7543,extended_25_50km,0,1,Other
+7543,periurban_4p8_25km,0,1,Other
+7563,extended_25_50km,5,7,Early recurrent
+7563,periurban_4p8_25km,2,0,Other
+7599,extended_25_50km,2,4,Other
+7599,periurban_4p8_25km,1,2,Other
+7676,extended_25_50km,4,7,Other
+7676,periurban_4p8_25km,4,5,Other
+7687,extended_25_50km,0,0,Other
+7687,periurban_4p8_25km,0,0,Other
+7716,extended_25_50km,10,10,Early recurrent
+7716,periurban_4p8_25km,10,10,Early recurrent
+7738,extended_25_50km,10,10,Early recurrent
+7738,periurban_4p8_25km,10,10,Early recurrent
+7739,extended_25_50km,3,4,Other
+7739,periurban_4p8_25km,4,8,Other
+7783,extended_25_50km,0,1,Other
+7783,periurban_4p8_25km,0,0,Other
+7784,extended_25_50km,1,0,Other
+7784,periurban_4p8_25km,0,0,Other
+7794,extended_25_50km,10,10,Early recurrent
+7794,periurban_4p8_25km,10,10,Early recurrent
+7799,extended_25_50km,3,3,Other
+7799,periurban_4p8_25km,2,5,Other
+7829,extended_25_50km,10,10,Early recurrent
+7829,periurban_4p8_25km,10,10,Early recurrent
+7867,extended_25_50km,5,6,Early recurrent
+7867,periurban_4p8_25km,0,0,Other
+7890,extended_25_50km,0,1,Other
+7890,periurban_4p8_25km,0,0,Other
+7910,extended_25_50km,0,0,Other
+7910,periurban_4p8_25km,1,0,Other
+7943,extended_25_50km,0,0,Other
+7943,periurban_4p8_25km,0,0,Other
+7958,extended_25_50km,3,2,Other
+7958,periurban_4p8_25km,2,1,Other
+7959,extended_25_50km,0,0,Other
+7959,periurban_4p8_25km,0,0,Other
+7961,extended_25_50km,0,1,Other
+7961,periurban_4p8_25km,0,0,Other
+7963,extended_25_50km,10,10,Early recurrent
+7963,periurban_4p8_25km,10,10,Early recurrent
+7991,extended_25_50km,10,9,Early recurrent
+7991,periurban_4p8_25km,5,1,Early recurrent
+8006,extended_25_50km,6,0,Early recurrent
+8006,periurban_4p8_25km,6,0,Early recurrent
+8012,extended_25_50km,1,0,Other
+8012,periurban_4p8_25km,0,0,Other
+8013,extended_25_50km,4,3,Other
+8013,periurban_4p8_25km,0,2,Other
+8029,extended_25_50km,3,2,Other
+8029,periurban_4p8_25km,0,1,Other
+8035,extended_25_50km,0,3,Other
+8035,periurban_4p8_25km,2,0,Other
+8099,extended_25_50km,0,0,Other
+8099,periurban_4p8_25km,0,0,Other
+8100,extended_25_50km,0,1,Other
+8100,periurban_4p8_25km,0,1,Other
+8120,extended_25_50km,7,8,Early recurrent
+8120,periurban_4p8_25km,8,8,Early recurrent
+8125,extended_25_50km,0,0,Other
+8125,periurban_4p8_25km,0,0,Other
+8154,extended_25_50km,6,1,Early recurrent
+8154,periurban_4p8_25km,4,2,Other
+8234,extended_25_50km,7,10,Early recurrent
+8234,periurban_4p8_25km,8,10,Early recurrent
+8238,extended_25_50km,3,0,Other
+8238,periurban_4p8_25km,0,0,Other
+8255,extended_25_50km,0,0,Other
+8255,periurban_4p8_25km,0,0,Other
+8258,extended_25_50km,2,4,Other
+8258,periurban_4p8_25km,4,5,Other
+8305,extended_25_50km,10,7,Early recurrent
+8305,periurban_4p8_25km,8,2,Early recurrent
+8326,extended_25_50km,3,6,Other
+8326,periurban_4p8_25km,3,2,Other
+8353,extended_25_50km,10,10,Early recurrent
+8353,periurban_4p8_25km,10,10,Early recurrent
+8363,extended_25_50km,9,4,Early recurrent
+8363,periurban_4p8_25km,7,8,Early recurrent
+8388,extended_25_50km,9,10,Early recurrent
+8388,periurban_4p8_25km,10,10,Early recurrent
+8403,extended_25_50km,10,10,Early recurrent
+8403,periurban_4p8_25km,10,10,Early recurrent
+8557,extended_25_50km,1,1,Other
+8557,periurban_4p8_25km,1,1,Other
+8564,extended_25_50km,9,10,Early recurrent
+8564,periurban_4p8_25km,0,8,Other
+8565,extended_25_50km,8,10,Early recurrent
+8565,periurban_4p8_25km,7,10,Early recurrent
+8584,extended_25_50km,2,1,Other
+8584,periurban_4p8_25km,2,1,Other
+8626,extended_25_50km,10,10,Early recurrent
+8626,periurban_4p8_25km,2,0,Other
+8660,extended_25_50km,1,0,Other
+8660,periurban_4p8_25km,0,0,Other
+8666,extended_25_50km,10,10,Early recurrent
+8666,periurban_4p8_25km,2,3,Other
+8672,extended_25_50km,0,0,Other
+8672,periurban_4p8_25km,0,0,Other
+8745,extended_25_50km,2,2,Other
+8745,periurban_4p8_25km,1,0,Other
+8789,extended_25_50km,3,4,Other
+8789,periurban_4p8_25km,5,3,Early recurrent
+8806,extended_25_50km,3,9,Other
+8806,periurban_4p8_25km,2,9,Other
+8860,extended_25_50km,10,10,Early recurrent
+8860,periurban_4p8_25km,1,1,Other
+8886,extended_25_50km,9,10,Early recurrent
+8886,periurban_4p8_25km,8,10,Early recurrent
+8945,extended_25_50km,0,1,Other
+8945,periurban_4p8_25km,0,0,Other
+8954,extended_25_50km,0,0,Other
+8954,periurban_4p8_25km,0,0,Other
+9019,extended_25_50km,6,2,Early recurrent
+9019,periurban_4p8_25km,3,1,Other
+9025,extended_25_50km,6,5,Early recurrent
+9025,periurban_4p8_25km,5,1,Early recurrent
+9029,extended_25_50km,0,1,Other
+9029,periurban_4p8_25km,0,0,Other
+9107,extended_25_50km,9,8,Early recurrent
+9107,periurban_4p8_25km,6,3,Early recurrent
+9127,extended_25_50km,3,7,Other
+9127,periurban_4p8_25km,4,3,Other
+9191,extended_25_50km,8,7,Early recurrent
+9191,periurban_4p8_25km,7,5,Early recurrent
+9229,extended_25_50km,3,6,Other
+9229,periurban_4p8_25km,2,8,Other
+9230,extended_25_50km,1,2,Other
+9230,periurban_4p8_25km,1,0,Other
+9244,extended_25_50km,0,0,Other
+9244,periurban_4p8_25km,0,0,Other
+9251,extended_25_50km,2,6,Other
+9251,periurban_4p8_25km,8,4,Early recurrent
+9277,extended_25_50km,8,5,Early recurrent
+9277,periurban_4p8_25km,4,3,Other
+9298,extended_25_50km,3,0,Other
+9298,periurban_4p8_25km,0,0,Other
+9329,extended_25_50km,7,1,Early recurrent
+9329,periurban_4p8_25km,9,3,Early recurrent
+9346,extended_25_50km,0,0,Other
+9346,periurban_4p8_25km,0,1,Other
+9352,extended_25_50km,2,1,Other
+9352,periurban_4p8_25km,2,1,Other
+9386,extended_25_50km,2,0,Other
+9386,periurban_4p8_25km,2,1,Other
+9390,extended_25_50km,2,0,Other
+9390,periurban_4p8_25km,0,0,Other
+9410,extended_25_50km,8,4,Early recurrent
+9410,periurban_4p8_25km,4,6,Other
+9429,extended_25_50km,9,7,Early recurrent
+9429,periurban_4p8_25km,7,3,Early recurrent
+9431,extended_25_50km,5,7,Early recurrent
+9431,periurban_4p8_25km,7,3,Early recurrent
+9445,extended_25_50km,3,10,Other
+9445,periurban_4p8_25km,5,10,Early recurrent
+9464,extended_25_50km,3,2,Other
+9464,periurban_4p8_25km,0,0,Other
+9466,extended_25_50km,5,6,Early recurrent
+9466,periurban_4p8_25km,5,10,Early recurrent
+9495,extended_25_50km,0,0,Other
+9495,periurban_4p8_25km,0,0,Other
+9510,extended_25_50km,2,2,Other
+9510,periurban_4p8_25km,1,0,Other
+9524,extended_25_50km,0,0,Other
+9524,periurban_4p8_25km,0,0,Other
+9558,extended_25_50km,1,0,Other
+9558,periurban_4p8_25km,0,0,Other
+9571,extended_25_50km,10,7,Early recurrent
+9571,periurban_4p8_25km,8,5,Early recurrent
+9603,extended_25_50km,8,9,Early recurrent
+9603,periurban_4p8_25km,2,7,Other
+9612,extended_25_50km,0,1,Other
+9612,periurban_4p8_25km,0,0,Other
+9620,extended_25_50km,0,0,Other
+9620,periurban_4p8_25km,0,0,Other
+9637,extended_25_50km,0,9,Other
+9637,periurban_4p8_25km,0,9,Other
+9676,extended_25_50km,0,0,Other
+9676,periurban_4p8_25km,1,3,Other
+9714,extended_25_50km,0,1,Other
+9714,periurban_4p8_25km,1,0,Other
+9779,extended_25_50km,2,7,Other
+9779,periurban_4p8_25km,3,9,Other
+9800,extended_25_50km,0,0,Other
+9800,periurban_4p8_25km,0,0,Other
+9801,extended_25_50km,8,5,Early recurrent
+9801,periurban_4p8_25km,9,6,Early recurrent
+9843,extended_25_50km,10,4,Early recurrent
+9843,periurban_4p8_25km,9,5,Early recurrent
+9860,extended_25_50km,0,0,Other
+9860,periurban_4p8_25km,0,0,Other
+9880,extended_25_50km,0,0,Other
+9880,periurban_4p8_25km,0,0,Other
+9881,extended_25_50km,0,8,Other
+9881,periurban_4p8_25km,1,8,Other
+9921,extended_25_50km,0,5,Other
+9921,periurban_4p8_25km,0,5,Other
+9939,extended_25_50km,9,5,Early recurrent
+9939,periurban_4p8_25km,7,3,Early recurrent
+9968,extended_25_50km,9,9,Early recurrent
+9968,periurban_4p8_25km,10,10,Early recurrent
+9978,extended_25_50km,0,0,Other
+9978,periurban_4p8_25km,0,0,Other
+9981,extended_25_50km,9,2,Early recurrent
+9981,periurban_4p8_25km,10,0,Early recurrent
+9996,extended_25_50km,0,4,Other
+9996,periurban_4p8_25km,0,0,Other
+10008,extended_25_50km,1,5,Other
+10008,periurban_4p8_25km,1,7,Other
+10074,extended_25_50km,0,6,Other
+10074,periurban_4p8_25km,0,1,Other
+10099,extended_25_50km,8,4,Early recurrent
+10099,periurban_4p8_25km,7,3,Early recurrent
+10113,extended_25_50km,0,0,Other
+10113,periurban_4p8_25km,0,0,Other
+10131,extended_25_50km,0,5,Other
+10131,periurban_4p8_25km,0,1,Other
+10143,extended_25_50km,10,3,Early recurrent
+10143,periurban_4p8_25km,9,3,Early recurrent
+10199,extended_25_50km,9,2,Early recurrent
+10199,periurban_4p8_25km,5,2,Early recurrent
+10224,extended_25_50km,1,5,Other
+10224,periurban_4p8_25km,3,7,Other
+10229,extended_25_50km,3,1,Other
+10229,periurban_4p8_25km,0,2,Other
+10290,extended_25_50km,0,0,Other
+10290,periurban_4p8_25km,0,1,Other
+10300,extended_25_50km,0,0,Other
+10300,periurban_4p8_25km,0,1,Other
+10306,extended_25_50km,1,4,Other
+10306,periurban_4p8_25km,0,1,Other
+10323,extended_25_50km,3,2,Other
+10323,periurban_4p8_25km,1,1,Other
+10403,extended_25_50km,9,3,Early recurrent
+10403,periurban_4p8_25km,9,4,Early recurrent
+10444,extended_25_50km,0,1,Other
+10444,periurban_4p8_25km,0,2,Other
+10449,extended_25_50km,1,0,Other
+10449,periurban_4p8_25km,1,3,Other
+10512,extended_25_50km,0,0,Other
+10512,periurban_4p8_25km,0,0,Other
+10576,extended_25_50km,0,0,Other
+10576,periurban_4p8_25km,1,0,Other
+10586,extended_25_50km,0,0,Other
+10586,periurban_4p8_25km,0,1,Other
+10629,extended_25_50km,2,4,Other
+10629,periurban_4p8_25km,0,0,Other
+10663,extended_25_50km,8,4,Early recurrent
+10663,periurban_4p8_25km,5,0,Early recurrent
+10695,extended_25_50km,2,3,Other
+10695,periurban_4p8_25km,1,1,Other
+10715,extended_25_50km,10,3,Early recurrent
+10715,periurban_4p8_25km,9,3,Early recurrent
+10766,extended_25_50km,2,1,Other
+10766,periurban_4p8_25km,0,0,Other
+10796,extended_25_50km,0,1,Other
+10796,periurban_4p8_25km,0,0,Other
+10816,extended_25_50km,6,8,Early recurrent
+10816,periurban_4p8_25km,7,5,Early recurrent
+10831,extended_25_50km,3,5,Other
+10831,periurban_4p8_25km,4,3,Other
+10832,extended_25_50km,1,2,Other
+10832,periurban_4p8_25km,0,0,Other
+10887,extended_25_50km,6,3,Early recurrent
+10887,periurban_4p8_25km,1,0,Other
+10915,extended_25_50km,6,3,Early recurrent
+10915,periurban_4p8_25km,6,3,Early recurrent
+10927,extended_25_50km,0,1,Other
+10927,periurban_4p8_25km,6,3,Early recurrent
+10933,extended_25_50km,7,1,Early recurrent
+10933,periurban_4p8_25km,8,0,Early recurrent
+10941,extended_25_50km,8,0,Early recurrent
+10941,periurban_4p8_25km,4,1,Other
+10998,extended_25_50km,0,0,Other
+10998,periurban_4p8_25km,0,0,Other
+11003,extended_25_50km,7,4,Early recurrent
+11003,periurban_4p8_25km,8,5,Early recurrent
+11032,extended_25_50km,2,3,Other
+11032,periurban_4p8_25km,0,1,Other
+11079,extended_25_50km,6,6,Early recurrent
+11079,periurban_4p8_25km,2,0,Other
+11080,extended_25_50km,0,1,Other
+11080,periurban_4p8_25km,0,0,Other
+11113,extended_25_50km,1,6,Other
+11113,periurban_4p8_25km,4,1,Other
+11122,extended_25_50km,0,1,Other
+11122,periurban_4p8_25km,0,0,Other
+11155,extended_25_50km,0,0,Other
+11155,periurban_4p8_25km,2,1,Other
+11173,extended_25_50km,9,3,Early recurrent
+11173,periurban_4p8_25km,9,1,Early recurrent
+11184,extended_25_50km,5,6,Early recurrent
+11184,periurban_4p8_25km,0,0,Other
+11185,extended_25_50km,0,0,Other
+11185,periurban_4p8_25km,4,3,Other
+11195,extended_25_50km,2,4,Other
+11195,periurban_4p8_25km,5,3,Early recurrent
+11199,extended_25_50km,5,0,Early recurrent
+11199,periurban_4p8_25km,2,0,Other
+11225,extended_25_50km,3,3,Other
+11225,periurban_4p8_25km,3,2,Other
+11280,extended_25_50km,0,0,Other
+11280,periurban_4p8_25km,0,0,Other
+11302,extended_25_50km,2,3,Other
+11302,periurban_4p8_25km,0,0,Other
+11311,extended_25_50km,1,0,Other
+11311,periurban_4p8_25km,0,0,Other
+11345,extended_25_50km,2,0,Other
+11345,periurban_4p8_25km,2,0,Other
+11352,extended_25_50km,1,0,Other
+11352,periurban_4p8_25km,0,0,Other
+11379,extended_25_50km,2,0,Other
+11379,periurban_4p8_25km,0,0,Other
+11407,extended_25_50km,8,6,Early recurrent
+11407,periurban_4p8_25km,8,7,Early recurrent
+11489,extended_25_50km,2,0,Other
+11489,periurban_4p8_25km,0,0,Other
+11500,extended_25_50km,10,10,Early recurrent
+11500,periurban_4p8_25km,9,10,Early recurrent
+11537,extended_25_50km,5,0,Early recurrent
+11537,periurban_4p8_25km,6,0,Early recurrent
+11563,extended_25_50km,1,0,Other
+11563,periurban_4p8_25km,1,0,Other
+11593,extended_25_50km,4,1,Other
+11593,periurban_4p8_25km,4,1,Other
+11621,extended_25_50km,7,3,Early recurrent
+11621,periurban_4p8_25km,2,1,Other
+11623,extended_25_50km,1,2,Other
+11623,periurban_4p8_25km,0,0,Other
+11630,extended_25_50km,4,1,Other
+11630,periurban_4p8_25km,7,2,Early recurrent
+11636,extended_25_50km,2,0,Other
+11636,periurban_4p8_25km,4,1,Other
+11653,extended_25_50km,7,3,Early recurrent
+11653,periurban_4p8_25km,3,1,Other
+11665,extended_25_50km,1,0,Other
+11665,periurban_4p8_25km,3,3,Other

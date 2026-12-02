@@ -1,0 +1,13 @@
+selection_order,city_id,city_name,city_lon,city_lat,primary_source_pathway
+1,8564,Maiduguri,13.15354923420736,11.83818606447269,Cropland-managed
+2,4768,Can Tho,105.717441,10.041688,Cropland-managed
+3,9445,Harbin,126.64295,45.718834,Cropland-managed
+4,8886,Bhopal,77.418685,23.237915,Cropland-managed
+5,4538,Ahwaz,48.714848,31.334446,Cropland-managed
+6,5029,Yangon,96.146077,16.882974,Cropland-managed
+7,582,Bangui,18.538623,4.387419,Open vegetation
+8,7516,Kaduna,7.438288,10.509154,Open vegetation
+9,498,Perth,115.845756,-31.938282,Open vegetation
+10,4736,Mesa,-111.821345,33.357275,Open vegetation
+11,854,Athens,23.736704,37.993404,Open vegetation
+12,666,Cochabamba,-66.172809,-17.403143,Open vegetation

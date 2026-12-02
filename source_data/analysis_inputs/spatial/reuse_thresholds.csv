@@ -1,0 +1,15 @@
+period,seasons,mark,minimum_years
+development,20,2years,2
+development,20,3years,3
+development,20,5years,5
+development,20,10years,10
+development,20,25percent,5
+development,20,50percent,10
+development,20,75percent,15
+extended,22,2years,2
+extended,22,3years,3
+extended,22,5years,5
+extended,22,10years,10
+extended,22,25percent,6
+extended,22,50percent,11
+extended,22,75percent,17
