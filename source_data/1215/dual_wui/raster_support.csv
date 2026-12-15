@@ -1,0 +1,11 @@
+domain,condition,links,extent_km2,share
+near_edge,primary_classified,63652,121530.18000000001,0.9840992852921709
+near_edge,secondary_positive,3315,5484.300000000001,0.04440950972283472
+near_edge,secondary_encoded_zero,61672,118009.51999999999,0.9555904902771651
+near_edge,secondary_outside_footprint,0,0.0,0.0
+near_edge,shared_geometric_footprint,63652,121530.18000000001,0.9840992852921709
+recurrent,primary_classified,655159,1631553.3800000001,0.9870379269452733
+recurrent,secondary_positive,11143,23814.440000000002,0.0144069791262132
+recurrent,secondary_encoded_zero,652979,1629164.98,0.9855930208737869
+recurrent,secondary_outside_footprint,0,0.0,0.0
+recurrent,shared_geometric_footprint,655159,1631553.3800000001,0.9870379269452733

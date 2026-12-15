@@ -1,5 +1,12 @@
 # Data sources
 
+## Additional 1215 inputs
+
+- [Guo et al., global WUI](https://doi.org/10.5281/zenodo.13745109), 2020 GlobeLand30, 30 m. Place `WUI_GlobeLand30_2020.zip` under `data/raw/global_wui_science_advances/` (MD5 `838a4facc9a2c30bcbf76864a2d5123f`). Count 1 as mapped WUI. Within tile footprints, interpret zero as no mapped WUI even though zero carries a NoData tag. Outside coverage stays unknown. The zero-unknown rows are a separate sensitivity check.
+- [Natural Earth 1:10m land](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/), version 5.1.1, for E04. Extract the shapefile and sidecars under `data/external/world_map/` as `ne_10m_land.shp` and associated files.
+
+## Original inputs
+
 The products below are inputs or documented upstream sources for the revised analysis. Names in the script columns refer to `scripts/rebuild_v20260408/` unless a relative link is given. Obtain original provider files separately. Dates refer to Atlas fire seasons where marked. All VIIRS and air-quality periods use UTC dates.
 
 | Dataset and version | Provider and permanent access | Analysis span and resolution | Role | Acquisition and processing | Access |

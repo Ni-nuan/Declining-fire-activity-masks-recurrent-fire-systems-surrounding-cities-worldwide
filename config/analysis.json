@@ -2,6 +2,7 @@
   "atlas": {"version": "v20260408", "record": 17669692, "doi": "10.5281/zenodo.17669692", "local_input": "data/raw/gfa_v20260408_full"},
   "discovery": {"fire_seasons": [2003, 2022], "cities": 524, "units": 1048, "annual_minimum_elevated_attributes": 2, "recurrence_minimum_elevated_seasons": 10, "reference": "leave-one-out same-season fire-active peers", "distance_bands_km": [[4.8, 25], [25, 50]], "activity_bin_km": 5, "activity_bin_days": 7},
   "wui": {"map_record": 7941460, "distance_bands_km": [[0, 2.4], [0, 4.8], [0, 10]]},
+  "secondary_wui": {"map_record": 13745109, "year": 2020, "within_footprint_zero": "no mapped WUI", "outside_footprint": "unknown"},
   "later_period": {"fire_seasons": [2023, 2024], "eligible_units": 1046},
   "viirs": {"platform": "Suomi-NPP", "product": "VNP14IMGML", "collection": 2, "version": 4, "independent_window_utc": ["2014-01", "2024-12"]},
   "weather": {"product": "CEMS fire danger indices historical data", "system": "4.1", "grid_degrees": 0.25, "calendar_scenarios": 500},

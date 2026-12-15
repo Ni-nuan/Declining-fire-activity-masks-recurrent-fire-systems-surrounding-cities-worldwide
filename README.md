@@ -2,6 +2,8 @@ This code-related work is currently in the submission stage and can not be used 
 
 # Declining fire activity masks recurrent fire systems surrounding cities worldwide
 
+**Current release** · [1215 display index and reproduction steps](ANALYSIS_1215.md) cover four main figures, ten supplementary figures and nineteen tables. Run `python scripts/replay_1215.py` to check the additional evidence. The original file names retain earlier display numbers.
+
 This repository supports the revised study of recurrent fire activity around major cities. The analysis uses Global Fire Atlas v20260408 and 524 urban centers with a reported 2025 population of at least one million. The 4.8–25 km and 25–50 km bands form 1,048 city–zone units. The 0–4.8 km band is a geometric near-edge comparator for the wildland–urban interface analysis.
 
 In 2003–2022, a unit was recurrent when at least two of three annual fire attributes exceeded their contemporaneous peer references in at least ten of twenty fire seasons. The years 2023 and 2024 support later-period evaluation and selected extensions. Fire-season labels in the Atlas use local calendars. VIIRS and PM₂.₅ products use UTC calendar time. See [the workflow](REPRODUCIBILITY.md) for sample and period changes by analysis.

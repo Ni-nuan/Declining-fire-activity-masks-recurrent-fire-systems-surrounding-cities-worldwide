@@ -1,5 +1,7 @@
 # Reproducibility
 
+Start with the [1215 replay and dependency notes](ANALYSIS_1215.md). The checks and display numbers below refer to the earlier release.
+
 ## Check the distributed evidence
 
 Use Python 3.12 from the repository root to run `python scripts/verify_release.py`. This standard-library check verifies every distributed data file against its SHA-256 and row count, checks the display-to-code references, and reconciles selected headline values directly with their frozen display inputs. The evidence files are the numerical inputs underlying the display, including full-precision values. The threshold and period examples in this document describe the revised analysis.
