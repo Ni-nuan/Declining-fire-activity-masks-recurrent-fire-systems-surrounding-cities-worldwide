@@ -1,5 +1,10 @@
 # Changelog
 
+## 1215 manuscript alignment
+
+- Add 13 supplementary analyses, dual-map ignition comparisons and the current figure and table crosswalk.
+- Add checks for VIIRS persistence, spatial coverage, jurisdiction coverage and WUI extent shares. Preserve earlier checkpoints.
+
 ## Checkpoint reproducibility audit
 
 - Add a file-level checkpoint registry and a separate, hash-bound manifest for released analysis inputs.

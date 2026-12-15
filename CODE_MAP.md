@@ -1,5 +1,7 @@
 # Code map
 
+For current numbering and the 13 additional experiments, use the [1215 crosswalk](ANALYSIS_1215.md). The tables below retain the original release labels.
+
 Module names in the tables refer to `.py` files under [`scripts/rebuild_v20260408`](scripts/rebuild_v20260408/). Stage names refer to subdirectories of the untracked `outputs/rebuild_v20260408/`. These paths record the executed sequence and local input handoffs. [Reproducibility](REPRODUCIBILITY.md) identifies steps that need local checkpoints.
 
 | Materials and Methods | Principal modules | Inputs | Stage outputs |

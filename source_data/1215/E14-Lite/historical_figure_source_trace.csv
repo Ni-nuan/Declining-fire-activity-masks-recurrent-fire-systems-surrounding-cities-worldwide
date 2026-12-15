@@ -1,0 +1,7 @@
+pathway,metric,label,percent,percent_ci_low,percent_ci_high,n_pairs,historical_interval_source
+All landscapes,event_area_km2_density,All landscapes: fire extent,6.548418842166484,-8.528011341729405,24.319325391596838,302,P19 whole-pair bootstrap of mean paired log differences
+All landscapes,n_events_density,All landscapes: activity frequency,14.438660861797473,2.052249955852034,28.937370149077186,302,P19 whole-pair bootstrap of mean paired log differences
+Cropland,event_area_km2_density,Cropland: fire extent,36.8914262494155,15.627092192258985,62.066365462520224,274,P22 pair-clustered normal Wald from log1p pair-and-year fixed effects
+Cropland,n_events_density,Cropland: activity frequency,31.59997248922159,14.434837673096625,51.33986390261147,274,P22 pair-clustered normal Wald from log1p pair-and-year fixed effects
+Open vegetation,event_area_km2_density,Open vegetation: fire extent,-6.394331773991308,-24.3227123601951,15.781384313633174,266,P22 pair-clustered normal Wald from log1p pair-and-year fixed effects
+Open vegetation,n_events_density,Open vegetation: activity frequency,6.628154731812343,-11.135182699745542,27.94223548669535,266,P22 pair-clustered normal Wald from log1p pair-and-year fixed effects
