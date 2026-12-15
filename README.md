@@ -1,6 +1,6 @@
 This code-related work is currently in the submission stage and can not be used before it is officially accepted
 
-# Declining fire activity masks recurrent fire systems surrounding cities worldwide
+# Declining fire activity masks recurrent fire landscapes surrounding cities worldwide
 
 **Current release** · [1215 display index and reproduction steps](ANALYSIS_1215.md) cover four main figures, ten supplementary figures and nineteen tables. Run `python scripts/replay_1215.py` to check the additional evidence. The original file names retain earlier display numbers.
 
